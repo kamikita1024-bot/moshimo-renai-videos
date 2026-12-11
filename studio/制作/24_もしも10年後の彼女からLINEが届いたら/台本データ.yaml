@@ -1,0 +1,31 @@
+id: '24'
+title: [もしも10年後の彼女から, LINEが届いたら]
+genre: AI・未来・非現実 × 切ない恋愛 × 感動
+mood: sad
+set: campus
+yomi: {律: りつ, 小春: こはる}
+hook: 「10年後の小春」からLINEが届く
+chars:
+  ritsu: {name: 律, sex: M, age: 21, h: 1.75, build: slim, hair: mush, hc: '#1e1e1e', skin: '#ecc9ae', top: {c: '#5d6d7e', len: hip, hood: true}, bottom: {t: pants, c: '#2b2b2b'}, shoes: '#ffffff', acc: ['headphones #222222'], persona: 無口で連絡がマメじゃない。でも一途, rel: 小春と付き合って2年, voice: {base: m, fm: 0.0, r: 1.05}, pos: [0.45, 0.5]}
+  koharu: {name: 小春, sex: F, age: 21, h: 1.58, build: slim, hair: bob, hc: '#5a3d2b', skin: '#f6dac9', top: {c: '#f3e5ab', len: hip, open: true, in: '#ffffff'}, bottom: {t: longskirt, c: '#6d8a96'}, shoes: '#8d6e63', acc: ['scarf #ef8fa3'], eyes: tare, persona: しっかり者で強がり, rel: 律の彼女。春から留学が決まった, voice: {base: f, fm: 0.5, r: 1.08}, pos: [-3.0, 3.0]}
+beats:
+- {d: 1.3, ritsu: surprise phone prop:phone look:cam, koharu: hide, cam: close ritsu, fx: [{phone: {kind: chat, header: 小春（10年後）, msgs: [{side: in, text: 律、聞いて, at: 0.1}, {side: in, text: 今日だけは逃げないで, at: 0.6}]}}], bgm: sad, sfx: [notify@0.1, notify@0.6], memo: 大学の中庭。知らない「10年後の小春」からLINE}
+- {s: ritsu, t: …10年後の小春？, yomi: じゅうねんごのこはる？, pre: 0.2, gap: 0.3, e: confused, ritsu: confused phone, cam: close ritsu, fx: [{caption: 10年後の彼女から、LINEが届く}]}
+- {d: 0.8, koharu: show sad look:ritsu, pos: {koharu: [-0.45, 0.5]}, ritsu: normal idle prop:none look:koharu, cam: two, sfx: [steps]}
+- {s: koharu, t: 律、ちょっといい？話があるの, e: sad, koharu: sad, cam: close koharu}
+- {s: koharu, t: 春から、ロンドンに留学する, e: sad, koharu: sad lookdown, cam: close koharu}
+- {s: koharu, t: …だから、別れよう, red: true, e: sad, koharu: sad lookaway, cam: slow koharu, bgm: stop, sfx: [stinger]}
+- {s: ritsu, t: …わかっ, e: sad, ritsu: sad lookdown, cam: close ritsu, gap: 0.0}
+- {d: 1.1, ritsu: surprise phone prop:phone, cam: close ritsu, fx: [{notify: {text: 小春（10年後）：言わないで！}}], sfx: [notify], memo: 「わかった」と言いかけた瞬間に通知}
+- {s: ritsu, t: …いやだ。別れたくない, hl: [別れたくない], e: sad, ritsu: sad idle prop:none look:koharu, cam: close ritsu, bgm: sad}
+- {s: koharu, t: ムリだよ。返信も遅いくせに, e: cry, koharu: cry, cam: close koharu}
+- {s: ritsu, t: …返す。これからは毎日送る, e: sad, ritsu: sad reach, cam: two}
+- {s: koharu, t: そんなの、続くわけないよ, e: cry, koharu: cry lookaway, cam: close koharu}
+- {s: ritsu, t: …これ、見て, e: normal, ritsu: normal phoneshow prop:phone, cam: close ritsu}
+- {d: 2.0, fx: [{phone: {kind: chat, header: 小春（10年後）, msgs: [{side: in, text: 10年間、毎日ありがと, at: 0.1}, {side: in, text: 待っててよかった, at: 0.8}]}}], sfx: [pop@0.1, pop@0.8], bgm: warm, memo: 10年後の小春からのメッセージ}
+- {s: koharu, t: …これ、私の書き方だ, e: smilecry, koharu: smilecry look:ritsu, cam: close koharu}
+- {s: ritsu, t: 10年後の小春が、待っててよかったって, yomi: じゅうねんごのこはるが、まっててよかったって, hl: [待っててよかった], e: smile, ritsu: smile idle prop:none, cam: slow ritsu}
+- {s: koharu, t: …じゃあ毎日ね。サボったら怒るから, yomi: じゃあまいにちね。さぼったらおこるから, e: smilecry, koharu: smilecry hug, ritsu: smile hug, pos: {koharu: [-0.2, 0.5], ritsu: [0.2, 0.5]}, cam: two, fx: [{particles: petals, area: 3, hgt: 3, keep: true}]}
+- {d: 1.6, cam: two, fx: [{notify: {text: 小春（10年後）：写真を送信しました}}], sfx: [notify, kira@0.4], memo: 10年後から写真が届く（結婚式を想像させる）}
+- {d: 1.4, fx: [{phone: {kind: screen, header: 小春（10年後）, icon: photo, photo: ふたりの結婚式, c1: '#f48fb1', c2: '#ad1457', lines: [約束、守ってくれたね]}}], sfx: [chime], memo: 余韻}
+tail: 0.1
