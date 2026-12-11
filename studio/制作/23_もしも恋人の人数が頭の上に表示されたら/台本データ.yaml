@@ -1,0 +1,30 @@
+id: '23'
+title: [もしも恋人の人数が, 頭の上に表示されたら]
+genre: 浮気・三角関係・修羅場 × どんでん返し × 恋愛コメディ
+mood: tense
+set: cafe:time=night
+yomi: {美羽: みう, 陽向: ひなた, 柚: ゆず}
+hook: 彼氏の頭の上に「恋人 2人」
+chars:
+  miu: {name: 美羽, sex: F, age: 22, h: 1.6, build: slim, hair: long, hc: '#2a1a14', skin: '#f6dac9', top: {c: '#e0e0e0', len: hip}, bottom: {t: skirt, c: '#37474f'}, shoes: '#212121', socks: '#f6dac9', acc: ['earrings #ffd54f'], eyes: tsuri, persona: クールで勘が鋭い, rel: 陽向と付き合って半年, voice: {base: f, fm: -0.5, r: 1.1}, pos: [-0.7, -0.3]}
+  hinata: {name: 陽向, sex: M, age: 23, h: 1.76, build: slim, hair: center, hc: '#7a5230', skin: '#ecc9ae', top: {c: '#1565c0', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#cfc6b8'}, shoes: '#ffffff', acc: ['necklace #dfe6e9'], persona: 調子がよくて詰めが甘い, rel: 美羽の彼氏（ということになっている）, voice: {base: m, fm: 0.5, r: 1.1}, pos: [0.7, -0.3]}
+  yuzu: {name: 柚, sex: F, age: 22, h: 1.58, build: slim, hair: ponytail, hc: '#c48a4a', skin: '#f4d6c4', top: {c: '#f48fb1', len: hip, hood: true}, bottom: {t: pants, c: '#3e2723'}, shoes: '#ffffff', acc: ['ribbon #ffffff'], eyes: big, persona: あざとくて強気, rel: 陽向の「彼女」を名乗る, voice: {base: f, fm: 1.5, r: 1.15}, pos: [3.6, 2.6]}
+beats:
+- {d: 1.0, miu: surprise sit face:90, hinata: smile sit face:-90, yuzu: hide, cam: at 2.1 1.6 3.0 0.2 0.95 -0.3, fx: [{holo: hinata, text: 恋人 2人, color: '#ff5252'}], bgm: tense, sfx: [thump], memo: カフェで向かい合う。彼氏の頭上に「恋人 2人」}
+- {s: miu, t: …ねえ。その「恋人2人」って、なに？, sub: …ねえ。「恋人2人」って、なに？, yomi: ねえ。そのこいびとふたりって、なに？, hl: [恋人2人], e: angry, miu: angry sittalk, cam: close miu, fx: [{caption: 今日から、恋人の人数が頭の上に見える}]}
+- {s: hinata, t: ち、ちがう！これバグだから！, e: fear, hinata: fear sittalk, cam: close hinata, fx: [{holo: hinata, text: 恋人 2人, color: '#ff5252'}]}
+- {d: 1.0, yuzu: show smile look:hinata face:-40, pos: {yuzu: [1.4, 0.7]}, sfx: [door, steps@0.3], cam: at 2.6 1.55 3.0 0.2 0.95 0.0, memo: 柚がやって来る}
+- {s: yuzu, t: 陽向〜、おまたせ！…え、その子だれ？, e: confused, yuzu: confused look:miu, hinata: fear sit neck:-60, cam: close yuzu}
+- {s: miu, t: 陽向の彼女ですけど, e: angry, miu: angry sit look:yuzu, cam: close miu}
+- {s: yuzu, t: は？彼女は私なんだけど！, red: true, e: angry, yuzu: angry point look:miu, cam: zoom yuzu, bgm: stop, sfx: [stinger]}
+- {s: hinata, t: ふ、ふたりとも落ち着いて…, e: fear, hinata: fear sit neck:0, cam: close hinata}
+- {s: miu, t: 落ち着けるわけない！, e: angry, miu: angry sittalk, cam: at 2.1 1.6 3.0 0.2 0.95 -0.3 shake, bgm: tense}
+- {d: 1.0, miu: confused sit look:yuzu, cam: close yuzu headroom, fx: [{holo: yuzu, text: 恋人 4人, color: '#ff5252'}], sfx: [ping], memo: 美羽が柚の頭上に気づく}
+- {s: miu, t: …待って。あなたの頭、4人って出てるけど, yomi: まって。あなたのあたま、よにんってでてるけど, hl: [4人], e: confused, miu: confused point look:yuzu, cam: close miu}
+- {s: yuzu, t: …あ, pre: 0.3, gap: 0.4, e: surprise, yuzu: surprise, cam: close yuzu headroom, fx: [{holo: yuzu, text: 恋人 4人, color: '#ff5252'}]}
+- {s: yuzu, t: …いや、4人とも本気っていうか, yomi: いや、よにんともほんきっていうか, e: shy, yuzu: shy tilt, cam: close yuzu}
+- {s: hinata, t: 4人！？俺、4分の1だったの！？, sub: 4人！？俺って4分の1！？, yomi: よにん！？おれ、よんぶんのいちだったの！？, red: true, e: surprise, hinata: surprise sit neck:0, cam: close hinata shake, bgm: comedy, sfx: [laugh]}
+- {s: yuzu, t: 陽向だって2人じゃん, yomi: ひなただってふたりじゃん, e: smug, yuzu: smug arms look:hinata, cam: close yuzu}
+- {s: miu, t: …私、帰るね。おふたりでどうぞ, e: smile, miu: smile idle look:hinata, pos: {miu: [-1.2, 0.3]}, cam: close miu}
+- {d: 1.5, pos: {miu: [-3.2, -1.0]}, miu: smile, hinata: confused sit look:yuzu, yuzu: angry arms look:hinata, cam: at -1.9 1.6 3.6 1.0 1.0 0.2, fx: [{caption: 似た者同士で、どうぞ}, {holo: hinata, text: 恋人 2人, color: '#ff5252'}, {holo: yuzu, text: 恋人 4人, color: '#ff5252'}], sfx: [steps], memo: 美羽が去り、残された二人がにらみ合う}
+tail: 0.3
