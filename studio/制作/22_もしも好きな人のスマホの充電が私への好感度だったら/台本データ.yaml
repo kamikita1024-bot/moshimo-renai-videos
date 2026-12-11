@@ -1,0 +1,29 @@
+id: '22'
+title: [もしも好きな人のスマホの充電が, 私への好感度だったら]
+genre: 学校・青春・胸キュン × 恋愛コメディ
+mood: kyun
+set: classroom:time=sunset
+facelight: 1.2
+yomi: {芽衣: めい, 朔: さく}
+hook: 好きな人のスマホの充電が、残り2%
+chars:
+  mei: {name: 芽衣, sex: F, age: 17, h: 1.55, build: petite, hair: halfup, hc: '#4a2f22', skin: '#f6d8c6', top: {c: '#7a1f2b', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#4a4f5c'}, shoes: '#3e2723', socks: '#1b1b1b', acc: ['ribbon #7a1f2b'], eyes: big, persona: 思い込みが激しくてすぐ顔に出る, rel: 朔に片想い中のクラスメイト, voice: {base: f, fm: 1.5, r: 1.15}, pos: [-0.5, -1.4]}
+  saku: {name: 朔, sex: M, age: 17, h: 1.76, build: slim, hair: wolf, hc: '#2a2a2a', skin: '#ecc9ae', top: {c: '#7a1f2b', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#4a4f5c'}, shoes: '#1b1b1b', acc: ['tie #4a4f5c'], eyes: tare, persona: ぶっきらぼうで照れ隠しが下手, rel: 芽衣のクラスメイト, voice: {base: m, fm: 1.0, r: 1.12}, pos: [0.5, -1.4]}
+beats:
+- {d: 1.0, mei: surprise look:saku, saku: normal phone prop:phone look:cam, cam: close mei, fx: [{phone: {kind: screen, header: 朔のスマホ, big: 残り 2%, bigSize: 120, bigColor: '#e53935', lines: [充電してください]}}], bgm: kyun, sfx: [beep], memo: 放課後の教室。朔のスマホの充電が2%}
+- {s: mei, t: …朔のスマホ、残り2パーセント…？, yomi: さくのすまほ、のこりにぱーせんと, hl: [2パーセント], e: surprise, mei: surprise, saku: normal idle prop:none, cam: zoom mei}
+- {d: 1.0, fx: [{caption: スマホの充電＝目の前の人への好感度}], mei: sad lookdown, cam: close mei, sfx: [boing_down]}
+- {s: mei, t: 私への好感度、たった2パーセント…, yomi: わたしへのこうかんど、たったにぱーせんと, v: {g: -3}, e: sad, mei: sad lookdown, cam: close mei, memo: 心の声}
+- {s: saku, t: 芽衣？顔、死んでるけど, e: confused, saku: confused idle look:mei prop:none, cam: close saku}
+- {s: mei, t: …ねえ。朔って、私のことどう思ってる？, e: sad, mei: sad look:saku, cam: close mei}
+- {s: saku, t: え、急に？…別に、ふつう, e: shy, saku: shy tilt, cam: close saku}
+- {d: 0.9, fx: [{phone: {kind: screen, header: 朔のスマホ, big: 残り 1%, bigSize: 120, bigColor: '#e53935', lines: [低電力モード]}}], sfx: [beep, beep@0.3], memo: さらに1%に減る}
+- {s: mei, t: 減った！やっぱ嫌われてるんだ！, hl: [嫌われてる], red: true, e: cry, mei: cry flail, cam: close mei shake, bgm: comedy}
+- {s: saku, t: ちがう！ちょっと、これ見て, e: confused, saku: confused phoneshow prop:phone, mei: sad idle, cam: close saku}
+- {d: 1.4, fx: [{phone: {kind: screen, header: 朔のスマホ, big: 高温注意, bigSize: 110, bigColor: '#ff6d00', lines: [本体の温度が上がっています, 充電を停止しました]}}], sfx: [buzz], memo: スマホが熱くなりすぎて充電できない}
+- {s: saku, t: 芽衣の前だと熱くなって、充電できないの, hl: [熱くなって], e: shy, saku: shy phoneshow, cam: close saku, bgm: kyun}
+- {s: mei, t: …え。それって, e: surprise, mei: surprise idle, cam: close mei}
+- {s: saku, t: …好きすぎて、バグってんの, hl: [好きすぎて], e: shy, saku: shy idle look:mei prop:none, cam: slow saku, sfx: [heartbeat]}
+- {s: mei, t: …じゃあ私が、充電器になってあげる, hl: [充電器], e: shy, mei: shy holdhand face:0, saku: shy holdhandL face:0, pos: {mei: [-0.3, -1.4], saku: [0.3, -1.4]}, cam: two, fx: [{particles: hearts, area: 3, hgt: 3, keep: true}], sfx: [kira]}
+- {d: 1.0, cam: two, memo: 夕焼けの教室で手をつなぐ余韻}
+tail: 0.1
