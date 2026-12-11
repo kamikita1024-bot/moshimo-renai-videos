@@ -1,0 +1,26 @@
+id: '16'
+title: [もしも失恋すると、その人の, 名前を口にできなくなったら]
+genre: 切ない恋愛・失恋
+mood: sad
+set: platform
+yomi: {渚: なぎさ, 陽翔: はると}
+hook: 駅のホームで元カレと再会。名前を呼ぼうとしても声が出ない
+chars:
+  nagisa: {name: 渚, sex: F, age: 23, h: 1.6, build: slim, hair: long, hc: '#6b4423', skin: '#f6dac9', top: {c: '#e8dcc8', len: knee}, bottom: {t: pants, c: '#5d4037'}, shoes: '#3e2723', acc: ['scarf #c62828'], persona: 明るく見えて臆病, rel: 陽翔の元カノ。別れて1年, voice: {base: f, fm: 0.0, r: 1.05}, pos: [-0.45, 0.5]}
+  haruto: {name: 陽翔, sex: M, age: 23, h: 1.8, build: slim, hair: messy, hc: '#141414', skin: '#e9c6aa', top: {c: '#2c3e50', len: knee}, bottom: {t: pants, c: '#263238'}, shoes: '#1b1b1b', acc: ['glasses #222'], persona: 物静かで笑うと幼い, rel: 渚の元カレ, voice: {base: m, fm: -0.5, r: 1.0}, pos: [0.45, 0.5]}
+beats:
+- {d: 1.0, nagisa: surprise look:haruto, haruto: surprise look:nagisa, cam: two, bgm: sad, sfx: [train], fx: [{train: , dur: 3.0}], memo: 電車が通過するホームで再会}
+- {s: nagisa, t: …あ, e: surprise, cam: close nagisa}
+- {s: haruto, t: …久しぶり, e: sad, haruto: sad, cam: close haruto}
+- {s: nagisa, t: 久しぶり、えっと……, e: shy, nagisa: shy, cam: close nagisa, fx: [{words: {text: ×××, who: nagisa, dy: -150, color: '#ff5252', size: 70}, dur: 1.6}]}
+- {d: 1.2, fx: [{caption: 別れた相手の名前は、二度と声に出せない}, {glitch: {i: 0.6}, dur: 0.4}], sfx: [glitch], nagisa: fear, cam: close nagisa, memo: 名前を呼ぼうとしても声が出ない}
+- {s: nagisa, t: …ねえ。あの、えっと、その…, e: sad, nagisa: sad reach, cam: two}
+- {s: haruto, t: 電車、来るよ, e: sad, haruto: sad lookaway, cam: close haruto, sfx: [train], fx: [{train: , dur: 3.0}]}
+- {s: nagisa, t: 待って！…背が高くて、メガネで、寝ぐせの人！, hl: [待って], e: cry, nagisa: cry reach, cam: close nagisa shake}
+- {d: 0.6, haruto: surprise turnback, cam: close haruto}
+- {s: haruto, t: …ははっ、ひどい呼び方, e: smilecry, haruto: smilecry look:nagisa, cam: close haruto}
+- {s: haruto, t: でも俺も…君の名前、言えないんだ, hl: [言えない], e: cry, haruto: cry, cam: slow haruto, bgm: stop, fx: [{words: {text: ×××, who: haruto, dy: -150, color: '#ff5252', size: 70}, dur: 1.6}]}
+- {d: 1.3, fx: [{caption: ふたりとも、失恋していた}], cam: two, bgm: sad, nagisa: sad, haruto: sad, memo: 2人とも失恋していたと分かる}
+- {s: nagisa, t: …じゃあ、もう一回、自己紹介からしよっか, e: smilecry, nagisa: smilecry, cam: close nagisa, bgm: warm}
+- {s: haruto, t: …はじめまして, e: smilecry, haruto: smilecry reach, nagisa: smilecry reach, cam: two}
+tail: 0.8

@@ -1,0 +1,29 @@
+id: '09'
+title: [もしも元恋人が全員、同じ日に, 同じ式場で結婚式を挙げたら]
+genre: 修羅場 × 恋愛コメディ × どんでん返し
+mood: comedy
+set: wedding
+yomi: {駿: しゅん, 舞: まい, 里奈: りな}
+hook: 元カノ5人から同じ日の招待状が一斉に届く
+chars:
+  shun: {name: 駿, sex: M, age: 25, h: 1.76, build: normal, hair: short, hc: '#141414', skin: '#ebc8ad', top: {c: '#6b6f76', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#5f636a'}, shoes: '#1b1b1b', acc: ['tie #8e2c48'], persona: 調子がいいけど詰めが甘い, rel: 元カノが5人いる会社員, voice: {base: m, fm: 0.5, r: 1.15}, pos: [0, 2.5]}
+  mai: {name: 舞, sex: F, age: 25, h: 1.6, build: slim, hair: bun, hc: '#1b1410', skin: '#f6dccb', top: {c: '#ffffff', t: dress}, bottom: {t: longskirt, c: '#ffffff'}, shoes: '#ffffff', acc: ['necklace #fff8e1'], persona: おっとりしていて優しい, rel: 駿の元カノ（チャペルA）, alts: {veil: {hat: veil}}, voice: {base: f, fm: 0.5, r: 1.08}, pos: [-0.45, -4.6]}
+  rina: {name: 里奈, sex: F, age: 25, h: 1.63, build: slim, hair: long, hc: '#6b4423', skin: '#f3d3bf', top: {c: '#fffaf0', t: dress}, bottom: {t: longskirt, c: '#fffaf0'}, shoes: '#ffffff', acc: ['earrings #ffffff'], persona: さっぱりしていて明るい, rel: 駿の元カノ（チャペルB）, voice: {base: f, fm: 2.0, r: 1.15}, pos: [-0.45, -4.6]}
+  clone: {name: 新郎（未来から来た駿のクローン）, sex: M, age: 25, h: 1.76, build: normal, hair: short, hc: '#c0c4cc', skin: '#ebc8ad', top: {c: '#fdfdfd', len: hip, open: true, in: '#e0e0e0'}, bottom: {t: pants, c: '#f5f5f5'}, shoes: '#ffffff', acc: ['tie #b0bec5'], persona: 落ち着いていて大人びている, rel: 未来から来た駿のクローン。元カノ全員の新郎, voice: {base: m, fm: -1.5, r: 1.0}, pos: [1.2, -4.8]}
+beats:
+- {d: 1.0, shun: surprise phone prop:phone look:cam, mai: hide, rina: hide, clone: hide, cam: close shun, fx: [{phone: {kind: screen, header: 招待状, big: 5通, bigSize: 140, bigColor: '#c2185b', lines: [元カノ5人から, 同じ日・同じ式場]}}], sfx: [notify, notify@0.15, notify@0.3, notify@0.45, notify@0.6], bgm: comedy}
+- {s: shun, t: なんで元カノ5人が、同じ日に結婚式なんだよ！, hl: [同じ日], e: surprise, shun: surprise flail prop:none, cam: close shun}
+- {d: 0.9, pos: {shun: [0.45, -4.5]}, shun: normal run, cam: back shun, sfx: [steps], fx: [{caption: 5つのチャペルを全部ハシゴ}]}
+- {s: mai, t: 来てくれたんだ、駿くん, e: smile, mai: show smile look:shun, shun: normal look:mai, cam: two mai shun, fx: [{card: チャペルA, color: '#d4af37', dur: 1.2}]}
+- {s: shun, t: おめでとう…で、新郎は？, e: smile, shun: smile, cam: close shun}
+- {d: 0.8, clone: show smile look:shun, cam: close clone, sfx: [chime], fx: [{outfit: mai, alt: veil, keep: true}]}
+- {s: shun, t: …え、俺？, red: true, e: surprise, shun: surprise backstep, cam: zoom shun, sfx: [stinger], bgm: stop}
+- {d: 1.0, mai: hide, rina: show smile look:shun, clone: smile, pos: {clone: [1.25, -4.7]}, cam: two rina clone, fx: [{card: チャペルB, color: '#d4af37', dur: 1.0}], sfx: [whoosh], bgm: comedy, memo: 次のチャペルへ}
+- {s: rina, t: 紹介するね、旦那さん, e: smile, rina: smile point, cam: two}
+- {s: shun, t: こっちも俺ぇ！？, red: true, e: surprise, shun: surprise flail, cam: close shun shake}
+- {s: clone, t: はじめまして。未来から来た、君のクローンです, hl: [クローン], e: smug, clone: smug arms, cam: close clone}
+- {s: clone, t: 君がフった子、全員幸せにしてるから, e: smile, clone: smile, cam: ots shun clone}
+- {s: shun, t: …それ、俺がやるべきだったやつじゃん, e: sad, shun: sad lookdown, cam: close shun, bgm: sad}
+- {s: clone, t: じゃあ、今の彼女は大事にしなよ, e: smile, clone: smile point, cam: close clone}
+- {s: shun, t: …今、彼女いないんだけど, e: blank, shun: blank, cam: two shun clone, bgm: comedy, sfx: [laugh]}
+tail: 0.4

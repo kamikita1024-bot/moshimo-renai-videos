@@ -1,0 +1,30 @@
+id: '10'
+title: [もしも恋人の影だけが, 別の人と手をつないでいたら]
+genre: 恋愛ホラー・ミステリー × 切ない恋愛
+mood: mystery
+set: street
+shadows: true
+facelight: 1.25
+yomi: {悠斗: ゆうと, 葵: あおい, さな: さな}
+hook: 夕方の歩道で、彼の影だけが知らない女の子の影と手をつないでいる
+chars:
+  aoi: {name: 葵, sex: F, age: 20, h: 1.58, build: slim, hair: bob, hc: '#5a3d2b', skin: '#f5d8c6', top: {c: '#efe3c8', len: hip, open: true, in: '#ffffff'}, bottom: {t: longskirt, c: '#6d8b74'}, shoes: '#6d4c41', acc: [], persona: 素直で嫉妬深い。でも人の痛みが分かる, rel: 悠斗の彼女, voice: {base: f, fm: 0.5, r: 1.1}, pos: [-0.45, 0.6]}
+  yuto: {name: 悠斗, sex: M, age: 21, h: 1.76, build: normal, hair: short, hc: '#141414', skin: '#e9c6aa', top: {c: '#2b3a55', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#cdbb99'}, shoes: '#3e2723', acc: [], persona: 優しいが過去を引きずっている, rel: 葵の彼氏, voice: {base: m, fm: 0.0, r: 1.05}, pos: [0.45, 0.6]}
+  sana: {name: さな（影だけの女の子）, sex: F, age: 10, h: 1.32, build: petite, hair: long, hc: '#111', skin: '#eee', top: {c: '#888'}, bottom: {t: skirt, c: '#777'}, shoes: '#555', shadowOnly: true, persona: 悠斗の幼なじみ。影だけの存在, rel: 小学生のとき事故で亡くなった悠斗の幼なじみ, voice: {base: f, fm: 4.0, r: 1.0}, pos: [1.05, 0.65]}
+beats:
+- {d: 1.6, aoi: smile look:yuto, yuto: smile look:aoi, sana: holdhandL look:yuto, cam: at 1.2 5.4 3.8 1.7 0 -0.6, bgm: mystery, sfx: [wind], memo: 夕日の長い影。悠斗の影だけが知らない女の子の影と手をつないでいる}
+- {s: aoi, t: …ねえ。影、もう一人いない？, e: fear, aoi: fear lookdown, cam: close aoi}
+- {s: yuto, t: え？俺たち、二人だけじゃん, e: confused, yuto: confused lookdown, cam: close yuto}
+- {d: 1.4, cam: at 1.2 5.4 3.8 1.7 0 -0.6, fx: [{caption: 影は、その人の“本当の気持ち”どおりに動く}], memo: 影のアップ}
+- {s: aoi, t: 手、つないでる…知らない女の子と, hl: [知らない女の子], e: jealous, aoi: jealous point, cam: two aoi yuto, bgm: tense}
+- {s: yuto, t: 本当に知らないって！, e: angry, yuto: angry shrug, cam: close yuto}
+- {d: 1.0, pos: {sana: [0.0, 1.05]}, sana: idle look:aoi, aoi: fear backstep, cam: at 1.2 5.4 3.8 1.7 0 -0.6, sfx: [heartbeat], memo: 影の女の子が葵に近づく}
+- {s: aoi, t: こっち来てる…！, e: fear, aoi: fear, cam: close aoi shake}
+- {d: 1.2, fx: [{words: {text: …ゆうと, pos: [0.4, 0.5, 1.2], size: 64, color: '#c7d2fe'}, dur: 1.2}], sfx: [whoosh], cam: two aoi yuto, memo: 影がささやく}
+- {s: yuto, t: …その呼び方、さなだ。小学校のとき、事故で…, e: sad, yuto: sad lookdown, cam: close yuto, bgm: sad}
+- {s: yuto, t: 俺、あの日、手を離しちゃったんだ, e: cry, yuto: cry, cam: slow yuto}
+- {s: aoi, t: …ずっと、悠斗の手をつなぎに来てたんだね, e: sad, aoi: sad look:yuto, cam: two aoi yuto}
+- {d: 1.2, pos: {sana: [1.6, 1.8]}, sana: idle look:yuto, fx: [{particles: sparkle, area: 1.5, hgt: 2, dur: 1.2}], sfx: [kira], cam: at 1.2 5.4 3.8 1.7 0 -0.6, memo: 影の女の子が離れていく}
+- {s: aoi, t: …つなご。今度は、離さないように, e: smilecry, aoi: smilecry holdhand, yuto: cry holdhandL, cam: two aoi yuto, bgm: warm}
+- {d: 1.6, sana: hide, cam: at 1.2 5.4 3.8 1.7 0 -0.6, fx: [{caption: 影が、ひとつ減っていた}], memo: 影は二人分だけ。余韻1.6秒}
+tail: 0.1

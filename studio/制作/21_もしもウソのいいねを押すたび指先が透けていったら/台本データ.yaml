@@ -1,0 +1,28 @@
+id: '21'
+title: [もしもウソの“いいね”を押すたび, 指先が透けていったら]
+genre: SNS × 恋愛ホラー × コメディ × どんでん返し
+mood: mystery
+set: train
+yomi: {絵麻: えま, 海星: かいせい}
+hook: 彼の元カノの投稿に、うっかり「いいね」を押してしまう
+chars:
+  ema: {name: 絵麻, sex: F, age: 20, h: 1.57, build: slim, hair: wolf, hc: '#141414', skin: '#f6dac9', top: {c: '#2d2d2d', len: hip, hood: true}, bottom: {t: skirt, c: '#6d4c41'}, shoes: '#ffffff', socks: '#2d2d2d', acc: ['earrings #ffffff'], persona: 素直になれない皮肉屋, rel: 海星の彼女, voice: {base: f, fm: -0.5, r: 1.12}, pos: [1.2, -0.3]}
+  kaisei: {name: 海星, sex: M, age: 21, h: 1.75, build: slim, hair: center, hc: '#5a3d2b', skin: '#ecc9ae', top: {c: '#d7c4a3', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#1b1b1b'}, shoes: '#ffffff', acc: [], persona: マイペースでつかみどころがない, rel: 絵麻の彼氏, voice: {base: m, fm: 0.5, r: 1.08}, pos: [1.2, 0.35]}
+beats:
+- {d: 1.0, ema: normal sitphone face:-90 prop:phone, kaisei: normal sitphone face:-90 prop:phone, cam: close ema, fx: [{phone: {kind: screen, header: 彼の元カノの投稿, icon: heart, big: いいね！, bigColor: '#ff4d88', lines: [押しちゃった…]}}], bgm: mystery, sfx: [pop], memo: 電車で並んでスマホ}
+- {s: ema, t: …あ。彼の元カノの投稿に、いいね押しちゃった, e: fear, ema: fear sitphone, cam: close ema}
+- {d: 1.0, ema: fear phoneshow, fx: [{handfade: ema, op: 0.3, keep: true, ramp: 0.6}, {caption: 本心じゃない“いいね”で、指が透けていく}], sfx: [freeze], cam: close ema}
+- {s: ema, t: え、指…透けてる！？, red: true, e: fear, ema: fear phoneshow, cam: zoom ema}
+- {s: kaisei, t: どうしたの？, e: normal, kaisei: normal sitphone neck:-40, cam: close kaisei}
+- {s: ema, t: な、なんでもない！手、冷え性で, e: shy, ema: shy sit, cam: two}
+- {d: 0.9, fx: [{handfade: ema, op: 0.05, keep: true}], ema: fear phoneshow, sfx: [whoosh], cam: close ema, memo: 手首まで透けて焦る}
+- {s: ema, t: …ちょっと待って。海星の手も…, e: surprise, ema: surprise sit neck:40, cam: close ema}
+- {d: 1.0, fx: [{handfade: kaisei, op: 0.05, keep: true}], kaisei: shy phoneshow, cam: close kaisei, sfx: [thump], bgm: tense, memo: 彼の手も透けている}
+- {s: kaisei, t: …バレた, e: shy, kaisei: shy sit, cam: close kaisei}
+- {s: ema, t: いつから？誰の投稿にウソいいねしてたの！？, hl: [ウソいいね], e: angry, ema: angry sittalk, cam: two}
+- {s: kaisei, t: …絵麻の投稿、全部, red: true, e: shy, kaisei: shy sit, cam: slow kaisei, bgm: stop, sfx: [stinger]}
+- {s: ema, t: …は？, e: surprise, ema: surprise sit, cam: zoom ema}
+- {s: kaisei, t: 絵麻こそ、俺の投稿、全部ウソいいねでしょ, e: smug, kaisei: smug sit, cam: close kaisei}
+- {s: ema, t: …うん。だって写真、ダサいんだもん, e: smile, ema: smile sit, cam: close ema, bgm: comedy, sfx: [laugh]}
+- {s: kaisei, t: お互い様じゃん, e: smile, kaisei: smile sit, cam: two}
+tail: 0.6

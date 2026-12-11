@@ -1,0 +1,28 @@
+id: '14'
+title: [もしも好きな人と目が合うたび, 世界が白黒になったら]
+genre: 学校・青春・胸キュン × 恋愛コメディ
+mood: comedy
+set: classroom:time=day:noFront
+board: 数学 二次関数
+yomi: {七海: ななみ, 航太: こうた, 佐藤: さとう}
+hook: 授業中、目が合った瞬間に世界から色が消える
+chars:
+  nanami: {name: 七海, sex: F, age: 17, h: 1.56, build: slim, hair: ponytail, hc: '#5a3d2b', tie: '#1e88e5', skin: '#f6d8c6', top: {c: '#3b4a6b', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#7b5e57'}, shoes: '#3e2723', socks: '#3b4a6b', acc: ['ribbon #1e88e5'], persona: 元気でごまかすのが下手, rel: 航太の隣の席, voice: {base: f, fm: 1.5, r: 1.15}, pos: [-0.6, -2.15]}
+  kota: {name: 航太, sex: M, age: 17, h: 1.74, build: slim, hair: mush, hc: '#141414', skin: '#ecc9ae', top: {c: '#3b4a6b', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#5d4037'}, shoes: '#1b1b1b', acc: ['tie #1e88e5'], persona: 照れ屋でツッコミ担当, rel: 七海の隣の席, voice: {base: m, fm: 1.5, r: 1.12}, pos: [0.6, -2.15]}
+  sato: {name: 佐藤先生, sex: M, age: 45, h: 1.72, build: sturdy, hair: short, hc: '#555555', skin: '#e0b896', top: {c: '#6d4c41', len: hip, open: true, in: '#f5f5f5'}, bottom: {t: pants, c: '#5d4037'}, shoes: '#2b2b2b', acc: ['glasses #222', 'tie #37474f'], face: [stubble], persona: 厳しそうで照れ屋, rel: 七海たちの数学の先生。山田先生と両想い, voice: {base: m, fm: -3.0, r: 1.0, a: 0.5}, pos: [2.3, -3.7]}
+  yamada: {name: 山田先生, sex: F, age: 30, h: 1.6, build: slim, hair: bun, hc: '#3e2a1e', skin: '#f3d3bf', top: {c: '#e8dcc8', len: hip}, bottom: {t: longskirt, c: '#5d6d7e'}, shoes: '#3e2723', acc: ['glasses #6d4c41'], persona: おっとり, rel: 隣のクラスの先生, voice: {base: f, fm: -1.0, r: 1.0}, pos: [4.0, -3.6]}
+beats:
+- {d: 0.9, nanami: surprise sit face:180 neck:-40, kota: surprise sit face:180 neck:40, sato: normal face:0, yamada: hide, fx: [{tint: mono, dur: 0.9}], sfx: [freeze], cam: two nanami kota yaw=180, bgm: comedy, memo: 目が合った瞬間に世界が白黒になる}
+- {s: nanami, t: …また世界が白黒になった！, e: surprise, nanami: surprise sit neck:0, cam: close nanami}
+- {s: kota, t: 俺もだ。…これで今日5回目, yomi: おれもだ。これできょうごかいめ, e: confused, kota: confused sit neck:0, cam: close kota, fx: [{caption: 両想いの2人の目が合うと、色が消える}]}
+- {s: nanami, t: 5回って…それ、両想いってこと？, yomi: ごかいって、それ、りょうおもいってこと？, hl: [両想い], e: shy, nanami: shy sit neck:-30, cam: two nanami kota yaw=180}
+- {s: kota, t: 見るな見るな、また消える！, e: shy, kota: shy sit neck:-60, cam: close kota}
+- {d: 0.8, nanami: surprise sit neck:-40, kota: surprise sit neck:40, fx: [{tint: mono, dur: 0.8}], sfx: [freeze], cam: two nanami kota yaw=180, memo: また目が合って白黒}
+- {s: sato, t: そこ！授業中に何回白黒にするんだ, e: angry, sato: angry point look:nanami, cam: close sato}
+- {s: nanami, t: す、すみません…！, e: fear, nanami: fear sit neck:0, cam: close nanami}
+- {s: sato, t: まったく、最近の若いもんは…, e: angry, sato: angry arms, yamada: show smile look:sato, cam: close sato}
+- {d: 1.1, sato: surprise face:90 look:yamada, fx: [{tint: mono, dur: 1.1}], sfx: [freeze], cam: two sato yamada, memo: 先生がドアの山田先生と目が合った瞬間、また白黒に}
+- {s: kota, t: …先生、今のって, e: smug, kota: smug sit neck:0, cam: close kota}
+- {s: nanami, t: 先生にも、両想いの人いるじゃん！, hl: [両想い], e: smile, nanami: smile sit neck:0, cam: two nanami kota yaw=180, sfx: [cheer]}
+- {s: sato, t: …授業を、続けます, e: shy, sato: shy lookaway face:0, yamada: hide, cam: face sato, sfx: [laugh]}
+tail: 0.6

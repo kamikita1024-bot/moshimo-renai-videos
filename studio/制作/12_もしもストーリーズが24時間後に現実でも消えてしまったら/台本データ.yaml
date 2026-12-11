@@ -1,0 +1,26 @@
+id: '12'
+title: [もしもストーリーズが24時間後、, 現実でも消えてしまったら]
+genre: SNS × 切ない恋愛
+mood: sad
+set: bedroom:time=day
+yomi: {柚菜: ゆな, 空: そら}
+hook: ストーリーズに載せたマグカップが、光の粒になって現実から消える
+chars:
+  yuna: {name: 柚菜, sex: F, age: 20, h: 1.57, build: slim, hair: halfup, hc: '#7a5236', skin: '#f6d8c6', top: {c: '#a3adb8', len: hip}, bottom: {t: pants, c: '#2c3e50'}, shoes: '#ffffff', acc: [], persona: 強がりで一人で抱えこむ, rel: 空の元カノ。別れて1か月, voice: {base: f, fm: 0.3, r: 1.05}, pos: [-0.6, -0.9]}
+  sora: {name: 空, sex: M, age: 21, h: 1.74, build: slim, hair: mush, hc: '#5a3d2b', skin: '#ebc8ad', top: {c: '#fafafa', len: hip, short: true}, bottom: {t: pants, c: '#4a6fa5'}, shoes: '#ffffff', acc: [], persona: 穏やかで未練がましい, rel: 柚菜の元カレ, voice: {base: m, fm: 1.0, r: 1.02}, pos: [0.2, -0.8]}
+beats:
+- {d: 1.0, yuna: normal phone prop:phone look:cam, sora: hide, cam: close yuna, fx: [{phone: {kind: screen, header: ストーリーズ, icon: photo, photo: おそろいのマグ, c1: '#ffccbc', c2: '#f8bbd0', lines: [24時間後に消えます]}}], bgm: sad}
+- {s: yuna, t: …投稿、っと, e: blank, yuna: blank phone, cam: close yuna, sfx: [pop]}
+- {d: 1.4, cam: at -1.2 1.2 -1.0 -1.95 0.85 -2.4, fx: [{particles: sparkle, area: 0.6, hgt: 1.2, dur: 1.4}, {prop: {name: mug, show: false}, at: 0.6, keep: true}, {caption: ストーリーに載せたものは、現実からも消える}], sfx: [kira@0.5], memo: 机の上のマグが光の粒になって消える}
+- {s: yuna, t: …これで、元カレの物はあと1つ, e: sad, yuna: sad lookdown prop:none, cam: close yuna}
+- {d: 1.2, yuna: sad phone prop:phone, fx: [{phone: {kind: screen, header: ストーリーズ, icon: photo, photo: ふたりの写真, c1: '#90caf9', c2: '#f48fb1', lines: [投稿しますか？]}}], memo: 最後に二人で撮った写真}
+- {s: yuna, t: …これ消したら、本当に終わりなんだよね, e: cry, yuna: cry, cam: slow yuna}
+- {d: 0.9, set: apartment:variant=boy, yuna: hide, sora: show sad phone prop:phone look:cam, cam: close sora, fx: [{caption: 同じころ、元カレの部屋}], memo: 場面転換}
+- {s: sora, t: もらったマフラーも、ペアリングも、もう投稿したのに, e: sad, sora: sad phone, cam: close sora}
+- {s: sora, t: この写真だけは、押せないんだよな, e: sad, sora: sad lookdown, cam: close sora, fx: [{phone: {kind: screen, header: ストーリーズ, icon: photo, photo: ふたりの写真, c1: '#90caf9', c2: '#f48fb1', lines: [投稿しますか？]}}]}
+- {d: 0.9, set: bedroom:time=day, sora: hide, yuna: show cry phone look:cam, cam: close yuna, sfx: [notify], fx: [{notify: {text: sora がストーリーズを更新しました}}]}
+- {s: yuna, t: …え？, e: surprise, yuna: surprise phone, cam: zoom yuna}
+- {d: 1.6, fx: [{phone: {kind: screen, header: sora のストーリーズ, icon: photo, photo: まだ消せない, c1: '#ffffff', c2: '#e0e0e0', lines: [写真はないけど、これだけ]}}], sfx: [ping]}
+- {s: yuna, t: …私も、だよ, e: smilecry, yuna: smilecry phone, cam: slow yuna, bgm: warm}
+- {d: 1.5, yuna: smilecry phone, fx: [{phone: {kind: chat, header: sora, msgs: [{side: out, text: 消せない写真、まだある？, at: 0.2}]}}], sfx: [pop@0.2], memo: ふたりとも最後の1枚だけは載せられずにいた。余韻1.5秒}
+tail: 0.1

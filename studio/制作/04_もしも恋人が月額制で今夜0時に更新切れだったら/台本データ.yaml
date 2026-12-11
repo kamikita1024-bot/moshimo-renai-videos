@@ -1,0 +1,28 @@
+id: '04'
+title: [もしも恋人が月額制で, 今夜0時に更新切れだったら]
+genre: AI・未来 × 切ない恋愛 × どんでん返し
+mood: warm
+set: apartment:variant=future:noodles
+yomi: {悠真: ゆうま, 澪: みお}
+chars:
+  mio: {name: 澪（MIO）, sex: F, age: 21, h: 1.6, build: slim, hair: long, hc: '#b9bdc7', skin: '#f9e9e3', top: {c: '#c9b8e6', t: dress}, bottom: {t: longskirt, c: '#c9b8e6'}, shoes: '#e8e0f5', acc: ['necklace #b2ebf2'], eyes: big, persona: 明るくからかうのが好き。本当は寂しがり, rel: 悠真が契約しているAIパートナー（最後まで伏せる）, voice: {base: f, fm: 1.0, r: 1.05}, pos: [-0.45, -1.45, 0.08]}
+  yuma: {name: 悠真, sex: M, age: 24, h: 1.75, build: normal, hair: messy, hc: '#1a1a1a', skin: '#e8c4a8', top: {c: '#202020', len: hip, hood: true}, bottom: {t: pants, c: '#7d7f85'}, shoes: '#444', face: [stubble], persona: 不器用で優しい。お金はないけど約束は守る, rel: 澪と暮らす恋人, voice: {base: m, fm: -0.5, r: 1.02}, pos: [0.45, -1.45, 0.08]}
+beats:
+- {d: 1.0, mio: smile sit face:0 neck:25, yuma: smile sit face:0 neck:-25, cam: two headroom, bgm: warm, sfx: [laugh], memo: カップ麺を食べて笑い合う日常}
+- {d: 1.2, mio: surprise sit, yuma: surprise sit, fx: [{wire: , dur: 1.0}, {glitch: {i: 1.5}, dur: 1.0}, {holo: {x: 540, y: 610, zeroScene: 12, prefix: '更新まで '}, keep: true, id: cd}], sfx: [glitch], cam: two headroom shake, bgm: sf, memo: 部屋がワイヤーフレームに崩れ、カウントダウンが出る}
+- {s: mio, t: …もう時間か, e: sad, mio: sad sit neck:25, cam: close mio headroom, bgm: sad}
+- {s: yuma, t: 延長…できなかった。ごめん, e: sad, yuma: sad sit lookdown, cam: close yuma headroom, fx: [{caption: 2045年 恋人は“月額制”}]}
+- {s: mio, t: いいよ。今月ずっとカップ麺だったもんね, e: smile, mio: smile sit neck:25, yuma: sad sit neck:-25, cam: two headroom, fx: [{caption: 更新しないと、記憶は初期化されます}]}
+- {s: mio, t: 私さ、悠真のこと忘れたくない, e: sad, mio: sad holdhand, cam: close mio headroom}
+- {s: yuma, t: 大丈夫。俺が全部覚えてるから, e: smilecry, yuma: smilecry holdhandL, cam: close yuma headroom}
+- {s: mio, t: …それがやなの。悠真だけ覚えてるのが, hl: [悠真だけ], e: cry, mio: cry sit, cam: slow mio headroom}
+- {d: 1.3, mio: blank sit, fx: [{particles: code, who: mio, area: 1.0, hgt: 2.0, keep: true, id: c}, {fade: mio, op: 0.55, keep: true}, {card: 澪がAI, color: '#00b8d4', dur: 1.2}], cam: close mio headroom, sfx: [glitch], memo: 更新切れになるのは澪のほう＝澪がAIだった}
+- {s: mio, t: ねえ。次の私にも、カップ麺おごってね, e: smilecry, mio: smilecry sit neck:25, cam: close mio headroom}
+- {s: yuma, t: …何回でも, e: cry, yuma: cry sit, cam: face yuma headroom, sfx: [beep@0.6]}
+- {d: 1.0, fx: [{flash: {dur: 1.0}}, {stop: holo}, {stop: particles}, {stop: fade}], sfx: [whiteout], bgm: stop, cam: two, memo: 0時。画面が白くはじける}
+- {d: 0.6, mio: closed sit face:0, fx: [{tint: bright, dur: 0.6}], cam: close mio}
+- {s: mio, t: はじめまして。あなたのパートナーAI、ミオです, sub: はじめまして。あなたのパートナーAI、MIOです, e: smile, mio: smile sit face:0 neck:0 look:cam, cam: face mio, sfx: [chime], bgm: warm}
+- {s: yuma, t: …はじめまして, e: smilecry, yuma: smilecry sit neck:-25, cam: close yuma}
+- {d: 1.2, mio: confused phoneshow, fx: [{words: {text: 悠真を もう一回 好きになる, who: mio, dy: 150, size: 50, color: '#b3e5fc'}, dur: 3.6}], cam: close mio, sfx: [kira], memo: 手のひらに消えずに残った光の文字}
+- {s: mio, t: …なんでだろ。あなたのこと、知ってる気がする, e: confused, mio: confused sit neck:25, cam: close mio}
+tail: 0.3

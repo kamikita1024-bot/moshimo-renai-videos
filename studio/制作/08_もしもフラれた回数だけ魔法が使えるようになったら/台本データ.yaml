@@ -1,0 +1,27 @@
+id: '08'
+title: [もしもフラれた回数だけ, 魔法が使えるようになったら]
+genre: 恋愛コメディ × 魔法
+mood: comedy
+set: park
+yomi: {花音: かのん, 晴樹: はるき}
+hook: ほうきに乗った男子が空から突然現れて告白する
+chars:
+  haruki: {name: 晴樹, sex: M, age: 21, h: 1.72, build: slim, hair: messy, hc: '#5a3d2b', skin: '#eac6aa', top: {c: '#3e8e5a', len: hip, hood: true}, bottom: {t: pants, c: '#3b5b8a'}, shoes: '#ffffff', acc: [], persona: ポジティブでめげない。ちょっと抜けている, rel: 花音に片想い中の大学生。99回フラれている, alts: {wizard: {top: '#4a148c', bottom: '#311b92', hat: witch}}, voice: {base: m, fm: 1.5, r: 1.15}, pos: [3.4, -0.9]}
+  kanon: {name: 花音, sex: F, age: 21, h: 1.6, build: slim, hair: long, hc: '#161616', skin: '#f6dac8', top: {c: '#d9c2a3', len: hip}, bottom: {t: longskirt, c: '#7b8f6a'}, shoes: '#5d4037', acc: ['earrings #ffffff'], persona: 冷静でツッコミ上手。優しい, rel: 晴樹と同じ大学, voice: {base: f, fm: 0.0, r: 1.1}, pos: [-0.5, -0.6]}
+beats:
+- {d: 1.0, pos: {haruki: [0.55, -0.6]}, haruki: smile broom prop:broom look:kanon, kanon: surprise backstep look:haruki, fx: [{float: haruki, h: 1.2, keep: true}, {outfit: haruki, alt: wizard, keep: true}, {particles: sparkle, who: haruki, area: 1.5, hgt: 2, keep: true, id: s}], cam: two, sfx: [magic, whoosh], bgm: comedy, memo: ほうきで空から突然やってくる}
+- {s: haruki, t: 花音さん！ずっと好きでした！, hl: [好き], e: smile, haruki: smile broom, cam: close haruki}
+- {s: kanon, t: …いや、まず降りて？, e: confused, kanon: confused tilt, cam: close kanon}
+- {d: 0.8, haruki: smile prop:none, fx: [{float: haruki, h: 0, ramp: 0.5, keep: true}, {holo: haruki, text: MP 99, color: '#b388ff', keep: true, id: mp}, {stop: particles}], cam: two, sfx: [pop@0.5]}
+- {s: haruki, t: 99回フラれて、最強の魔法使いになりました, yomi: きゅうじゅうきゅうかいフラれて、さいきょうのまほうつかいになりました, e: smug, haruki: smug arms, cam: two headroom, fx: [{caption: フラれるたびに魔力が1増える世界}]}
+- {s: kanon, t: それ、自慢になる？, e: confused, kanon: confused arms, cam: close kanon}
+- {s: haruki, t: 100回目の告白。今度こそ、本気です, yomi: ひゃっかいめのこくはく。こんどこそ、ほんきです, e: normal, haruki: normal offer prop:flower, cam: two headroom, fx: [{magic: haruki, keep: true}], sfx: [magic]}
+- {s: kanon, t: …付き合ったら、魔力なくなるけどいいの？, e: normal, kanon: normal tilt, cam: close kanon}
+- {s: haruki, t: 魔法より、花音さんがいい, hl: [花音さん], e: shy, haruki: shy offer, cam: slow haruki, bgm: kyun}
+- {d: 0.8, kanon: shy, cam: close kanon, sfx: [heartbeat]}
+- {s: kanon, t: …じゃあ、よろしくお願いします, e: shy, kanon: shy bow, cam: two headroom, fx: [{particles: hearts, area: 3, hgt: 3, keep: true, id: h}, {stop: magic}]}
+- {s: haruki, t: やったー！記念に空のデートへ！, e: smile, haruki: smile cheer prop:broom, cam: two headroom, fx: [{float: haruki, h: 1.3, keep: true, ramp: 0.5}, {holo: haruki, text: MP 0, color: '#ff5252', keep: true, id: mp}, {stop: particles}], sfx: [boing_up]}
+- {d: 1.0, haruki: fear flail prop:none, fx: [{float: haruki, h: 0, ramp: 0.3, keep: true}, {card: ドサッ, color: '#ff5252', at: 0.3, dur: 0.7}], sfx: [fall, bonk@0.35], cam: two shake, bgm: stop, memo: 魔力ゼロで落ちる}
+- {s: kanon, t: …ほうきは、歩いて持って帰ろっか, yomi: ほうきは、あるいてもってかえろっか, e: smile, kanon: smile, haruki: smilecry, cam: two, bgm: comedy}
+- {s: haruki, t: …はい, e: smilecry, haruki: smilecry bow, cam: close haruki, sfx: [laugh]}
+tail: 0.4

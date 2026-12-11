@@ -1,0 +1,31 @@
+id: '02'
+title: [もしも嘘をつくとペアリングが, 締まる世界だったら]
+genre: 浮気・修羅場 × 魔法 × どんでん返し
+mood: tense
+set: apartment:variant=couple
+yomi: {拓海: たくみ, 結衣: ゆい}
+chars:
+  yui: {name: 結衣, sex: F, age: 22, h: 1.6, build: slim, hair: wolf, hc: '#6b4423', skin: '#f3d3bf', top: {c: '#f2eee6', len: hip}, bottom: {t: pants, c: '#d6c3a1'}, shoes: '#e9e2d8', acc: ['ring #dfe6e9', 'earrings #ffffff'], eyes: tsuri, persona: 気が強く、思ったことはすぐ口に出す, rel: 拓海と同棲2年目の恋人, voice: {base: f, fm: -0.5, r: 1.1}, pos: [-0.35, 0.25]}
+  takumi: {name: 拓海, sex: M, age: 23, h: 1.76, build: normal, hair: undercut, hc: '#151515', skin: '#eac7ad', top: {c: '#8a8f98', len: hip, hood: true}, bottom: {t: pants, c: '#22252b'}, shoes: '#ededed', acc: ['ring #dfe6e9'], persona: 口数が少なく我慢をためこむ, rel: 結衣と同棲中。半年前に誓いのペアリングを買った, voice: {base: m, fm: -1.0, r: 1.05}, pos: [0.45, -1.45, 0.08]}
+beats:
+- {s: yui, t: 昨日の夜、誰といたの？, e: angry, yui: angry point look:takumi, takumi: blank sit face:0 neck:-20, cam: face yui shake, sfx: [thump], bgm: tense, memo: 修羅場の途中から始める}
+- {s: takumi, t: だから、バイトの先輩と飲んでたって, e: blank, takumi: blank sit lookaway, cam: ots yui takumi}
+- {d: 0.8, cam: close takumi, takumi: blank sit, fx: [{caption: 嘘をつくと締まる“誓いのペアリング”}], memo: 拓海の指輪は光らない}
+- {s: yui, t: これ、嘘ついたら締まるんだからね, e: angry, yui: angry phoneshow, cam: close yui, fx: [{caption: 嘘をつくと締まる“誓いのペアリング”}]}
+- {s: takumi, t: …知ってるよ, e: sad, takumi: sad sit neck:-20, cam: close takumi}
+- {s: yui, t: 私なんか昨日、ずっと一人で家で待ってたのに, e: sad, yui: sad arms, cam: two}
+- {d: 1.0, takumi: fear sit, fx: [{glow: takumi, i: 1.8, color: '#ff1744', ramp: 0.15, dur: 1.0}, {card: ギュッ, color: '#ff1744', dur: 0.9}, {tint: red, dur: 0.4}], sfx: [crack, heartbeat@0.3], cam: zoom takumi, memo: 拓海の指輪が赤く光って締まる（見る人は拓海の嘘だと思う）}
+- {s: yui, t: ほら光った！やっぱ嘘じゃん！, hl: [嘘], e: angry, yui: angry point, cam: two}
+- {s: yui, t: …なんか言ってよ！, e: angry, yui: angry arms, cam: close yui}
+- {s: takumi, t: …俺は、浮気してない, e: sad, takumi: sad sit lookdown, cam: close takumi, pre: 0.4, memo: どちらの指輪も光らない＝本当}
+- {d: 0.8, takumi: sad idle, pos: {takumi: [0.45, -0.75]}, cam: two, memo: 拓海が立ち上がり指輪を外す}
+- {s: takumi, t: これさ。嘘ついた本人じゃなくて…相手の指輪が締まるんだよ, hl: [相手の指輪], e: sad, takumi: sad phoneshow, cam: slow takumi, bgm: stop, sfx: [stinger@0.2]}
+- {d: 1.8, fx: [{phone: {kind: chat, header: 結衣 → 拓海, dark: true, msgs: [{side: out, text: 今日残業〜, at: 0.0}, {side: out, text: 女子会！遅くなる, at: 0.55}, {side: out, text: 昨日は家にいたよ, at: 1.1}]}}], sfx: [thump@0.05, thump@0.6, thump@1.15], memo: 回想。結衣がメッセージを送るたびに拓海の指輪が締まっていた}
+- {s: takumi, t: …昨日、一人で家にいたんだよね？, e: blank, takumi: blank, cam: ots takumi yui, bgm: sad, fx: [{caption: 嘘をつくと“相手の”指輪が締まる}]}
+- {s: yui, t: …うん, e: fear, yui: fear lookdown, cam: face yui, pre: 0.3}
+- {d: 0.8, fx: [{glow: takumi, i: 2.2, color: '#ff1744', ramp: 0.1, dur: 0.8}, {card: パキン, color: '#ff1744', dur: 0.8}], sfx: [crack], cam: close takumi shake, memo: 拓海の指輪が割れる}
+- {s: takumi, t: …もう、好きじゃないから, e: sad, takumi: sad lookaway, cam: close takumi, fx: [{glow: yui, i: 0.6, color: '#ff1744', dur: 1.6}], memo: このとき結衣の指輪がかすかに光る}
+- {d: 0.9, pos: {takumi: [1.8, 2.9]}, takumi: sad, yui: sad lookdown, cam: two, sfx: [steps]}
+- {d: 0.4, takumi: hide, sfx: [door], cam: close yui}
+- {d: 2.2, yui: surprise phoneshow look:cam, fx: [{glow: yui, i: 2.0, color: '#ff1744', keep: true}, {caption: 最後に光ったのは、誰の嘘？}], cam: slow yui, sfx: [ping], memo: 結衣の指輪が光る＝「もう好きじゃない」は嘘。結末理解のため2.2秒残す}
+tail: 0.1

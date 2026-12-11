@@ -1,0 +1,30 @@
+id: '05'
+title: [もしも恋人と人生を, 入れ替えるボタンがあったら]
+genre: 格差恋愛 × 大逆転・どんでん返し
+mood: kyun
+set: riverbank
+yomi: {颯太: そうた, 麗華: れいか}
+chars:
+  reika: {name: 麗華, sex: F, age: 23, h: 1.62, build: slim, hair: curly, hc: '#101010', skin: '#f6dccb', top: {c: '#f3efe6', len: hip}, bottom: {t: skirt, c: '#f3efe6'}, shoes: '#d4af37', acc: ['earrings #fffaf0'], persona: 上品だけど素直。肝がすわっている, rel: 颯太と交際1年。父に交際を反対されている, alts: {swapped: {top: '#2f3e5c', bottom: '#2f3e5c'}}, voice: {base: f, fm: -0.3, r: 1.08}, pos: [-0.45, 0.3]}
+  sota: {name: 颯太, sex: M, age: 23, h: 1.76, build: sturdy, hair: short, hc: '#a0703f', skin: '#e3bd9c', top: {c: '#6f8fb5', len: hip, open: true, in: '#2f3e5c'}, bottom: {t: pants, c: '#2f3e5c'}, shoes: '#3e2723', acc: [bandage], persona: 明るくて一途。思い込んだらまっすぐ, rel: 町工場勤め。麗華の恋人, alts: {swapped: {top: '#f3efe6', bottom: '#f3efe6'}}, voice: {base: m, fm: 1.0, r: 1.12}, pos: [0.45, 0.3]}
+beats:
+- {d: 1.1, sota: smile kneel prop:ringbox, reika: surprise look:sota, cam: two, bgm: kyun, sfx: [chime], memo: プロポーズかと思う構図}
+- {d: 0.7, sota: smile kneel prop:box, cam: close sota, sfx: [scratch], bgm: stop, memo: 箱の中身は赤い押しボタン}
+- {s: reika, t: ……え、ボタン？, e: confused, reika: confused tilt, cam: close reika}
+- {s: sota, t: 押すと、俺と麗華の人生が入れ替わる, e: normal, sota: normal kneel prop:box, cam: ots reika sota, bgm: mystery, fx: [{caption: 人生交換ボタン（1人1回まで）}]}
+- {s: sota, t: 俺が金持ちになれば、お父さんも認めてくれるだろ, e: smile, cam: close sota}
+- {s: reika, t: …私が貧乏になるのはいいんだ？, e: jealous, reika: jealous arms, cam: close reika}
+- {s: sota, t: そしたら今度は、俺が迎えに行く, hl: [迎えに行く], e: smile, sota: smile idle prop:box, cam: two, fx: [{caption: ※押されたほうは、前の人生を忘れる}]}
+- {d: 1.4, reika: smile reach look:sota, sfx: [click@0.4, magic@0.5, whoosh@0.6], fx: [{particles: gold, who: sota, area: 2.5, hgt: 3, at: 0.4, dur: 1.0}, {outfit: reika, alt: swapped, at: 0.8, keep: true}, {outfit: sota, alt: swapped, at: 0.8, keep: true}, {flash: {at: 0.75, dur: 0.4}}], cam: orbit, bgm: comedy, memo: 麗華がボタンを押し、服が入れ替わる}
+- {s: sota, t: …マジかよ, e: surprise, sota: surprise phone prop:phone, reika: smile idle, cam: close sota, fx: [{holo: sota, text: 残高 ¥8,000,000,000, color: '#ffd54f'}]}
+- {s: sota, t: これでお父さんに会いに——, e: smile, sota: smile cheer prop:none, cam: two}
+- {s: reika, t: ねえ颯太。そのボタン、もう一回押してみて, e: normal, reika: normal, cam: close reika, bgm: mystery}
+- {d: 1.2, sota: confused reach prop:box, sfx: [click@0.3], cam: close sota, bgm: stop, memo: もう一度押しても何も起きない}
+- {s: reika, t: でしょ。私、去年もう押してるから, e: smug, reika: smug, cam: slow reika, sfx: [stinger]}
+- {d: 1.6, fx: [{tint: sepia, dur: 1.6}, {card: 1年前, color: '#6d4c41', dur: 1.2}], reika: smile reach prop:box, sota: normal prop:none, cam: two, sfx: [whoosh], memo: 回想。作業着の麗華がボタンを押し、スーツ姿の颯太と入れ替わった}
+- {s: reika, t: 最初にお金持ちだったの、颯太のほうだよ, e: smile, reika: smile prop:none, cam: close reika, bgm: warm}
+- {s: sota, t: …は？, e: confused, sota: confused tilt, cam: zoom sota}
+- {s: reika, t: あの時も言ってた。今度は俺が迎えに行くって, sub: あの時も言ってた。「今度は俺が迎えに行く」って, e: smile, cam: two}
+- {s: reika, t: おかえり, e: smile, reika: smile holdhand, sota: confused holdhandL, cam: close reika}
+- {d: 1.8, fx: [{phone: {kind: screen, header: 箱のふたの裏, icon: photo, photo: '1998', c1: '#c8a27a', c2: '#8d6e63', lines: [同じ河川敷、同じ箱のカップル, このボタン、何人目？]}}], sfx: [ping], memo: 箱の中の古い写真。考察の余韻として1.8秒}
+tail: 0.1

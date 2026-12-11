@@ -1,0 +1,29 @@
+id: '15'
+title: [もしも結婚相手をAIが, 抽選で決める国だったら]
+genre: AI・未来 × 三角関係 × 恋愛コメディ
+mood: sf
+set: office
+yomi: {光: ひかり, 凛: りん, 健太: けんた}
+hook: 20歳の誕生日、AIの抽選で親友とマッチしてしまう
+chars:
+  hikari: {name: 光, sex: F, age: 20, h: 1.58, build: slim, hair: long, hc: '#141414', skin: '#f6dac9', top: {c: '#f5e6ca', len: hip}, bottom: {t: longskirt, c: '#22335c'}, shoes: '#3e2723', acc: ['earrings #ffffff'], persona: まじめで行動派, rel: 健太の彼女。凛の親友, voice: {base: f, fm: 0.5, r: 1.12}, pos: [-0.2, 1.2]}
+  kenta: {name: 健太, sex: M, age: 20, h: 1.75, build: normal, hair: short, hc: '#6b4423', skin: '#e9c6aa', top: {c: '#5d8fbf', len: hip}, bottom: {t: pants, c: '#2b2b2b'}, shoes: '#ffffff', acc: [], persona: 気が弱いけど一途, rel: 光の彼氏, voice: {base: m, fm: 0.5, r: 1.08}, pos: [0.6, 1.3]}
+  rin: {name: 凛, sex: F, age: 20, h: 1.63, build: normal, hair: bob, hc: '#2a2a2a', skin: '#f2d0b6', top: {c: '#e57373', len: hip, hood: true}, bottom: {t: pants, c: '#37474f'}, shoes: '#ffffff', acc: [], persona: サバサバしていて友達思い, rel: 光の親友, voice: {base: f, fm: -1.0, r: 1.12}, pos: [-1.0, 1.2]}
+  ai: {name: 窓口AI, sex: F, age: 0, h: 1.0, build: normal, hair: bald, hc: '#ccc', skin: '#eceff1', top: {c: '#eceff1'}, bottom: {t: pants, c: '#eceff1'}, shoes: '#eceff1', persona: ていねいだが恋に悩んでいる, rel: 抽選センターの受付AI, voice: {base: f, fm: 3.0, r: 0.98, a: 0.6}, pos: [0, -6]}
+beats:
+- {d: 1.2, ai: hide, hikari: surprise phone prop:phone look:cam, kenta: normal look:hikari, rin: normal look:hikari, cam: close hikari, fx: [{phone: {kind: screen, header: AI結婚抽選 結果, big: 'マッチ：凛', bigColor: '#00838f', lines: [あなたの結婚相手が決まりました]}}], sfx: [chime], bgm: sf}
+- {s: hikari, t: え、私の結婚相手…凛！？, hl: [凛], e: surprise, hikari: surprise prop:none look:rin, cam: close hikari}
+- {s: rin, t: いや、なんで私たち！？, e: surprise, rin: surprise shrug look:hikari, cam: close rin, fx: [{caption: 20歳になると、AIが結婚相手を抽選で決める国}]}
+- {s: kenta, t: 俺、彼氏なんだけど…, e: sad, kenta: sad, cam: close kenta}
+- {d: 0.9, pos: {hikari: [-0.2, -2.7], kenta: [0.6, -2.6], rin: [-1.0, -2.6]}, hikari: normal walk, cam: wide, sfx: [steps], memo: 三人で取り消しの申請へ}
+- {s: hikari, t: すみません！抽選の取り消しをお願いします！, e: angry, hikari: angry bow look:cam face:180, kenta: normal face:180, rin: normal face:180, cam: two hikari kenta yaw=180}
+- {s: ai, t: 申請理由を、どうぞ, e: normal, cam: at 0 1.75 -2.0 0 1.6 -4.3, sfx: [beep]}
+- {s: kenta, t: 俺たち、本気で付き合ってるんです, e: normal, kenta: normal holdhandL face:180, hikari: shy holdhand face:180, cam: two hikari kenta yaw=180}
+- {s: rin, t: 私も、こいつらの邪魔したくない, e: smile, rin: smile arms face:180, cam: close rin}
+- {d: 1.0, sfx: [beep, beep@0.3, buzz@0.6], cam: at 0 1.75 -2.0 0 1.6 -4.3, fx: [{holo: {x: 540, y: 700, text: 審査中…, color: '#00e5ff'}, dur: 1.0}], memo: AIが処理中}
+- {s: ai, t: 承認しました。…実は私も、抽選に外れまして, hl: [外れまして], e: normal, cam: at 0 1.75 -2.0 0 1.6 -4.3, sfx: [chime]}
+- {s: hikari, t: …え、AIにも抽選あるの？, yomi: え、エーアイにも、ちゅうせんあるの？, e: confused, hikari: confused tilt face:180, cam: two hikari kenta yaw=180}
+- {s: ai, t: 好きだった窓口2番のAIが、別のAIと…, yomi: すきだった、まどぐちにばんのエーアイが、べつのエーアイと, e: sad, cam: at 0 1.75 -2.0 0 1.6 -4.3, bgm: sad, fx: [{particles: code, area: 1.2, hgt: 2.0, dur: 2.6}], memo: AIが泣き出す}
+- {d: 0.7, fx: [{card: えぇ…, color: '#00838f', dur: 0.7}], hikari: confused face:180, kenta: confused face:180, rin: confused face:180, cam: two hikari rin yaw=180}
+- {s: rin, t: …AIが一番、恋してない？, yomi: エーアイがいちばん、こいしてない？, e: smile, rin: smile face:180, cam: close rin, sfx: [laugh], bgm: comedy}
+tail: 0.6

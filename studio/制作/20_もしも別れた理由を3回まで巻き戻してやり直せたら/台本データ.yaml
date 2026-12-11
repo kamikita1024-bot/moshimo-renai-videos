@@ -1,0 +1,27 @@
+id: '20'
+title: [もしも別れた理由を3回まで, 巻き戻してやり直せたら]
+genre: タイムリープ × 切ない恋愛 × 感動
+mood: sad
+set: amusement
+yomi: {千尋: ちひろ, 大和: やまと}
+hook: 観覧車の前で「別れよう」→ 時間が巻き戻る
+chars:
+  chihiro: {name: 千尋, sex: F, age: 21, h: 1.58, build: slim, hair: long, hc: '#6b4423', skin: '#f6dac9', top: {c: '#f5f5f5', len: hip}, bottom: {t: longskirt, c: '#5d4037'}, shoes: '#3e2723', acc: ['scarf #c62828'], persona: 負けず嫌いでケンカっ早い。本当は甘えたい, rel: 大和の彼女, voice: {base: f, fm: 0.5, r: 1.12}, pos: [-0.45, 0.4]}
+  yamato: {name: 大和, sex: M, age: 22, h: 1.78, build: normal, hair: short, hc: '#141414', skin: '#e9c6aa', top: {c: '#6b705c', len: knee}, bottom: {t: pants, c: '#3e3e3e'}, shoes: '#1b1b1b', acc: ['scarf #8d8d8d'], persona: 優しくて大事なことを言わない, rel: 千尋の彼氏, voice: {base: m, fm: -0.5, r: 1.0}, pos: [0.45, 0.4]}
+beats:
+- {s: yamato, t: …もう、別れよう, pre: 0.3, e: sad, yamato: sad lookaway, chihiro: surprise look:yamato, cam: two, bgm: sad}
+- {s: chihiro, t: …なんで！？私がケンカばっかりしたから？, e: angry, chihiro: angry, cam: close chihiro}
+- {d: 1.0, fx: [{glitch: {i: 1.2}, dur: 0.6}, {flash: {color: '#b3e5fc', dur: 0.6}}, {card: 巻き戻し1, color: '#0277bd', dur: 1.0}], sfx: [glitch, whoosh], cam: two, chihiro: normal, memo: タイムリープ（1回目）}
+- {s: chihiro, t: ごめん、もうケンカしない。だから…, e: sad, chihiro: sad reach, cam: close chihiro, fx: [{caption: 別れの場面だけ、3回やり直せる}]}
+- {s: yamato, t: …ちがうんだ。別れよう, e: sad, yamato: sad lookaway, cam: close yamato}
+- {d: 1.0, fx: [{glitch: {i: 1.2}, dur: 0.6}, {flash: {color: '#b3e5fc', dur: 0.6}}, {card: 巻き戻し2, color: '#0277bd', dur: 1.0}], sfx: [glitch, whoosh], cam: two, memo: タイムリープ（2回目）}
+- {s: chihiro, t: じゃあ、私のどこがダメ？全部直すから！, e: cry, chihiro: cry reach, cam: close chihiro}
+- {s: yamato, t: …千尋は、何も悪くないよ, e: sad, yamato: sad, cam: close yamato}
+- {d: 1.0, fx: [{glitch: {i: 1.5}, dur: 0.6}, {flash: {color: '#f8bbd0', dur: 0.6}}, {card: ラスト, color: '#d81b60', dur: 1.0}], sfx: [glitch, whoosh], cam: two, bgm: stop, memo: タイムリープ（3回目）}
+- {d: 2.0, chihiro: confused lookdown, fx: [{phone: {kind: screen, header: 大和のスマホ, big: 入院のご案内, lines: ['手術日：来月10日', '入院期間：半年ほど']}}], sfx: [ping], memo: 3回目、大和のスマホの通知に気づく}
+- {s: chihiro, t: …これ、どういうこと？, e: fear, chihiro: fear look:yamato, cam: close chihiro, bgm: sad}
+- {s: yamato, t: 半年、会えない。待たせたくなかったんだ, e: cry, yamato: cry, cam: slow yamato}
+- {s: chihiro, t: …ばか。3回もやり直して、やっと分かった, yomi: ばか。さんかいもやりなおして、やっとわかった, e: cry, chihiro: cry, cam: close chihiro}
+- {s: chihiro, t: 別れない。半年くらい、待てるよ, hl: [待てるよ], e: smilecry, chihiro: smilecry hug, yamato: cry hug, pos: {chihiro: [-0.2, 0.4], yamato: [0.2, 0.4]}, cam: two, bgm: warm, fx: [{particles: sparkle, area: 3, hgt: 3, keep: true}]}
+- {d: 1.4, cam: wide, memo: 観覧車の光の中、抱き合う二人を引きで。余韻1.4秒}
+tail: 0.1

@@ -1,0 +1,24 @@
+id: '07'
+title: [もしも別れを告げられた, 瞬間に時間が止まったら]
+genre: 切ない恋愛・失恋 × 超能力
+mood: sad
+set: station
+yomi: {陸: りく, 小春: こはる}
+chars:
+  koharu: {name: 小春, sex: F, age: 22, h: 1.6, build: slim, hair: halfup, hc: '#121212', skin: '#f5d8c6', top: {c: '#cdb08a', len: knee, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#3b3b3b'}, shoes: '#4e342e', acc: [], persona: 芯が強く、泣き顔を見せたくない, rel: 陸と4年付き合った恋人。海外の大学院に合格している, voice: {base: f, fm: 0.0, r: 1.05}, pos: [-0.33, 0.6]}
+  riku: {name: 陸, sex: M, age: 22, h: 1.77, build: normal, hair: short, hc: '#141414', skin: '#e8c6ab', top: {c: '#1f2a44', len: knee}, bottom: {t: pants, c: '#2e2e2e'}, shoes: '#1b1b1b', acc: ['scarf #8d8d8d'], persona: 不器用で優しい。自分の気持ちを後回しにする, rel: 小春の恋人, voice: {base: m, fm: -0.5, r: 1.0}, pos: [0.33, 0.6]}
+beats:
+- {s: riku, t: ……別れよう, pre: 0.5, e: sad, riku: sad umbrella prop:umbrella look:koharu, koharu: normal, cam: two, bgm: sad, sfx: [rain], memo: 一本の傘の下}
+- {d: 1.2, koharu: surprise, riku: sad umbrella frozen, fx: [{timestop: , keep: true}, {words: {text: 別れよう, who: riku, above: true, size: 84}, keep: true, id: w}], sfx: [freeze], bgm: stop, cam: close riku, memo: 言い終えた瞬間、雨粒と街が止まり、言葉が文字になって残る}
+- {s: koharu, t: …なに、これ, e: confused, koharu: confused reach, cam: orbit, fx: [{caption: フラれた瞬間、私以外の時間が止まった}]}
+- {s: koharu, t: …言い直してよ、ばか, e: sad, koharu: sad grab, cam: close koharu, sfx: [crack], fx: [{words: {parts: [別, れよう], offsets: [[-60, 0], [0, 0]], rot: [0.5, 0], fall: [0], who: riku, above: true, size: 84}, keep: true, id: w}], memo: 「別」の字をむしり取って投げる}
+- {d: 2.6, fx: [{phone: {kind: screen, header: 陸 → 健太（下書き）, lines: [小春の留学、俺がいたら, あいつ絶対行かない。, だから今日、ちゃんとフる]}}], sfx: [ping], memo: 陸のポケットで光るスマホに送信前の下書き}
+- {d: 0.9, riku: cry umbrella frozen, cam: face riku, memo: 陸の頬に止まったままの涙}
+- {s: koharu, t: …ずるいよ。泣きながらフるとか, e: smilecry, koharu: smilecry touch, cam: close koharu, bgm: sad, fx: [{particles: sparkle, who: koharu, area: 0.6, hgt: 1, n: 12, dur: 2.5}]}
+- {d: 1.0, koharu: sad reach, fx: [{words: {text: 別れよう, who: riku, above: true, size: 84}, keep: true, id: w}], sfx: [kira], cam: two, memo: 「別」を拾って元に戻す}
+- {s: koharu, t: …ありがと, e: smilecry, koharu: smilecry, cam: close koharu}
+- {d: 0.8, riku: sad umbrella unfrozen, fx: [{stop: timestop}, {stop: words}], sfx: [resume, rain], cam: two, memo: 時間が動き出す}
+- {s: koharu, t: うん、わかった, hl: [わかった], e: smilecry, cam: close koharu}
+- {d: 0.6, riku: surprise umbrella, cam: close riku}
+- {d: 2.2, pos: {koharu: [-2.2, 3.6]}, koharu: smilecry, cam: two, fx: [{caption: 時間が動いても、この涙だけは止まったまま}], memo: 指先に陸の涙を乗せたまま歩き去る。余韻2.2秒}
+tail: 0.1

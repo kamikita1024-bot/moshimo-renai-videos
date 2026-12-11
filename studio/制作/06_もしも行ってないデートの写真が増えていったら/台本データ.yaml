@@ -1,0 +1,29 @@
+id: '06'
+title: [もしも行ってないデートの, 写真が増えていったら]
+genre: 恋愛ホラー・ミステリー × SNS
+mood: horror
+set: apartment:variant=boy
+facelight: 1.3
+yomi: {大翔: ひろと, 莉子: りこ}
+chars:
+  riko: {name: 莉子, sex: F, age: 19, h: 1.57, build: slim, hair: wolf, hc: '#b07a7a', skin: '#f4d6c4', top: {c: '#1e1e1e', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#2b2b2b'}, shoes: '#ffffff', acc: ['necklace #dfe6e9'], persona: 好奇心が強いけどビビり, rel: 大翔と付き合って3か月, voice: {base: f, fm: 0.5, r: 1.12}, pos: [-0.45, -1.45, 0.08]}
+  hiroto: {name: 大翔, sex: M, age: 20, h: 1.75, build: normal, hair: messy, hc: '#141414', skin: '#ecc9ae', top: {c: '#d8c3a5', len: hip}, bottom: {t: pants, c: '#6f6f6f'}, shoes: '#ffffff', acc: ['scarf #f4f4f4'], persona: おだやかで写真好き。怖いときほど平気なふり, rel: 莉子の彼氏, voice: {base: m, fm: 0.5, r: 1.08}, pos: [0.45, -1.45, 0.08]}
+beats:
+- {d: 1.5, riko: normal sitphone face:0 prop:phone, hiroto: normal sit face:0 neck:-20, cam: two, fx: [{phone: {kind: photos, header: 写真, items: [{date: 12月24日, label: イルミ, c1: '#1a237e', c2: '#4a148c'}]}}], bgm: horror, sfx: [freeze], memo: まだ来ていない12/24のデート写真}
+- {d: 1.0, cam: at 1.4 1.55 1.6 3.4 1.6 1.6, fx: [{caption: 今日は、12月17日}], sfx: [thump], memo: 壁のカレンダーは12月17日}
+- {s: riko, t: ねえ、これいつ撮ったの？, e: confused, riko: confused sitphone neck:20, cam: two}
+- {s: hiroto, t: …撮ってない。まだ行ってないじゃん, e: confused, hiroto: confused sit neck:-20, cam: close hiroto}
+- {d: 1.6, fx: [{phone: {kind: photos, header: 写真, items: [{date: 12/24, label: イルミ}, {date: 12/31, label: 水族館, c1: '#006064', c2: '#00838f'}, {date: 1/1, label: 初詣, c1: '#b71c1c', c2: '#ff8f00'}, {date: 1/14, label: 観覧車, c1: '#311b92', c2: '#880e4f', at: 1.0}]}}], sfx: [pop@1.0], memo: 未来の日付の写真が勝手に増える}
+- {s: hiroto, t: え、今…増えた？, e: fear, hiroto: fear sit, cam: zoom hiroto}
+- {d: 1.8, fx: [{phone: {kind: photos, header: 写真, items: [{date: 1月, label: 手つなぎ}, {date: 2月, gap: 0.12, label: となり}, {date: 3月, gap: 0.3, far: true, label: 遠く}]}}], sfx: [heartbeat, heartbeat@0.9], memo: 日付が進むほど二人の距離が離れていく}
+- {s: riko, t: …なんか、どんどん大翔が遠くなってない？, e: fear, riko: fear sitphone neck:20, cam: close riko}
+- {s: hiroto, t: ただのバグだって, e: smile, v: {fm: 1.0}, hiroto: smile sit, cam: close hiroto, memo: 作り笑い。声が少し震える}
+- {d: 1.5, fx: [{phone: {kind: photos, header: 写真, items: [{date: 今日 21:47, label: 窓の外から, c1: '#0d1b2a', c2: '#1b263b'}]}}], sfx: [pop], bgm: stop, memo: 最新の写真は窓の外からこのソファの二人を撮ったもの}
+- {d: 1.8, riko: fear sit turnback, hiroto: fear sit turnback, cam: at 0 1.25 1.6 0 1.3 -3.4, fx: [{vignette: {i: 0.8}}], memo: 二人で窓を振り返る。誰もいない}
+- {d: 0.8, fx: [{card: カシャッ, color: '#ffffff', bg: 'rgba(0,0,0,0.85)', dur: 0.7}, {flash: {dur: 0.25}}], sfx: [shutter], cam: two shake, riko: fear sit, hiroto: fear sit, memo: 誰も触れていないスマホからシャッター音}
+- {d: 1.0, hiroto: hide, fx: [{phone: {kind: photos, header: 写真, items: [{date: 今日 21:48, people: 1, label: ソファ, c1: '#0d1b2a', c2: '#263238'}]}}], sfx: [thump], memo: 新しい写真には莉子ひとり}
+- {s: riko, t: …大翔？, e: fear, riko: fear sit neck:40, cam: close riko, pre: 0.4, fx: [{vignette: {i: 0.7}}]}
+- {d: 1.4, fx: [{phone: {kind: photos, header: 写真, items: [{date: 12/24, fade: true, fadeAt: 0.1}, {date: 12/31, fade: true, fadeAt: 0.4, c1: '#006064', c2: '#00838f'}, {date: 1/1, fade: true, fadeAt: 0.7, c1: '#b71c1c', c2: '#ff8f00'}, {date: 1/14, fade: true, fadeAt: 1.0, c1: '#311b92', c2: '#880e4f'}]}}], sfx: [whoosh], memo: 過去の写真からも大翔が消えていく}
+- {d: 2.0, riko: fear sitphone, cam: close riko, fx: [{notify: {text: 新しい写真が追加されました}}, {vignette: {i: 0.85}}], sfx: [notify, shutter@1.5], memo: 背後から撮った写真が届く}
+- {d: 1.3, fx: [{tint: dark}, {card: 次は、誰？, color: '#ff1744', bg: 'rgba(0,0,0,0.85)', dur: 1.3}], cam: face riko, sfx: [thump], memo: ホラーの余韻として最後の約5秒はセリフなし}
+tail: 0.1

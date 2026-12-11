@@ -1,0 +1,26 @@
+id: '13'
+title: [もしも卒業式の日に、言えなかった, 言葉が空から降ってきたら]
+genre: 学校・青春 × 感動 × 胸キュン
+mood: kyun
+set: schoolyard
+yomi: {紬: つむぎ, 蓮: れん}
+hook: 卒業式の校庭に、文字の雪が降り始める
+chars:
+  tsumugi: {name: 紬, sex: F, age: 18, h: 1.56, build: slim, hair: long, hc: '#141414', skin: '#f6dac9', top: {c: '#22335c', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#22335c'}, shoes: '#3e2723', socks: '#ffffff', acc: ['ribbon #d81b60'], persona: 控えめで言葉を飲み込みがち, rel: 蓮と3年間同じクラス, voice: {base: f, fm: 1.0, r: 1.05}, pos: [-0.45, 0.5]}
+  ren: {name: 蓮, sex: M, age: 18, h: 1.77, build: slim, hair: short, hc: '#141414', skin: '#ebc8ad', top: {c: '#151515', len: hip}, bottom: {t: pants, c: '#151515'}, shoes: '#111', acc: [], persona: 明るいけど肝心なことは言えない, rel: 紬のクラスメイト, voice: {base: m, fm: 1.0, r: 1.08}, pos: [0.45, 0.5]}
+beats:
+- {d: 1.1, tsumugi: surprise look:cam neck:0, ren: surprise look:cam, fx: [{wordrain: {texts: [ありがとう, ごめん, また明日, 好き, 先輩, がんばれ, 会いたい], n: 24}, keep: true, id: r}], cam: two, bgm: kyun, sfx: [sparkle], memo: 空から文字が降り始める}
+- {s: tsumugi, t: 空から…文字が降ってる！？, e: surprise, tsumugi: surprise look:cam, cam: close tsumugi}
+- {s: ren, t: 卒業式の日だけ、言えなかった言葉が降るんだって, e: normal, ren: normal look:tsumugi, tsumugi: normal look:ren, cam: close ren, fx: [{caption: 飲み込んだ言葉が、卒業の日に降る}]}
+- {d: 1.2, fx: [{stop: wordrain}, {words: {text: 好き, pos: [0, 0.9, 1.0], size: 130, color: '#ff4d88'}, dur: 3.2}], sfx: [pop], cam: two, memo: 足元に大きな「好き」が落ちてくる}
+- {s: tsumugi, t: …好きって、誰の言葉だろ, sub: …「好き」って、誰の言葉だろ, e: shy, tsumugi: shy lookdown, cam: close tsumugi}
+- {s: ren, t: 校庭中、犯人探しになってるな, e: smile, ren: smile, cam: two, sfx: [cheer]}
+- {s: tsumugi, t: …私のかもしれない, e: shy, tsumugi: shy lookaway, cam: slow tsumugi, bgm: stop, pre: 0.3}
+- {s: ren, t: え？, e: surprise, ren: surprise, cam: zoom ren}
+- {d: 1.5, fx: [{wordrain: {texts: [好き], pair: true, pairStop: 1.0}, dur: 2.8}], sfx: [sparkle], bgm: kyun, cam: two, memo: 同じ形の「好き」が2つ並んで降ってくる}
+- {s: ren, t: …あ。もう一個、同じのが降ってきた, e: shy, ren: shy, cam: close ren}
+- {s: tsumugi, t: それって…, e: surprise, tsumugi: surprise look:ren, cam: close tsumugi}
+- {s: ren, t: 3年分、飲み込んでた。…好きです, yomi: さんねんぶん、のみこんでた。すきです, hl: [好きです], e: shy, ren: shy, cam: slow ren}
+- {s: tsumugi, t: …私も。やっと声に出せた, e: smilecry, tsumugi: smilecry holdhand, ren: smile holdhandL, cam: two, fx: [{particles: hearts, area: 3, hgt: 3, keep: true}]}
+- {d: 1.2, cam: two, tsumugi: smile holdhand, ren: smile holdhandL, memo: 桜の舞う校庭で余韻1.2秒}
+tail: 0.1

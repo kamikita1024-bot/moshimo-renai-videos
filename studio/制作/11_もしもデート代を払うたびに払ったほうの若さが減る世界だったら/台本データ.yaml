@@ -1,0 +1,25 @@
+id: '11'
+title: [もしもデート代を払うたびに, 若さが減る世界だったら]
+genre: お金持ち・貧乏・格差恋愛 × 非現実 × 感動
+mood: warm
+set: cafe:time=day
+yomi: {芽衣: めい, 海斗: かいと}
+hook: 彼氏が支払った瞬間、髪が一気に白くなる
+chars:
+  mei: {name: 芽衣, sex: F, age: 22, h: 1.59, build: slim, hair: long, hc: '#6b4423', skin: '#f6dac9', top: {c: '#f8bbd0', len: hip}, bottom: {t: skirt, c: '#fafafa'}, shoes: '#ffffff', socks: '#f6dac9', acc: ['necklace #fff59d'], persona: 明るくてまっすぐ。怒ると早口, rel: 海斗の彼女, voice: {base: f, fm: 0.8, r: 1.12}, pos: [-0.7, -0.3]}
+  kaito: {name: 海斗, sex: M, age: 23, h: 1.75, build: slim, hair: messy, hc: '#151515', skin: '#e6c2a6', top: {c: '#6b705c', len: hip, open: true, in: '#d7ccc8'}, bottom: {t: pants, c: '#3f4a5a'}, shoes: '#5d4037', acc: [], persona: 見栄っ張りで不器用。お金がない, rel: 芽衣の彼氏, voice: {base: m, fm: 0.5, r: 1.08}, pos: [0.7, -0.3]}
+beats:
+- {s: kaito, t: ここは俺が払うよ, e: smile, kaito: smile sittalk face:-90, mei: smile sit face:90, cam: two, bgm: warm, memo: カフェで向かい合って座る}
+- {d: 1.0, kaito: smile sit face:-90, fx: [{age: kaito, a: 0.5, keep: true, ramp: 0.4}, {card: +3歳, color: '#ff6d00', who: kaito, dur: 0.9}], sfx: [coin, whoosh@0.2], cam: zoom kaito, memo: 払った瞬間に髪が白くなる}
+- {s: mei, t: え、待って…髪、白くなってない？, e: surprise, mei: surprise sit face:90, cam: close mei, fx: [{caption: お金の代わりに“若さ”で払える世界}]}
+- {s: kaito, t: …バレた？俺、毎回“若さ”で払ってたんだ, e: shy, kaito: shy sit, cam: close kaito}
+- {s: mei, t: なんで言ってくれなかったの！, e: angry, mei: angry sittalk, cam: two, bgm: tense}
+- {s: kaito, t: お金ないってバレたら、フラれると思って, e: sad, kaito: sad sit, cam: close kaito, bgm: sad}
+- {d: 0.8, mei: sad sit, cam: close mei}
+- {s: mei, t: …ばか。じゃあ今度は、私が払う, hl: [私が払う], e: smilecry, mei: smilecry reach, cam: slow mei}
+- {d: 1.4, fx: [{age: mei, a: 0.5, keep: true, ramp: 0.6}, {particles: sparkle, who: mei, area: 1.5, hgt: 2, dur: 1.4}, {card: +3歳, color: '#ff6d00', who: mei, dur: 1.0}], sfx: [coin, magic@0.2], cam: two, memo: 芽衣が自分の若さで払い返す}
+- {s: kaito, t: 芽衣まで白髪になってるじゃん！, e: surprise, kaito: surprise sit, cam: close kaito, bgm: comedy}
+- {s: mei, t: これで、同い年だね, hl: [同い年], e: smile, mei: smile sit, cam: close mei, bgm: warm}
+- {s: kaito, t: …割り勘って、こういうことだっけ, e: smilecry, kaito: smilecry sit, cam: two, sfx: [laugh]}
+- {s: mei, t: 一緒に年をとるなら、いいじゃん, e: smile, mei: smile reach, kaito: smile reach, cam: two, fx: [{particles: hearts, area: 2.5, hgt: 3, keep: true}]}
+tail: 0.8

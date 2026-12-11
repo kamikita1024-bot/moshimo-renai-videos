@@ -1,0 +1,27 @@
+id: '18'
+title: [もしも1億円当たった日に、, 貧乏な彼氏がプロポーズしてきたら]
+genre: お金持ち・貧乏・格差恋愛 × 大逆転・どんでん返し
+mood: comedy
+set: conbini
+yomi: {咲: さき, 涼: りょう}
+hook: コンビニで宝くじ1等1億円が当たる
+chars:
+  saki: {name: 咲, sex: F, age: 24, h: 1.6, build: slim, hair: bob, hc: '#6b4423', skin: '#f6dac9', top: {c: '#d7c0a0', len: hip}, bottom: {t: pants, c: '#37474f'}, shoes: '#ffffff', acc: ['scarf #8e24aa'], persona: しっかり者で疑い深い, rel: 涼と付き合って3年, voice: {base: f, fm: 0.0, r: 1.12}, pos: [-0.4, 1.0]}
+  ryo: {name: 涼, sex: M, age: 25, h: 1.76, build: slim, hair: messy, hc: '#141414', skin: '#e9c6aa', top: {c: '#8d8f94', len: hip, hood: true}, bottom: {t: pants, c: '#4a6fa5'}, shoes: '#9e9e9e', acc: [bandage], persona: 飾らずのんびり。実は策士, rel: 咲の彼氏。いつもお金がない（ように見える）, voice: {base: m, fm: 0.0, r: 1.08}, pos: [2.2, 1.5]}
+beats:
+- {d: 1.0, saki: surprise phone prop:ticket look:cam, ryo: hide, cam: close saki, fx: [{phone: {kind: screen, header: 宝くじ 当選確認, big: 1等 1億円, bigSize: 96, bigColor: '#d32f2f', lines: [おめでとうございます]}}], bgm: comedy, sfx: [coin]}
+- {s: saki, t: …い、1億円、当たった, yomi: い、いちおくえん、あたった, hl: [1億円], e: surprise, saki: surprise prop:none, cam: zoom saki}
+- {s: ryo, t: 咲！ここにいたんだ, e: smile, ryo: show smile look:saki, pos: {ryo: [0.45, 1.05]}, cam: two, sfx: [steps]}
+- {s: ryo, t: …結婚してください, hl: [結婚], e: shy, ryo: shy kneel prop:ringbox, cam: two, bgm: kyun, sfx: [chime]}
+- {s: saki, t: このタイミングで！？, v: {g: -3}, e: confused, saki: confused, cam: close saki, fx: [{caption: 当選のことは、内緒にしておこう}], memo: 心の声}
+- {s: saki, t: …ねえ、もし私にお金がなかったら？, e: normal, saki: normal tilt, cam: close saki}
+- {s: ryo, t: え？今も、ないじゃん, e: confused, ryo: confused kneel, cam: close ryo, sfx: [laugh]}
+- {s: saki, t: …じゃあ、もし大金があったら、何に使う？, e: smug, saki: smug arms, cam: close saki}
+- {s: ryo, t: 興味ない。咲がいればいい, hl: [咲がいればいい], e: smile, ryo: smile kneel, cam: slow ryo}
+- {d: 0.8, saki: shy, cam: close saki, sfx: [heartbeat]}
+- {s: saki, t: …合格。実はね、私——, e: smile, saki: smile, cam: close saki}
+- {s: ryo, t: 実は俺も、10億円当たってて, yomi: じつはおれも、じゅうおくえんあたってて, red: true, e: smug, ryo: smug phoneshow prop:phone, cam: close ryo, bgm: stop, sfx: [stinger], fx: [{holo: ryo, text: 1等 10億円, color: '#ffd54f', dur: 2.0}]}
+- {s: saki, t: …はぁ！？, red: true, e: surprise, saki: surprise backstep, cam: close saki shake}
+- {s: ryo, t: 咲がお金目当てじゃないか、試してたんだ, e: shy, ryo: shy, cam: close ryo, bgm: comedy}
+- {s: saki, t: …私たち、似た者同士すぎない？, e: smile, saki: smile, ryo: smile, cam: two, fx: [{particles: confetti, area: 3, hgt: 3, keep: true}], sfx: [cheer]}
+tail: 0.5

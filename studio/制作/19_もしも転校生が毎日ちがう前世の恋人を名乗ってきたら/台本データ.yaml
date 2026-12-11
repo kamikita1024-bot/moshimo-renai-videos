@@ -1,0 +1,26 @@
+id: '19'
+title: [もしも転校生が毎日ちがう, 前世の恋人を名乗ってきたら]
+genre: 学校 × 恋愛コメディ × ミステリー × 胸キュン
+mood: mystery
+set: rooftop
+yomi: {詩音: しおん, 美琴: みこと}
+hook: 屋上で転校生がいきなり「前世で君は僕の恋人だった」
+chars:
+  mikoto: {name: 美琴, sex: F, age: 17, h: 1.57, build: slim, hair: long, hc: '#121212', skin: '#f6dac9', top: {c: '#22335c', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#7d7f85'}, shoes: '#3e2723', socks: '#22335c', acc: ['ribbon #c62828'], persona: 現実主義でツッコミ上手, rel: 詩音のクラスメイト, alts: {edo: {top: '#c62828', bottom: '#4e342e'}, princess: {top: '#f8bbd0', bottom: '#f48fb1', hat: tiara}}, voice: {base: f, fm: 0.0, r: 1.12}, pos: [-0.45, 0.4]}
+  shion: {name: 詩音, sex: M, age: 17, h: 1.76, build: slim, hair: messy, hc: '#4a3426', skin: '#ecc9ae', top: {c: '#f5f5f5', len: hip, short: true}, bottom: {t: pants, c: '#22335c'}, shoes: '#ffffff', acc: ['tie #22335c'], persona: ミステリアスで一途, rel: 美琴のクラスに来た転校生, alts: {samurai: {top: '#2d3436', bottom: '#636e72', hat: kabuto}, prince: {top: '#5e35b1', bottom: '#ede7f6', hat: crown}}, voice: {base: m, fm: 1.0, r: 1.05}, pos: [0.45, 0.4]}
+beats:
+- {s: shion, t: 月曜日。前世で、君は僕の恋人だった, pre: 0.3, e: smile, shion: smile look:mikoto, mikoto: surprise look:shion, cam: two headroom, bgm: mystery, fx: [{card: 月曜, color: '#5e35b1', dur: 1.2}]}
+- {d: 1.0, fx: [{outfit: shion, alt: samurai, dur: 1.0}, {outfit: mikoto, alt: edo, dur: 1.0}, {tint: sepia, dur: 1.0}], sfx: [whoosh], cam: two, memo: 前世の映像（武士）}
+- {s: mikoto, t: …は？武士？, e: confused, mikoto: confused tilt, cam: close mikoto}
+- {s: shion, t: 火曜日。君は王女で、僕は騎士, e: smile, cam: close shion headroom, fx: [{card: 火曜, color: '#5e35b1', dur: 1.2}]}
+- {d: 1.0, fx: [{outfit: shion, alt: prince, dur: 1.0}, {outfit: mikoto, alt: princess, dur: 1.0}, {tint: warm, dur: 1.0}, {particles: sparkle, area: 3, hgt: 3, dur: 1.0}], sfx: [sparkle], cam: two, memo: 前世の映像（王女と騎士）}
+- {s: mikoto, t: 毎日ちがうじゃん。設定、ブレすぎ, e: smug, mikoto: smug arms, cam: close mikoto, sfx: [laugh], bgm: comedy}
+- {s: shion, t: …水曜日。君は雨の日、赤い傘を貸してくれた, e: normal, shion: normal, cam: close shion headroom, bgm: mystery, fx: [{card: 水曜, color: '#5e35b1', dur: 1.2}]}
+- {d: 0.8, mikoto: surprise lookdown, sfx: [heartbeat], cam: slow mikoto, fx: [{flash: {dur: 0.3}}], memo: 美琴にも記憶がよみがえり始める}
+- {s: mikoto, t: …赤い傘…なんで知ってるの, e: fear, mikoto: fear, cam: close mikoto}
+- {s: shion, t: 全部ほんとうだから。僕たち、100回生まれ変わってる, yomi: ぜんぶほんとうだから。ぼくたち、ひゃっかいうまれかわってる, hl: [100回], e: smile, cam: slow shion, bgm: kyun}
+- {d: 1.5, fx: [{wordrain: {texts: [武士, 王女, 騎士, 町娘, 海賊, 姫, 学者, 踊り子], n: 18}, dur: 1.5}, {card: 100回目, color: '#d81b60', at: 0.5, dur: 1.0}], sfx: [sparkle], cam: two, memo: 100回分の前世がよみがえる}
+- {s: mikoto, t: …思い出した。毎回、君が先に見つけてくれた, e: smilecry, mikoto: smilecry look:shion, cam: close mikoto}
+- {s: shion, t: 101回目も、見つけるよ, yomi: ひゃくいっかいめも、みつけるよ, hl: [101回目], e: smile, shion: smile holdhandL, mikoto: shy holdhand, cam: two}
+- {s: mikoto, t: …今回は、私から言わせて。好き, hl: [好き], e: shy, mikoto: shy holdhand, cam: close mikoto, fx: [{particles: hearts, area: 3, hgt: 3, keep: true}]}
+tail: 0.8
