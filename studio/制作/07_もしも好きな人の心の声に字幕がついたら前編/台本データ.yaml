@@ -1,0 +1,30 @@
+id: '07'
+title: [もしも好きな人の心の声に, 字幕がついたら｜前編]
+genre: 学校・青春・胸キュン × 恋愛コメディ × 超能力（シリーズ「心の声字幕」第1話・つづく）
+mood: comedy
+set: rooftop
+yomi: {菜月: なつき, 湊: みなと}
+hook: 「普通じゃね？」と言う彼の頭上に「かわいすぎて直視ムリ」の字幕
+chars:
+  natsuki: {name: 菜月, sex: F, age: 17, h: 1.56, build: slim, hair: ponytail, hc: '#3e2a20', skin: '#f7dccb', top: {c: '#3b2f4a', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#4a5d7a'}, shoes: '#3e2723', socks: '#3b2f4a', acc: ['ribbon #ffb300'], eyes: big, persona: 強がりでからかい上手。本当は湊が好き, rel: 湊のクラスメイト, voice: {base: f, fm: 0.5, r: 1.12}, pos: [-0.45, -1.5]}
+  minato: {name: 湊, sex: M, age: 17, h: 1.75, build: slim, hair: mush, hc: '#2b1d16', skin: '#eccaae', top: {c: '#3b2f4a', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#2f3542'}, shoes: '#222222', acc: ['tie #ffb300'], eyes: tare, persona: 口ではそっけないが心の中はうるさい, rel: 菜月のクラスメイト, voice: {base: m, fm: 1.0, r: 1.1}, pos: [0.45, -1.5]}
+beats:
+- {s: minato, t: 髪型？…別に、普通じゃね, pre: 0.2, e: normal, minato: normal lookaway, natsuki: normal look:minato, cam: close minato headroom, bgm: comedy, sfx: [pop@0.3], fx: [{holo: minato, text: かわいすぎて直視ムリ, color: '#ffe066', size: 54, dur: 2.6}], memo: 冒頭で指を止める。口と心の声がまったく逆}
+- {s: natsuki, t: …ふーん。普通、ね, e: smug, natsuki: smug arms, cam: close natsuki headroom, fx: [{caption: 好きな人の心の声に字幕がつく日}]}
+- {s: natsuki, t: じゃあ明日、ばっさり切ろっかな, e: smug, natsuki: smug tilt, cam: close natsuki headroom}
+- {d: 1.0, minato: surprise backstep, cam: zoom minato headroom, sfx: [boing_up], fx: [{holo: minato, text: やめて一生そのままで, color: '#ffe066', size: 54, dur: 2.6}]}
+- {s: minato, t: …好きにすれば？, e: normal, minato: normal lookaway, cam: close minato headroom}
+- {s: natsuki, t: 湊ってさ、好きな人いんの？, e: smug, natsuki: smug tilt look:minato, cam: close natsuki headroom}
+- {s: minato, t: …いねーよ, gap: 1.0, e: normal, minato: normal arms lookaway, cam: close minato headroom, sfx: [pop@0.4], fx: [{holo: minato, text: 目の前にいる, color: '#ffe066', size: 58, dur: 2.4}]}
+- {s: natsuki, t: …字幕、正直すぎでしょ, hl: [正直すぎ], e: smile, natsuki: smile look:cam, cam: face natsuki, sfx: [laugh], memo: 視聴者にだけこっそり言う}
+- {s: minato, t: てかさ。明日の放課後、ここ来れる？, e: shy, minato: shy look:natsuki, cam: close minato headroom, bgm: kyun, sfx: [heartbeat], fx: [{holo: minato, text: 明日、告白する, color: '#ff8fb1', size: 58, dur: 3.0}]}
+- {d: 0.9, natsuki: surprise, cam: slow natsuki headroom, sfx: [heartbeat], fx: [{particles: hearts, who: natsuki, area: 0.8, hgt: 2.0, n: 8, dur: 0.9}]}
+- {s: natsuki, t: …い、いいけど。なんで？, e: shy, natsuki: shy lookdown, cam: close natsuki headroom}
+- {s: minato, t: いや、ちょっと…言いたいことあって, e: shy, minato: shy lookaway, cam: close minato headroom, fx: [{holo: minato, text: 緊張で吐きそう, color: '#ffe066', size: 54, dur: 2.6}]}
+- {d: 1.6, natsuki: shy holdhand, cam: close natsuki headroom, sfx: [pop], fx: [{holo: natsuki, text: 好き, color: '#ff4d88', size: 64, dur: 3.6}], memo: 菜月の頭上にも字幕が出てしまう}
+- {s: minato, t: …え。今の、なに？, red: true, e: surprise, minato: surprise backstep look:natsuki, cam: zoom minato headroom, sfx: [stinger], bgm: stop}
+- {s: natsuki, t: …え、見えてんの！？, e: fear, natsuki: fear flail, cam: close natsuki headroom shake}
+- {s: minato, t: …待って。ってことは、俺のも？, e: fear, minato: fear facepalm, cam: close minato headroom, bgm: comedy}
+- {s: natsuki, t: …ぜんぶ見えてた, hl: [ぜんぶ], e: shy, natsuki: shy lookaway, cam: close natsuki headroom}
+- {d: 1.4, cam: two headroom, fx: [{card: つづく, color: '#d81b60', dur: 1.4}], sfx: [stinger], memo: いちばん気になる所で切る}
+tail: 0.1
