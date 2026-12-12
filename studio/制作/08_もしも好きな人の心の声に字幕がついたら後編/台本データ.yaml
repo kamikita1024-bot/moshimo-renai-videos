@@ -1,0 +1,28 @@
+id: '08'
+title: [もしも好きな人の心の声に, 字幕がついたら｜後編]
+genre: 学校・青春・胸キュン × 恋愛コメディ × 超能力（シリーズ「心の声字幕」第2話・完結）
+mood: kyun
+set: rooftop
+yomi: {菜月: なつき, 湊: みなと}
+hook: 「今の忘れて！」と叫ぶ彼女の頭上に「忘れないで」の字幕
+chars:
+  natsuki: {name: 菜月, sex: F, age: 17, h: 1.56, build: slim, hair: ponytail, hc: '#3e2a20', skin: '#f7dccb', top: {c: '#3b2f4a', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#4a5d7a'}, shoes: '#3e2723', socks: '#3b2f4a', acc: ['ribbon #ffb300'], eyes: big, persona: 強がりでからかい上手。本当は湊が好き, rel: 湊のクラスメイト, voice: {base: f, fm: 0.5, r: 1.12}, pos: [-0.45, -1.5]}
+  minato: {name: 湊, sex: M, age: 17, h: 1.75, build: slim, hair: mush, hc: '#2b1d16', skin: '#eccaae', top: {c: '#3b2f4a', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#2f3542'}, shoes: '#222222', acc: ['tie #ffb300'], eyes: tare, persona: 口ではそっけないが心の中はうるさい, rel: 菜月のクラスメイト, voice: {base: m, fm: 1.0, r: 1.1}, pos: [0.45, -1.5]}
+beats:
+- {s: natsuki, t: …今の、忘れて！今すぐ！, red: true, pre: 0.2, e: angry, natsuki: angry flail look:minato, minato: surprise look:natsuki, cam: close natsuki headroom, bgm: comedy, sfx: [pop@0.5], fx: [{caption: 前回：菜月の「好き」も見えていた}, {holo: natsuki, text: …忘れないで, color: '#ff8fb1', size: 58, dur: 2.6}], memo: 前編の直後。口と心の声が逆}
+- {s: minato, t: 無理だろ。てか字幕、まだ出てるし, e: smug, minato: smug arms, cam: close minato headroom, fx: [{holo: minato, text: かわいい（本日2回目）, color: '#ffe066', size: 52, dur: 2.6}]}
+- {s: natsuki, t: 見ないで！考えるの禁止！, e: angry, natsuki: angry facepalm, cam: close natsuki headroom, sfx: [boing_up@0.6], fx: [{holo: natsuki, text: まつげ長…ずるい, color: '#ff8fb1', size: 54, dur: 2.4}]}
+- {s: minato, t: …それ、俺のことじゃん, e: smile, minato: smile tilt, cam: close minato headroom, sfx: [laugh]}
+- {s: natsuki, t: うるさい！…てか、湊こそ。明日、誰に告白すんの, hl: [誰に], e: jealous, natsuki: jealous arms, cam: close natsuki headroom, bgm: kyun}
+- {s: minato, t: …それ、言わせんの？, e: shy, minato: shy lookaway, cam: close minato headroom, sfx: [heartbeat], fx: [{holo: minato, text: 目の前の人, color: '#ff8fb1', size: 58, dur: 2.6}]}
+- {d: 0.9, natsuki: surprise, cam: slow natsuki headroom, sfx: [heartbeat], memo: 字幕を見て固まる}
+- {s: minato, t: …もういいや。明日まで待てねーわ, e: normal, natsuki: normal face:40, minato: normal look:natsuki face:-40, cam: at 0 1.45 4.0 0 1.05 -1.5}
+- {s: minato, t: 菜月。好きです。付き合ってください, hl: [好きです], e: shy, minato: shy look:natsuki, cam: close minato headroom, bgm: stop, fx: [{holo: minato, text: 噛まなかった…えらい, color: '#ffe066', size: 52, dur: 2.8}], memo: 口でちゃんと言う。心の声はやっぱりうるさい}
+- {s: natsuki, t: …ねえ。字幕で返事してもいい？, e: shy, natsuki: shy lookdown, cam: close natsuki headroom, bgm: kyun}
+- {d: 1.2, natsuki: shy idle, minato: surprise idle, cam: at 0 1.45 4.0 0 1.05 -1.5, sfx: [kira], fx: [{holo: natsuki, text: よろこんで, color: '#ff4d88', size: 66, dur: 2.2}, {particles: hearts, area: 1.6, hgt: 2.4, n: 10, dur: 2.2}]}
+- {s: minato, t: …口で言えよ, e: smile, minato: smile look:natsuki, cam: close minato headroom}
+- {s: natsuki, t: …よろこんで, hl: [よろこんで], e: smile, natsuki: smile look:minato, cam: face natsuki, sfx: [chime]}
+- {d: 0.8, cam: at 0 1.45 4.0 0 1.05 -1.5, sfx: [sparkle], fx: [{particles: sparkle, area: 1.6, hgt: 2.4, dur: 0.8}], memo: 2人の字幕が消える}
+- {s: natsuki, t: あれ…字幕、消えた, e: surprise, natsuki: surprise tilt, cam: close natsuki headroom}
+- {s: minato, t: もう要らねーからじゃね？, e: smile, minato: smile look:natsuki, natsuki: shy look:minato, cam: at 0 1.45 4.0 0 1.05 -1.5, fx: [{particles: hearts, area: 2.6, hgt: 3.0, n: 14, keep: true}, {caption: 「心の声字幕」完結, color: '#d81b60'}]}
+tail: 0.6
