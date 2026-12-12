@@ -22,7 +22,7 @@ beats:
 - {s: mirai, t: 私は、8年後のあなた, yomi: わたしは、はちねんごのあなた, hl: [8年後], e: normal, mirai: normal sit, cam: close mirai headroom, sfx: [whoosh], fx: [{holo: mirai, text: 2034年から来ました, color: '#80deea', size: 50, dur: 2.4}]}
 - {s: mirai, t: 颯太と別れて。あなたのためなの, hl: [別れて], e: sad, mirai: sad sit, cam: close mirai}
 - {s: souta, t: …ごめん。この人の話、ほんとなんだ, e: sad, souta: sad sit, cam: close souta}
-- {s: ayaka, t: じゃあ教えてよ。8年後、何があるの？, yomi: じゃあおしえてよ。はちねんご、なにがあるの？, e: cry, ayaka: cry look:mirai, cam: close ayaka}
+- {s: ayaka, t: じゃあ教えてよ。8年後、何があるの？, yomi: じゃあ教えてよ。八年後、なにがあるの？, e: cry, ayaka: cry look:mirai, cam: close ayaka}
 - {s: mirai, t: 8年後、颯太は――, yomi: はちねんご、そうたは, e: sad, mirai: sad sit, cam: slow mirai, bgm: stop, sfx: [beep@0.9], memo: いちばん大事なところで切れる}
 - {d: 1.4, cam: face mirai, fx: [{glitch: {i: 1.6}, dur: 0.6}, {card: つづく, color: '#d81b60', dur: 1.4}], sfx: [glitch, stinger@0.5], memo: 未来の彩花の言葉がノイズで途切れる}
 tail: 0.1

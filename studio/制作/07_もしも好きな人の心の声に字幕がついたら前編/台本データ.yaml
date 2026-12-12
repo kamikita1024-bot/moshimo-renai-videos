@@ -14,7 +14,7 @@ beats:
 - {s: natsuki, t: じゃあ明日、ばっさり切ろっかな, e: smug, natsuki: smug tilt, cam: close natsuki headroom}
 - {d: 1.0, minato: surprise backstep, cam: zoom minato headroom, sfx: [boing_up], fx: [{holo: minato, text: やめて一生そのままで, color: '#ffe066', size: 54, dur: 2.6}]}
 - {s: minato, t: …好きにすれば？, e: normal, minato: normal lookaway, cam: close minato headroom}
-- {s: natsuki, t: 湊ってさ、好きな人いんの？, e: smug, natsuki: smug tilt look:minato, cam: close natsuki headroom}
+- {s: natsuki, t: 湊ってさ、好きな人いんの？, yomi: みなとってさ、好きなひといんの？, e: smug, natsuki: smug tilt look:minato, cam: close natsuki headroom}
 - {s: minato, t: …いねーよ, gap: 1.0, e: normal, minato: normal arms lookaway, cam: close minato headroom, sfx: [pop@0.4], fx: [{holo: minato, text: 目の前にいる, color: '#ffe066', size: 58, dur: 2.4}]}
 - {s: natsuki, t: …字幕、正直すぎでしょ, hl: [正直すぎ], e: smile, natsuki: smile look:cam, cam: face natsuki, sfx: [laugh], memo: 視聴者にだけこっそり言う}
 - {s: minato, t: てかさ。明日の放課後、ここ来れる？, e: shy, minato: shy look:natsuki, cam: close minato headroom, bgm: kyun, sfx: [heartbeat], fx: [{holo: minato, text: 明日、告白する, color: '#ff8fb1', size: 58, dur: 3.0}]}
