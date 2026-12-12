@@ -1,0 +1,22 @@
+id: '05'
+title: [もしも月額制の恋人に, 前の記憶が残ってたら｜第2話]
+genre: AI・未来 × 切ない恋愛 × どんでん返し（シリーズ「月額制の恋人」第2話・つづく）
+mood: warm
+set: apartment:variant=future:noodles
+yomi: {悠真: ゆうま, 澪: みお}
+chars:
+  mio: {name: 澪（MIO）, sex: F, age: 21, h: 1.6, build: slim, hair: long, hc: '#b9bdc7', skin: '#f9e9e3', top: {c: '#c9b8e6', t: dress}, bottom: {t: longskirt, c: '#c9b8e6'}, shoes: '#e8e0f5', acc: ['necklace #b2ebf2'], eyes: big, persona: 明るくからかうのが好き。本当は寂しがり。初期化されて30日目, rel: 悠真が契約しているAIパートナー, voice: {base: f, fm: 1.0, r: 1.05}, pos: [-0.45, -1.45, 0.08]}
+  yuma: {name: 悠真, sex: M, age: 24, h: 1.75, build: normal, hair: messy, hc: '#1a1a1a', skin: '#e8c4a8', top: {c: '#202020', len: hip, hood: true}, bottom: {t: pants, c: '#7d7f85'}, shoes: '#444', face: [stubble], persona: 不器用で優しい。お金はないけど約束は守る, rel: 澪と暮らす契約者, voice: {base: m, fm: -0.5, r: 1.02}, pos: [0.45, -1.45, 0.08]}
+beats:
+- {s: mio, t: ねえ悠真。私の記憶、前にも消えたよね？, red: true, e: confused, mio: confused sit face:0 neck:25, yuma: normal sit face:0 neck:-25, cam: close mio headroom, bgm: sf, sfx: [glitch], fx: [{glitch: {i: 1.2}, dur: 0.6}, {caption: 前回：恋人のMIOは0時に初期化された}], memo: 冒頭で指を止める。前回を知らない人にも状況をテロップで}
+- {s: yuma, t: …なんで、それ, e: surprise, yuma: surprise sit neck:-25, cam: close yuma headroom, sfx: [thump], fx: [{caption: あれから30日}]}
+- {s: mio, t: これ。前の私が、消える前に残してた, e: normal, mio: normal phoneshow, cam: close mio headroom, sfx: [kira], fx: [{words: {text: 悠真を もう一回 好きになる, who: mio, dy: 150, size: 50, color: '#b3e5fc'}, dur: 3.2}], memo: 第1話のラストで手のひらに残った光の文字}
+- {s: mio, t: だから今回も、ちゃんと好きになったよ, hl: [好きになった], e: smile, mio: smile sit neck:25, yuma: smilecry sit neck:-25, cam: close mio headroom, bgm: warm}
+- {s: yuma, t: 今月は、ちゃんと延長できたから, e: smile, yuma: smile sittalk, cam: close yuma headroom, sfx: [chime], fx: [{holo: {x: 540, y: 610, text: 更新完了, color: '#69f0ae'}, dur: 2.2}]}
+- {s: mio, t: えっ、どうやって？またカップ麺？, e: smile, mio: smile sittalk, cam: close mio headroom, sfx: [pop]}
+- {s: yuma, t: お金じゃなくて…俺の記憶で払った, red: true, hl: [俺の記憶], e: sad, yuma: sad sit lookdown, cam: zoom yuma headroom, bgm: stop, sfx: [stinger], memo: どんでん返し。今度は悠真が忘れていく番}
+- {s: mio, t: …それじゃ、今度は悠真が忘れちゃう, e: cry, mio: cry holdhand, cam: close mio headroom, bgm: sad}
+- {s: yuma, t: いいよ。今度は澪が覚えてて, hl: [澪が覚えてて], e: smilecry, yuma: smilecry holdhandL, cam: close yuma headroom, memo: 第1話の「俺が全部覚えてるから」と逆になる}
+- {d: 1.8, yuma: blank sit, fx: [{holo: yuma, text: 記憶の支払いまで 30日, color: '#ff5252', size: 50, keep: true, id: pay}, {particles: code, who: yuma, area: 1.0, hgt: 2.0, keep: true, id: c}], cam: close yuma headroom, sfx: [beep], bgm: sf, memo: 悠真の頭上に支払いのカウントダウン}
+- {d: 2.0, mio: cry sit, yuma: blank sit, fx: [{caption: 第3話につづく（明日19時）, color: '#00838f'}, {stop: particles}], cam: close yuma headroom, sfx: [whoosh], memo: 第3話へ。カウントダウンを見せたまま終わる}
+tail: 0.3
