@@ -8,7 +8,7 @@ chars:
   mio: {name: 澪（MIO）, sex: F, age: 21, h: 1.6, build: slim, hair: long, hc: '#b9bdc7', skin: '#f9e9e3', top: {c: '#c9b8e6', t: dress}, bottom: {t: longskirt, c: '#c9b8e6'}, shoes: '#e8e0f5', acc: ['necklace #b2ebf2'], eyes: big, persona: 明るくからかうのが好き。今は悠真との日々を全部覚えている, rel: 悠真が契約しているAIパートナー, voice: {base: f, fm: 1.0, r: 1.05}, pos: [-0.45, -1.45, 0.08]}
   yuma: {name: 悠真, sex: M, age: 24, h: 1.75, build: normal, hair: messy, hc: '#1a1a1a', skin: '#e8c4a8', top: {c: '#202020', len: hip, hood: true}, bottom: {t: pants, c: '#7d7f85'}, shoes: '#444', face: [stubble], persona: 不器用で優しい。延長代として自分の記憶を払っている, rel: 澪と暮らす契約者, voice: {base: m, fm: -0.5, r: 1.02}, pos: [0.45, -1.45, 0.08]}
 beats:
-- {s: yuma, t: …ごめん。きみの名前、出てこない, red: true, e: sad, yuma: sad sit face:0 neck:-25, mio: normal sit face:0 neck:25, cam: close yuma headroom, bgm: sad, sfx: [glitch], fx: [{caption: 前回：悠真は記憶で延長代を払った}, {holo: yuma, text: 記憶の支払いまで 1日, color: '#ff5252', size: 50, keep: true, id: pay}], memo: 冒頭で指を止める。悠真の記憶がもう薄れている}
+- {s: yuma, t: …ごめん。きみの名前、出てこない, red: true, e: sad, yuma: sad sit face:0 neck:-25, mio: normal sit face:0 neck:25, cam: close yuma headroom, bgm: sad, sfx: [glitch], fx: [{caption: 前回：悠真は記憶で払う契約をした}, {holo: yuma, text: 記憶の支払い完了まで 1日, color: '#ff5252', size: 50, keep: true, id: pay}], memo: 冒頭で指を止める。悠真の記憶がもう薄れている}
 - {s: mio, t: 澪だよ。今日、もう5回目, yomi: みおだよ。きょう、もうごかいめ, hl: [5回目], e: smilecry, mio: smilecry sit neck:25, cam: close mio headroom}
 - {s: yuma, t: 5回も？…最低だな、俺, yomi: ごかいも？…さいていだな、おれ, e: sad, yuma: sad sit lookdown, cam: close yuma headroom}
 - {s: mio, t: ううん。毎回ちゃんと、好きって言ってくれるもん, hl: [好き], e: smile, mio: smile holdhand, cam: close mio headroom, bgm: warm}
