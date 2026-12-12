@@ -18,5 +18,5 @@ beats:
 - {s: mio, t: …それじゃ、今度は悠真が忘れちゃう, e: cry, mio: cry holdhand, cam: close mio headroom, bgm: sad}
 - {s: yuma, t: いいよ。今度は澪が覚えてて, hl: [澪が覚えてて], e: smilecry, yuma: smilecry holdhandL, cam: close yuma headroom, memo: 第1話の「俺が全部覚えてるから」と逆になる}
 - {d: 1.8, yuma: blank sit, fx: [{holo: yuma, text: 記憶の支払いまで 30日, color: '#ff5252', size: 50, keep: true, id: pay}, {particles: code, who: yuma, area: 1.0, hgt: 2.0, keep: true, id: c}], cam: close yuma headroom, sfx: [beep], bgm: sf, memo: 悠真の頭上に支払いのカウントダウン}
-- {d: 2.0, mio: cry sit, yuma: blank sit, fx: [{caption: 第3話につづく（明日19時）, color: '#00838f'}, {stop: particles}], cam: close yuma headroom, sfx: [whoosh], memo: 第3話へ。カウントダウンを見せたまま終わる}
+- {d: 2.0, mio: cry sit, yuma: blank sit, fx: [{caption: 最終話は明日の朝6時, color: '#00838f'}, {stop: particles}], cam: close yuma headroom, sfx: [whoosh], memo: 第3話へ。カウントダウンを見せたまま終わる}
 tail: 0.3
