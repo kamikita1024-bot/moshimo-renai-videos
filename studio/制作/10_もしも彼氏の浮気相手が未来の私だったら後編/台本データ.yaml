@@ -1,0 +1,27 @@
+id: '10'
+title: [もしも彼氏の浮気相手が, 未来の私だったら｜後編]
+genre: 浮気・修羅場 × タイムリープ × 大逆転・感動（シリーズ「未来の私」第2話・完結）
+mood: sad
+set: cafe:time=night
+yomi: {彩花: あやか, 颯太: そうた}
+hook: 「8年後の今日、颯太は私をかばって事故に遭う」
+chars:
+  ayaka: {name: 彩花, sex: F, age: 22, h: 1.58, build: slim, hair: long, hc: '#3a2418', skin: '#f6dac9', top: {c: '#f8bbd0', len: hip}, bottom: {t: skirt, c: '#5d4037'}, shoes: '#3e2723', socks: '#f6dac9', acc: ['earrings #ffd54f'], eyes: big, persona: まっすぐで感情が顔に出る, rel: 颯太と付き合って1年, voice: {base: f, fm: 0.5, r: 1.1}, pos: [1.5, 0.6]}
+  mirai: {name: 8年後の彩花, sex: F, age: 30, h: 1.58, build: slim, hair: bob, hc: '#3a2418', skin: '#f6dac9', top: {c: '#d7ccc8', len: knee, open: true, in: '#37474f'}, bottom: {t: pants, c: '#37474f'}, shoes: '#212121', acc: ['earrings #ffd54f', 'ring #ffd54f'], eyes: big, persona: 落ち着いていて、何かを後悔している, rel: 8年後から来た彩花本人（最後まで伏せる）, voice: {base: f, fm: -0.8, r: 1.0}, pos: [-0.7, -0.3, 0]}
+  souta: {name: 颯太, sex: M, age: 24, h: 1.77, build: slim, hair: center, hc: '#2b2b2b', skin: '#ecc9ae', top: {c: '#455a64', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#212121'}, shoes: '#ffffff', persona: やさしくて隠しごとが下手, rel: 彩花の彼氏, voice: {base: m, fm: 0.0, r: 1.05}, pos: [0.7, -0.3, 0]}
+beats:
+- {s: mirai, t: 8年後の今日。颯太は、私をかばって事故に遭う, yomi: はちねんごのきょう。そうたは、わたしをかばってじこにあう, red: true, pre: 0.2, e: sad, mirai: sad sit face:90 neck:-40, souta: sad sit face:-90, ayaka: fear face:-140, cam: close mirai, bgm: sad, sfx: [thump], fx: [{caption: 前回：未来の私が「颯太と別れて」}], memo: 前編の直後。止まった言葉の続きから}
+- {s: mirai, t: それから一度も、目を覚まさないの, e: cry, mirai: cry sit, cam: slow mirai}
+- {s: mirai, t: 出会わなければ、颯太は助かるから, hl: [助かる], e: cry, mirai: cry sit, ayaka: cry look:mirai, cam: close mirai}
+- {s: souta, t: …俺は、それでいいって言った, e: sad, souta: sad sit neck:-60 look:ayaka, cam: close souta}
+- {s: ayaka, t: よくない！勝手に決めないで, red: true, e: angry, ayaka: angry point look:souta, cam: face ayaka shake, bgm: stop, sfx: [stinger]}
+- {s: ayaka, t: 8年あるなら、変えればいいじゃん, yomi: はちねんあるなら、かえればいいじゃん, hl: [変えれば], e: angry, ayaka: angry reach look:mirai, cam: close ayaka, bgm: tense}
+- {s: ayaka, t: その日、私が颯太を家から一歩も出さない, hl: [一歩も出さない], e: normal, ayaka: normal grab look:mirai, cam: close ayaka, bgm: warm}
+- {s: mirai, t: …ふふ。私って、こんなに強かったんだ, e: smilecry, mirai: smilecry sit, cam: close mirai}
+- {d: 1.4, mirai: smile sit, cam: close mirai, sfx: [magic, chime@0.6], fx: [{fade: mirai, op: 0.35, keep: true}, {particles: sparkle, who: mirai, area: 1.4, hgt: 2.2, n: 10, keep: true, id: s}, {holo: mirai, text: 未来が書き換わりました, color: '#80deea', size: 48, dur: 1.4}], memo: 未来が変わり、未来の彩花が消えていく。指輪が光る}
+- {s: mirai, t: 颯太。8年後も、よろしくね, yomi: そうた。はちねんごも、よろしくね, hl: [8年後も], e: smile, mirai: smile sit, cam: slow mirai}
+- {d: 0.9, mirai: hide, fx: [{stop: particles}, {stop: fade}, {flash: {dur: 0.5}}], sfx: [whiteout], cam: close souta, bgm: kyun, memo: 未来の彩花が消える}
+- {s: souta, t: …えっと。俺、8年後も彩花と一緒なの？, yomi: えっと。おれ、はちねんごもあやかといっしょなの？, e: confused, souta: confused sit neck:-60 look:ayaka, cam: close souta}
+- {s: ayaka, t: そうみたい。逃げられないね, hl: [逃げられない], e: smug, ayaka: smug arms look:souta, cam: face ayaka, sfx: [kira]}
+- {d: 1.6, souta: smile sit, ayaka: smile look:souta, cam: close souta, fx: [{particles: hearts, area: 1.8, hgt: 2.4, n: 12, keep: true}, {caption: 「未来の私」完結, color: '#d81b60'}], sfx: [chime], memo: 完結}
+tail: 0.4
