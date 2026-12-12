@@ -1,0 +1,28 @@
+id: '09'
+title: [もしも彼氏の浮気相手が, 未来の私だったら｜前編]
+genre: 浮気・修羅場 × タイムリープ × ミステリー（シリーズ「未来の私」第1話・つづく）
+mood: tense
+set: cafe:time=night
+yomi: {彩花: あやか, 颯太: そうた}
+hook: 夜のカフェで、知らない女が彼氏に「あの子とは今夜別れて」
+chars:
+  ayaka: {name: 彩花, sex: F, age: 22, h: 1.58, build: slim, hair: long, hc: '#3a2418', skin: '#f6dac9', top: {c: '#f8bbd0', len: hip}, bottom: {t: skirt, c: '#5d4037'}, shoes: '#3e2723', socks: '#f6dac9', acc: ['earrings #ffd54f'], eyes: big, persona: まっすぐで感情が顔に出る, rel: 颯太と付き合って1年, voice: {base: f, fm: 0.5, r: 1.1}, pos: [2.2, 1.2]}
+  mirai: {name: 8年後の彩花, sex: F, age: 30, h: 1.58, build: slim, hair: bob, hc: '#3a2418', skin: '#f6dac9', top: {c: '#d7ccc8', len: knee, open: true, in: '#37474f'}, bottom: {t: pants, c: '#37474f'}, shoes: '#212121', acc: ['earrings #ffd54f', 'ring #ffd54f'], eyes: big, persona: 落ち着いていて、何かを後悔している, rel: 8年後から来た彩花本人（最後まで伏せる）, voice: {base: f, fm: -0.8, r: 1.0}, pos: [-0.7, -0.3, 0]}
+  souta: {name: 颯太, sex: M, age: 24, h: 1.77, build: slim, hair: center, hc: '#2b2b2b', skin: '#ecc9ae', top: {c: '#455a64', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#212121'}, shoes: '#ffffff', persona: やさしくて隠しごとが下手, rel: 彩花の彼氏, voice: {base: m, fm: 0.0, r: 1.05}, pos: [0.7, -0.3, 0]}
+beats:
+- {s: mirai, t: あの子とは、今夜中に別れて, yomi: あのことは、こんやじゅうにわかれて, red: true, pre: 0.2, e: normal, mirai: normal sit face:90, souta: sad sit face:-90, ayaka: hide, cam: close souta, bgm: tense, sfx: [thump], fx: [{caption: 夜のカフェ。彼氏の向かいに知らない女}], memo: 冒頭で指を止める。女の顔はまだ見せない}
+- {s: souta, t: …わかってる。でも、まだ言えなくて, e: sad, souta: sad sittalk, cam: close souta}
+- {d: 0.8, ayaka: show surprise look:souta face:-140, pos: {ayaka: [1.5, 0.6]}, souta: surprise sit, sfx: [door, steps@0.2], cam: close souta, memo: 彩花が来てしまう}
+- {s: ayaka, t: …別れるって、私のこと？, red: true, e: angry, ayaka: angry look:souta, cam: face ayaka shake, bgm: stop, sfx: [stinger]}
+- {s: souta, t: 彩花！？ち、ちがう、これは…, e: fear, souta: fear sit neck:-60 look:ayaka, cam: close souta shake}
+- {s: ayaka, t: なにが違うの。こんな時間に、女の人と二人で, hl: [女の人], e: angry, ayaka: angry point look:mirai, cam: close ayaka, bgm: tense}
+- {s: mirai, t: …久しぶり。って言っても、あなたには初めてか, e: smile, mirai: smile sit neck:-40, cam: close ayaka, memo: 声だけ。まだ顔を見せない}
+- {d: 1.2, mirai: normal sit neck:-40, cam: slow mirai, sfx: [heartbeat], fx: [{glitch: {i: 0.8}, dur: 0.5}, {vignette: , dur: 1.2}], memo: 女の顔が見える}
+- {s: ayaka, t: …え。なんで、私と同じ顔…, e: fear, ayaka: fear backstep, cam: close ayaka, fx: [{card: 同じ顔, color: '#d32f2f', dur: 1.2}]}
+- {s: mirai, t: 私は、8年後のあなた, yomi: わたしは、はちねんごのあなた, hl: [8年後], e: normal, mirai: normal sit, cam: close mirai headroom, sfx: [whoosh], fx: [{holo: mirai, text: 2034年から来ました, color: '#80deea', size: 50, dur: 2.4}]}
+- {s: mirai, t: 颯太と別れて。あなたのためなの, hl: [別れて], e: sad, mirai: sad sit, cam: close mirai}
+- {s: souta, t: …ごめん。この人の話、ほんとなんだ, e: sad, souta: sad sit, cam: close souta}
+- {s: ayaka, t: じゃあ教えてよ。8年後、何があるの？, yomi: じゃあおしえてよ。はちねんご、なにがあるの？, e: cry, ayaka: cry look:mirai, cam: close ayaka}
+- {s: mirai, t: 8年後、颯太は――, yomi: はちねんご、そうたは, e: sad, mirai: sad sit, cam: slow mirai, bgm: stop, sfx: [beep@0.9], memo: いちばん大事なところで切れる}
+- {d: 1.4, cam: face mirai, fx: [{glitch: {i: 1.6}, dur: 0.6}, {card: つづく, color: '#d81b60', dur: 1.4}], sfx: [glitch, stinger@0.5], memo: 未来の彩花の言葉がノイズで途切れる}
+tail: 0.1
