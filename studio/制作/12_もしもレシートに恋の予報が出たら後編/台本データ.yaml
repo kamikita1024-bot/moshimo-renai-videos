@@ -1,0 +1,30 @@
+id: '12'
+title: [もしもレシートに, 恋の予報が出たら｜後編]
+genre: 恋愛コメディ × 非現実 × 胸キュン（シリーズ「レシートの恋予報」第2話・完結）
+mood: comedy
+set: conbini
+yomi: {紬: つむぎ, 律: りつ, 大地: だいち}
+hook: 「迎えに来た」と言う“ライバル”の正体と、律の告白の行方
+chars:
+  tsumugi: {name: 紬, sex: F, age: 20, h: 1.57, build: slim, hair: ponytail, hc: '#4a2f22', skin: '#f6dac9', top: {c: '#ffffff', len: hip}, bottom: {t: pants, c: '#37474f'}, shoes: '#ffffff', acc: ['apron #2e9e5b'], eyes: big, persona: 明るくてノリがいい。実は律が気になっている, rel: コンビニの深夜バイト。律は常連さん, voice: {base: f, fm: 0.6, r: 1.12}, pos: [-0.42, -0.6]}
+  ritsu: {name: 律, sex: M, age: 21, h: 1.76, build: slim, hair: messy, hc: '#1e1a18', skin: '#ecc9ae', top: {c: '#2c3e66', len: hip, hood: true}, bottom: {t: pants, c: '#5a5a5a'}, shoes: '#eeeeee', acc: ['glasses #222'], eyes: tare, persona: 奥手でうそが下手, rel: 毎晩23時に肉まんを買いに来る常連, voice: {base: m, fm: 0.5, r: 1.08}, pos: [0.45, -0.55]}
+  daichi: {name: 大地, sex: M, age: 18, h: 1.74, build: normal, hair: short, hc: '#2b2b2b', skin: '#eac7aa', top: {c: '#c62828', len: hip, hood: true}, bottom: {t: pants, c: '#263238'}, shoes: '#212121', acc: ['cap #212121'], eyes: tsuri, persona: 生意気でからかい好き, rel: 紬の弟, voice: {base: m, fm: 1.5, r: 1.12}, pos: [1.45, -1.0]}
+beats:
+- {s: daichi, t: そ。こいつ、夜道こわがるから, red: true, pre: 0.2, e: smug, daichi: smug arms look:tsumugi face:-30, tsumugi: surprise look:daichi face:45, ritsu: fear look:daichi face:-20, cam: at 1.55 1.5 2.3 1.15 1.2 -1.0, bgm: tense, sfx: [thump], fx: [{caption: 前回：告白の直前に“ライバル”来店}], memo: 前編ラスト「…迎え？」への返事から}
+- {s: ritsu, t: …そう、なんですね。彼氏さん、ですか, e: sad, ritsu: sad lookdown, cam: close ritsu headroom, fx: [{holo: ritsu, text: 告白成功率 3%, color: '#ff5252', size: 54, keep: true, id: p}]}
+- {s: daichi, t: は？だったら何, yomi: はあ？だったらなに, e: smug, daichi: smug tilt look:ritsu, cam: at 1.55 1.5 2.3 1.15 1.2 -1.0}
+- {s: tsumugi, t: 弟！ただの弟だから！, red: true, e: angry, tsumugi: angry flail look:daichi, cam: close tsumugi yaw=-30 shake, bgm: comedy, sfx: [bonk]}
+- {d: 1.0, ritsu: relief idle look:tsumugi, cam: close ritsu headroom, sfx: [boing_up], fx: [{holo: ritsu, count: [3, 99], prefix: '告白成功率 ', suffix: '%', cdur: 0.8, color: '#ff4d88', size: 58, keep: true, id: p}], memo: 成功率が戻る}
+- {s: daichi, t: …ちぇっ。じゃ、コーラ1本, yomi: ちぇっ。じゃ、コーラいっぽん, e: normal, daichi: normal look:tsumugi, cam: at 1.55 1.5 2.3 1.15 1.2 -1.0, sfx: [beep@0.8]}
+- {s: tsumugi, t: …『姉の恋を邪魔します』って出てるけど, sub: …「姉の恋を邪魔します」って出てるけど, e: angry, tsumugi: angry, cam: close tsumugi yaw=-30, sfx: [ping], fx: [{phone: {kind: screen, header: レシート, headbg: '#2e9e5b', big: 姉の恋を邪魔します, bigColor: '#d81b60', lines: ['コーラ ×1　¥160', '恋の予報：']}}], memo: 弟のレシート}
+- {s: daichi, t: …あ、バレた, e: smug, daichi: smug shrug, cam: at 1.55 1.5 2.3 1.15 1.2 -1.0, sfx: [laugh]}
+- {s: tsumugi, t: 外で待ってて！, e: angry, tsumugi: angry point look:daichi, cam: two tsumugi ritsu, sfx: [pop]}
+- {d: 1.1, daichi: normal look:none, pos: {daichi: [2.0, 3.6]}, cam: two tsumugi ritsu, sfx: [steps, door@0.8, chime@0.8], memo: 弟が店の外へ}
+- {s: ritsu, t: …あの。さっきの続き、言ってもいいですか, e: shy, daichi: hide, ritsu: shy look:tsumugi face:-45, tsumugi: shy look:ritsu face:45, cam: close ritsu headroom, bgm: kyun}
+- {s: ritsu, t: 毎晩来てたの、肉まんのためじゃないです, yomi: まいばんきてたの、にくまんのためじゃないです, e: shy, ritsu: shy talk, cam: slow ritsu headroom}
+- {s: ritsu, t: 紬さんが、好きです, hl: [好きです], e: shy, ritsu: shy bow, cam: close ritsu headroom, bgm: stop, sfx: [heartbeat]}
+- {s: tsumugi, t: …知ってました, e: smile, tsumugi: smile look:ritsu, cam: close tsumugi yaw=-30, bgm: kyun}
+- {s: tsumugi, t: だって私、律くんが来る時間に、シフト入れてたもん, hl: [シフト入れてた], e: shy, tsumugi: shy lookaway, ritsu: surprise idle, cam: close tsumugi yaw=-30, sfx: [kira], memo: 両想いだった}
+- {d: 1.8, tsumugi: shy, ritsu: shy, cam: two, sfx: [beep, coin@0.4], fx: [{phone: {kind: screen, header: レシート, headbg: '#2e9e5b', big: 両想い, bigColor: '#ff4d88', lines: ['恋の予報：的中しました', 'ただいまポイント2倍']}}]}
+- {s: ritsu, t: …ポイント2倍、だって, yomi: ポイントにばい、だって, e: smile, ritsu: smile look:tsumugi, tsumugi: smile look:ritsu, cam: two, sfx: [chime], fx: [{stop: holo, who: ritsu}, {particles: hearts, area: 1.8, hgt: 2.4, n: 12, keep: true}, {caption: 「レシートの恋予報」完結, color: '#d81b60'}]}
+tail: 0.6

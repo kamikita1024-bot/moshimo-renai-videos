@@ -1,0 +1,28 @@
+id: '11'
+title: [もしもレシートに, 恋の予報が出たら｜前編]
+genre: 恋愛コメディ × 非現実 × 胸キュン（シリーズ「レシートの恋予報」第1話・つづく）
+mood: comedy
+set: conbini
+yomi: {紬: つむぎ, 律: りつ, 大地: だいち}
+hook: 深夜のコンビニ。常連のレシートに「このあと店員さんに告白します」
+chars:
+  tsumugi: {name: 紬, sex: F, age: 20, h: 1.57, build: slim, hair: ponytail, hc: '#4a2f22', skin: '#f6dac9', top: {c: '#ffffff', len: hip}, bottom: {t: pants, c: '#37474f'}, shoes: '#ffffff', acc: ['apron #2e9e5b'], eyes: big, persona: 明るくてノリがいい。実は律が気になっている, rel: コンビニの深夜バイト。律は常連さん, voice: {base: f, fm: 0.6, r: 1.12}, pos: [-0.42, -0.6]}
+  ritsu: {name: 律, sex: M, age: 21, h: 1.76, build: slim, hair: messy, hc: '#1e1a18', skin: '#ecc9ae', top: {c: '#2c3e66', len: hip, hood: true}, bottom: {t: pants, c: '#5a5a5a'}, shoes: '#eeeeee', acc: ['glasses #222'], eyes: tare, persona: 奥手でうそが下手, rel: 毎晩23時に肉まんを買いに来る常連, voice: {base: m, fm: 0.5, r: 1.08}, pos: [0.45, -0.55]}
+  daichi: {name: 大地, sex: M, age: 18, h: 1.74, build: normal, hair: short, hc: '#2b2b2b', skin: '#eac7aa', top: {c: '#c62828', len: hip, hood: true}, bottom: {t: pants, c: '#263238'}, shoes: '#212121', acc: ['cap #212121'], eyes: tsuri, persona: 生意気でからかい好き, rel: 紬の弟（前編では伏せる）, voice: {base: m, fm: 1.5, r: 1.12}, pos: [1.5, 2.6]}
+beats:
+- {s: tsumugi, t: …待って。このレシート、『告白します』って出てる, sub: …待って。このレシート、「告白します」って出てる, red: true, pre: 0.2, e: surprise, tsumugi: surprise look:cam face:45, ritsu: normal look:tsumugi face:-45, daichi: hide, cam: close tsumugi yaw=-30, bgm: comedy, sfx: [beep, stinger@0.3], fx: [{phone: {kind: screen, header: レシート, headbg: '#2e9e5b', big: 告白します, bigColor: '#d81b60', lines: ['肉まん ×1　¥180', '恋の予報：このあと店員さんに']}}], memo: 冒頭で指を止める。レシートに恋の予報}
+- {s: ritsu, t: …あの。レシート、もらっていいですか, e: normal, ritsu: normal look:tsumugi, tsumugi: surprise look:ritsu, cam: close ritsu, fx: [{caption: レシートに恋の予報が出る夜}]}
+- {s: tsumugi, t: あっ、はい！どうぞ！, e: surprise, tsumugi: surprise offer prop:ticket, cam: two, sfx: [pop]}
+- {d: 0.9, tsumugi: shy idle prop:none, ritsu: surprise phone prop:ticket, cam: close ritsu, sfx: [ping], memo: 律がレシートを読む}
+- {s: ritsu, t: …いや、これバグです！ぜんぜん、そういうのじゃ, e: fear, ritsu: fear flail prop:none, cam: close ritsu headroom shake, sfx: [boing_up@0.4], fx: [{holo: ritsu, text: 告白成功率 12%, color: '#ff8fb1', size: 54, keep: true, id: p}]}
+- {s: tsumugi, t: 毎晩23時に来るのって、まさか…, yomi: まいばん、にじゅうさんじにくるのって、まさか, v: {g: -3}, e: shy, tsumugi: shy lookaway, cam: close tsumugi yaw=-30, memo: 心の声}
+- {s: ritsu, t: …あ、やっぱチョコも、ください, e: shy, ritsu: shy lookaway, cam: close ritsu headroom, sfx: [beep@0.6], fx: [{holo: ritsu, count: [12, 48], prefix: '告白成功率 ', suffix: '%', cdur: 1.2, at: 0.6, color: '#ff8fb1', size: 54, keep: true, id: p}], memo: 買い物をすると成功率が変わる}
+- {s: tsumugi, t: …上がった。じゃあ、肉まんもう1個どうですか？, yomi: あがった。じゃあ、にくまん、もういっこどうですか, hl: [もう1個], e: smug, tsumugi: smug tilt look:ritsu, cam: close tsumugi yaw=-30, sfx: [kira], memo: 紬がこっそり成功率を上げようとする}
+- {s: ritsu, t: …ください。2個, yomi: ください。にこ, e: shy, ritsu: shy talk look:tsumugi, cam: close ritsu headroom, sfx: [beep@0.4, sparkle@0.7], fx: [{holo: ritsu, count: [48, 99], prefix: '告白成功率 ', suffix: '%', cdur: 1.0, at: 0.4, color: '#ff4d88', size: 58, keep: true, id: p}]}
+- {d: 0.9, tsumugi: shy look:ritsu, ritsu: shy look:tsumugi, cam: two, sfx: [heartbeat], bgm: kyun}
+- {s: ritsu, t: あの、紬さん。俺、ずっと…, e: shy, ritsu: shy reach look:tsumugi, cam: slow ritsu headroom}
+- {d: 1.4, ritsu: surprise idle, cam: close ritsu headroom, bgm: stop, sfx: [beep, beep@0.5, beep@1.0], fx: [{holo: ritsu, count: [3, 0], prefix: 'ライバル来店まで ', suffix: '秒', cdur: 1.2, color: '#ff5252', size: 52, keep: true, id: p}], memo: 予報が急に変わる}
+- {s: daichi, t: 紬！まだ終わんないの？迎えに来たんだけど, e: normal, daichi: show normal look:tsumugi, pos: {daichi: [1.45, -1.0]}, tsumugi: surprise look:daichi, cam: close daichi, sfx: [door, chime@0.1, steps@0.3], bgm: tense, fx: [{holo: ritsu, text: ⚠ライバル来店, color: '#ff5252', size: 52, keep: true, id: p}], memo: 弟だとは言わない。親しげに名前を呼ぶ}
+- {s: ritsu, t: …迎え？, red: true, e: fear, ritsu: fear backstep look:daichi face:-20, cam: close ritsu headroom shake, sfx: [stinger@0.3], fx: [{holo: ritsu, count: [99, 3], prefix: '告白成功率 ', suffix: '%', cdur: 0.8, at: 0.3, color: '#ff5252', size: 58, keep: true, id: p}]}
+- {d: 1.5, cam: full ritsu headroom, fx: [{card: つづく, color: '#d81b60', y: 480, dur: 1.5}], sfx: [boing_down], memo: 成功率3%で切る}
+tail: 0.1
