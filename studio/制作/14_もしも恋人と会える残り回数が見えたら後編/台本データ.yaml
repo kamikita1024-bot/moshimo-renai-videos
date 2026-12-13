@@ -1,0 +1,24 @@
+id: '14'
+title: [もしも恋人と会える, 残り回数が見えたら｜後編]
+genre: 切ない恋愛 × 超能力 × 大逆転・胸キュン（シリーズ「あと何回会える」第2話・完結）
+mood: sad
+set: platform
+yomi: {美羽: みう, 蓮: れん}
+hook: 「あと会える回数：0」の本当の意味
+chars:
+  miu: {name: 美羽, sex: F, age: 23, h: 1.58, build: slim, hair: halfup, hc: '#5a3a28', skin: '#f6dac9', top: {c: '#e8b4b8', len: knee, open: true, in: '#ffffff'}, bottom: {t: longskirt, c: '#3f4a63'}, shoes: '#5d4037', acc: ['scarf #f5f5f5'], eyes: big, persona: さみしがりなのに強がる, rel: 蓮と遠距離恋愛3年目, voice: {base: f, fm: 0.2, r: 1.06}, pos: [0.15, -0.15]}
+  ren: {name: 蓮, sex: M, age: 25, h: 1.79, build: normal, hair: short, hc: '#231a15', skin: '#e9c6aa', top: {c: '#b59b7a', len: knee}, bottom: {t: pants, c: '#2f3542'}, shoes: '#3e2723', acc: ['scarf #3f4a63'], eyes: tare, persona: おだやかで、大事なことほど言うのが遅い, rel: 美羽の彼氏。大阪で働いている, voice: {base: m, fm: -0.3, r: 1.02}, pos: [0.9, -0.25]}
+beats:
+- {s: ren, t: 来月から、東京に転勤になった, red: true, pre: 0.2, e: normal, ren: normal look:miu face:-50, miu: cry look:ren face:50, cam: close ren headroom, bgm: sad, sfx: [thump], fx: [{caption: 前回：「あと会える回数」が0に}, {holo: ren, text: あと会える回数：0, color: '#ff5252', size: 56, keep: true, id: c}], memo: 前編ラスト「大事な話がある」の続き}
+- {s: ren, t: 1年前から、ずっと異動の希望出してたんだ, yomi: いちねんまえから、ずっといどうのきぼうだしてたんだ, e: shy, ren: shy lookdown, cam: close ren headroom}
+- {s: miu, t: …え。こっちに、来るの？, e: surprise, miu: surprise, cam: close miu headroom}
+- {s: miu, t: じゃあ、なんでゼロなの…, v: {g: -3}, e: confused, miu: confused lookdown, cam: close miu headroom, memo: 心の声}
+- {s: ren, t: だから、会いに来るのは、今日で最後, hl: [今日で最後], e: shy, ren: shy, cam: close ren headroom}
+- {s: miu, t: …最後って、どういう意味？, e: fear, miu: fear look:ren, cam: close miu headroom, bgm: stop, sfx: [heartbeat]}
+- {s: ren, t: これからは、会いに来るんじゃなくて, e: shy, ren: shy kneel prop:ringbox, cam: at 0.4 1.5 5.2 0.5 1.0 -0.2, sfx: [chime@0.5]}
+- {s: ren, t: 毎日、同じ家に帰りたい。結婚してください, yomi: まいにち、おなじいえにかえりたい。けっこんしてください, hl: [結婚してください], e: shy, ren: shy kneel, miu: surprise, cam: at 0.4 1.5 5.2 0.5 1.0 -0.2, bgm: kyun}
+- {d: 1.5, miu: smilecry, cam: at 0.4 1.5 5.2 0.5 1.0 -0.2, sfx: [magic, kira@0.5], fx: [{holo: ren, text: これからは：毎日, color: '#ff8fb1', size: 58, keep: true, id: c}, {particles: sparkle, who: ren, area: 1.2, hgt: 2.0, n: 10, dur: 1.5}], memo: 数字の意味が変わる}
+- {s: miu, t: …そっか。ゼロって、そういうことか, e: smilecry, miu: smilecry, cam: close miu headroom}
+- {s: ren, t: ゼロ？なんの話？, e: confused, ren: confused kneel, cam: at 0.4 1.5 5.2 0.5 1.0 -0.2}
+- {s: miu, t: ないしょ。…はい。毎日、よろしくね, hl: [毎日], e: smilecry, miu: smilecry hug, ren: smile hug prop:none, pos: {miu: [0.35, -0.2], ren: [0.75, -0.25]}, cam: at 0.4 1.5 5.2 0.5 1.0 -0.2, sfx: [chime], fx: [{stop: holo, who: ren}, {particles: hearts, area: 2.0, hgt: 2.6, n: 14, keep: true}, {caption: 「あと何回会える」完結, color: '#d81b60'}]}
+tail: 0.8

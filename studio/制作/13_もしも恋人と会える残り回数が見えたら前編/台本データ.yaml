@@ -1,0 +1,28 @@
+id: '13'
+title: [もしも恋人と会える, 残り回数が見えたら｜前編]
+genre: 切ない恋愛 × 超能力 × ミステリー（シリーズ「あと何回会える」第1話・つづく）
+mood: sad
+set: platform
+yomi: {美羽: みう, 蓮: れん}
+hook: 遠距離の彼を見送るホーム。彼の頭上に「あと会える回数：3」
+chars:
+  miu: {name: 美羽, sex: F, age: 23, h: 1.58, build: slim, hair: halfup, hc: '#5a3a28', skin: '#f6dac9', top: {c: '#e8b4b8', len: knee, open: true, in: '#ffffff'}, bottom: {t: longskirt, c: '#3f4a63'}, shoes: '#5d4037', acc: ['scarf #f5f5f5'], eyes: big, persona: さみしがりなのに強がる, rel: 蓮と遠距離恋愛3年目, voice: {base: f, fm: 0.2, r: 1.06}, pos: [-0.95, -0.1]}
+  ren: {name: 蓮, sex: M, age: 25, h: 1.79, build: normal, hair: short, hc: '#231a15', skin: '#e9c6aa', top: {c: '#b59b7a', len: knee}, bottom: {t: pants, c: '#2f3542'}, shoes: '#3e2723', acc: ['scarf #3f4a63'], eyes: tare, persona: おだやかで、大事なことほど言うのが遅い, rel: 美羽の彼氏。大阪で働いている, voice: {base: m, fm: -0.3, r: 1.02}, pos: [-0.05, -0.1]}
+beats:
+- {s: miu, t: …え。『あと3回』って、なに, sub: …え。「あと3回」って、なに, yomi: え。あと、さんかいって、なに, red: true, pre: 0.2, e: surprise, miu: surprise look:ren face:40, ren: smile look:miu face:-40, cam: close ren headroom, bgm: sad, sfx: [thump], fx: [{holo: ren, text: あと会える回数：3, color: '#ffd166', size: 54, keep: true, id: c}], memo: 冒頭で指を止める。彼の頭上の数字}
+- {s: ren, t: ん？どした、美羽, e: smile, ren: smile tilt, cam: close ren headroom}
+- {s: miu, t: …ううん。なんでもない, e: sad, miu: sad lookaway, cam: close miu headroom, fx: [{caption: 彼の頭上に「あと会える回数」}]}
+- {d: 1.4, miu: sad lookdown, ren: normal, cam: close miu headroom, sfx: [train], fx: [{train: , dur: 3.0}, {caption: 遠距離3年目。毎週このホームで見送る}], memo: 電車が入ってくる}
+- {s: ren, t: 来週は、俺がそっち行くから, e: smile, ren: smile talk look:miu, cam: close ren headroom}
+- {s: miu, t: …うん。来週も、ちゃんと会えるよね？, e: sad, miu: sad look:ren, cam: close miu headroom}
+- {s: ren, t: 当たり前じゃん, e: smile, ren: smile, cam: close ren headroom}
+- {s: ren, t: じゃ、またね, e: smile, ren: smile wave, cam: close ren headroom, sfx: [beep@0.7], fx: [{holo: ren, count: [3, 2], prefix: 'あと会える回数：', cdur: 0.4, at: 0.7, color: '#ffd166', size: 54, keep: true, id: c}], memo: 別れのあいさつで数字が減る}
+- {s: miu, t: …減った, red: true, e: fear, miu: fear backstep, cam: close miu headroom, sfx: [heartbeat]}
+- {d: 1.2, miu: fear, ren: normal look:none face:90, pos: {ren: [0.9, -0.25]}, cam: close miu headroom, sfx: [steps], memo: 彼が電車へ歩き出す}
+- {s: miu, t: 待って！…もうちょっとだけ, e: cry, miu: cry grab look:ren, pos: {miu: [0.15, -0.15]}, ren: surprise turnback look:miu face:-60, cam: close ren headroom, bgm: stop}
+- {s: ren, t: …泣いてる？どうしたの, e: confused, ren: confused look:miu face:-50, miu: cry look:ren face:50, cam: close ren headroom, bgm: sad}
+- {s: miu, t: 私たち…もうすぐ、終わっちゃうの？, yomi: わたしたち、もうすぐ、おわっちゃうの？, e: cry, miu: cry look:ren, cam: close miu headroom}
+- {s: ren, t: …なんで、それ知ってんの, red: true, e: surprise, ren: surprise look:miu, cam: close ren headroom shake, bgm: stop, sfx: [stinger]}
+- {s: ren, t: 美羽。…大事な話がある, yomi: 美羽、大事な、はなしがある, hl: [大事な話], e: normal, ren: normal look:miu, cam: slow ren headroom, bgm: tense}
+- {d: 1.7, cam: close ren headroom, sfx: [beep, beep@0.3, glitch@0.6], fx: [{holo: ren, count: [2, 0], prefix: 'あと会える回数：', cdur: 0.6, color: '#ff5252', size: 58, keep: true, id: c}, {glitch: {i: 1.0}, at: 0.6, dur: 0.4}, {card: つづく, color: '#d81b60', y: 480, at: 0.7, dur: 1.0}], memo: 数字が0になって切る}
+tail: 0.1
