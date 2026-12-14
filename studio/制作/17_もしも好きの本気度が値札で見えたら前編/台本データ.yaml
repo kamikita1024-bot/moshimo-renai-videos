@@ -1,0 +1,28 @@
+id: '17'
+title: [もしも「好き」の本気度が, 値札で見えたら｜前編]
+genre: お金持ち・貧乏・格差 × 三角関係 × 胸キュン（シリーズ「好きの値札」第1話・つづく）
+mood: tense
+set: campus
+yomi: {結衣: ゆい, 涼介: りょうすけ, 大地: だいち}
+hook: 花束で告白するお金持ちの先輩。頭の上の値札は「本気度：¥100」
+chars:
+  yui: {name: 結衣, sex: F, age: 20, h: 1.57, build: slim, hair: bob, hc: '#3a2418', skin: '#f6d6c2', top: {c: '#f5f0e6', len: hip, open: true, in: '#9fc5e8'}, bottom: {t: longskirt, c: '#6b7a8f'}, shoes: '#8d6e63', acc: ['necklace #ffd166'], eyes: big, persona: ふわっとしているが、言うことははっきり言う, rel: 大地の幼なじみ。涼介に言い寄られている大学2年, voice: {base: f, fm: 0.8, r: 1.1}, pos: [-0.2, 0.4]}
+  ryosuke: {name: 涼介, sex: M, age: 22, h: 1.8, build: normal, hair: undercut, hc: '#6b4a2f', skin: '#eccaae', top: {c: '#f2f2f2', len: hip, open: true, in: '#1f1f1f'}, bottom: {t: pants, c: '#1f1f1f'}, shoes: '#3e2723', acc: ['necklace #ffd700'], eyes: tsuri, persona: 金持ちで自信家。なんでもお金で解決しようとする, rel: 結衣のサークルの先輩, voice: {base: m, fm: -0.5, r: 1.08}, pos: [0.6, 0.4]}
+  daichi: {name: 大地, sex: M, age: 20, h: 1.74, build: normal, hair: short, hc: '#1e1612', skin: '#e3bd9c', top: {c: '#4a5d3a', len: hip, hood: true}, bottom: {t: pants, c: '#3b3b3b'}, shoes: '#9e9e9e', acc: [], eyes: tare, persona: バイト漬けで不器用。結衣のことがずっと好き, rel: 結衣の幼なじみ, voice: {base: m, fm: 0.3, r: 1.05}, pos: [-3.2, 1.2]}
+beats:
+- {s: ryosuke, t: 結衣ちゃん、好きだよ。俺と付き合って, pre: 0.2, e: smug, ryosuke: smug offer prop:flower look:yui face:-35, yui: surprise look:ryosuke face:35, daichi: hide, cam: close ryosuke headroom, bgm: tense, sfx: [coin@1.2], fx: [{holo: ryosuke, text: '本気度：¥100', color: '#ffd166', size: 58, at: 1.2, keep: true, id: tag}], memo: 冒頭で指を止める。お金持ちの告白なのに値札は100円}
+- {s: yui, t: …え。100円？, yomi: え。ひゃくえん？, e: confused, yui: confused tilt, cam: face yui, fx: [{stop: holo, who: ryosuke}, {caption: 「好き」の本気度が値札で見える}]}
+- {s: ryosuke, t: 付き合ったら、車も時計も買ってあげるよ, e: smug, ryosuke: smug talk, cam: close ryosuke headroom, sfx: [buzz@1.6], fx: [{holo: ryosuke, text: '本気度：¥100', color: '#ffd166', size: 58, keep: true, id: tag}, {holo: ryosuke, count: [100, 10], prefix: '本気度：¥', cdur: 0.6, at: 1.6, color: '#ffd166', size: 58, keep: true, id: tag}]}
+- {s: yui, t: …10円になった, yomi: じゅうえんになった, hl: [10円], e: blank, yui: blank, cam: close yui headroom, sfx: [laugh]}
+- {s: ryosuke, t: ん？なんか言った？, e: confused, ryosuke: confused tilt, cam: at 0.2 1.3 5.6 0.2 1.3 0.4}
+- {d: 1.2, daichi: show normal prop:box, pos: {daichi: [-1.05, 0.75]}, cam: at -0.2 1.3 6.2 -0.2 1.3 0.5, sfx: [steps], memo: 幼なじみが歩いてくる}
+- {s: daichi, t: 結衣。弁当、忘れてたぞ, yomi: ゆい。べんとう、わすれてたぞ, e: normal, daichi: normal offer look:yui face:45, yui: surprise look:daichi, cam: at -0.5 1.45 4.6 -0.85 1.25 0.75}
+- {s: ryosuke, t: 誰？…ああ、例の幼なじみくん, e: smug, ryosuke: smug arms look:daichi, cam: close ryosuke headroom}
+- {s: ryosuke, t: 結衣ちゃんには、金持ちのほうが似合うって, hl: [金持ち], e: smug, ryosuke: smug point, cam: close ryosuke headroom}
+- {s: daichi, t: …ですよね。俺、金ないし, yomi: ですよね。おれ、かねないし, e: sad, daichi: sad lookaway prop:none, cam: at -0.5 1.45 4.6 -0.85 1.25 0.75, bgm: sad}
+- {s: yui, t: ちょっと、大地…！, e: sad, yui: sad reach look:daichi, cam: close yui headroom}
+- {s: daichi, t: でも。好きな気持ちなら、俺のほうが上だけどな, hl: [好きな気持ち], e: shy, daichi: shy look:yui, cam: at -0.5 1.45 4.6 -0.85 1.25 0.75, bgm: stop, sfx: [coin@2.4, coin@2.7, coin@3.0], fx: [{stop: holo, who: ryosuke}, {holo: daichi, count: [0, 980000], prefix: '本気度：¥', cdur: 1.4, at: 2.3, color: '#ff8fb1', size: 58, keep: true, id: tag2}]}
+- {s: yui, t: え…待って。桁が、止まんない, red: true, e: surprise, yui: surprise backstep, cam: close yui headroom, sfx: [heartbeat], bgm: kyun}
+- {d: 1.0, cam: at -0.5 1.45 4.6 -0.85 1.25 0.75, sfx: [coin, coin@0.2, coin@0.4, coin@0.6], fx: [{holo: daichi, count: [980000, 99999999], prefix: '本気度：¥', cdur: 0.9, color: '#ff4d88', size: 56, keep: true, id: tag2}], memo: 桁が増え続ける}
+- {d: 1.0, cam: at -0.5 1.45 4.6 -0.85 1.25 0.75, sfx: [stinger], fx: [{stop: holo, who: daichi}, {glitch: {i: 0.8}, dur: 0.3}, {card: つづく, color: '#d81b60', dur: 1.0}], memo: 値札がバグって切る}
+tail: 0.1

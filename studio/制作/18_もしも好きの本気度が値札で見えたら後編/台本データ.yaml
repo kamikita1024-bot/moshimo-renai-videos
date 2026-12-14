@@ -1,0 +1,28 @@
+id: '18'
+title: [もしも「好き」の本気度が, 値札で見えたら｜後編]
+genre: お金持ち・貧乏・格差 × 三角関係 × 大逆転・胸キュン（シリーズ「好きの値札」第2話・完結）
+mood: kyun
+set: campus
+yomi: {結衣: ゆい, 涼介: りょうすけ, 大地: だいち}
+hook: バイト漬けの幼なじみの値札は「1億円」、お金持ちの先輩は「10円」
+chars:
+  yui: {name: 結衣, sex: F, age: 20, h: 1.57, build: slim, hair: bob, hc: '#3a2418', skin: '#f6d6c2', top: {c: '#f5f0e6', len: hip, open: true, in: '#9fc5e8'}, bottom: {t: longskirt, c: '#6b7a8f'}, shoes: '#8d6e63', acc: ['necklace #ffd166'], eyes: big, persona: ふわっとしているが、言うことははっきり言う, rel: 大地の幼なじみ。涼介に言い寄られている大学2年, voice: {base: f, fm: 0.8, r: 1.1}, pos: [-0.2, 0.4]}
+  ryosuke: {name: 涼介, sex: M, age: 22, h: 1.8, build: normal, hair: undercut, hc: '#6b4a2f', skin: '#eccaae', top: {c: '#f2f2f2', len: hip, open: true, in: '#1f1f1f'}, bottom: {t: pants, c: '#1f1f1f'}, shoes: '#3e2723', acc: ['necklace #ffd700'], eyes: tsuri, persona: 金持ちで自信家。なんでもお金で解決しようとする, rel: 結衣のサークルの先輩, voice: {base: m, fm: -0.5, r: 1.08}, pos: [0.6, 0.4]}
+  daichi: {name: 大地, sex: M, age: 20, h: 1.74, build: normal, hair: short, hc: '#1e1612', skin: '#e3bd9c', top: {c: '#4a5d3a', len: hip, hood: true}, bottom: {t: pants, c: '#3b3b3b'}, shoes: '#9e9e9e', acc: [], eyes: tare, persona: バイト漬けで不器用。結衣のことがずっと好き, rel: 結衣の幼なじみ, voice: {base: m, fm: 0.3, r: 1.05}, pos: [-1.05, 0.75]}
+beats:
+- {s: yui, t: いち、じゅう、ひゃく…え、1億！？, sub: 一、十、百…え、1億！？, yomi: いち、じゅう、ひゃく、え、いちおく！？, red: true, pre: 0.2, e: surprise, yui: surprise point look:daichi face:-30, daichi: shy look:yui face:45, ryosuke: surprise look:daichi, cam: at -0.5 1.3 6.0 -0.6 1.55 0.6, bgm: comedy, sfx: [coin@0.3, coin@0.6, coin@0.9, kira@2.2], fx: [{caption: 前回：「好き」の本気度が値札で見える}, {holo: daichi, text: '本気度：¥100,000,000', color: '#ff4d88', size: 54, keep: true, id: tag2}], memo: 前編ラスト「桁が止まんない」の直後。数え終わる}
+- {s: ryosuke, t: は？なんで俺が10円で、こいつが1億なんだよ, yomi: は？なんでおれがじゅうえんで、こいつがいちおくなんだよ, e: angry, ryosuke: angry point look:daichi, cam: at -0.1 1.3 6.6 -0.2 1.5 0.5, fx: [{holo: ryosuke, text: '本気度：¥10', color: '#ffd166', size: 58, keep: true, id: tag}]}
+- {s: ryosuke, t: 結衣ちゃん！超好き！めっちゃ好き！, e: angry, ryosuke: angry flail look:yui, cam: at -0.1 1.3 6.6 -0.2 1.5 0.5, sfx: [buzz@1.9], fx: [{holo: ryosuke, count: [10, 5], prefix: '本気度：¥', cdur: 0.5, at: 1.9, color: '#ffd166', size: 58, keep: true, id: tag}]}
+- {s: yui, t: …5円, yomi: ごえん, gap: 0.6, hl: [5円], e: blank, yui: blank look:ryosuke, cam: face yui, sfx: [laugh]}
+- {s: ryosuke, t: …意味わかんねー。帰るわ, e: angry, ryosuke: angry look:none, pos: {ryosuke: [3.5, 2.5]}, cam: at 0.2 1.3 6.2 0.2 1.3 0.5, sfx: [steps], fx: [{stop: holo, who: ryosuke}]}
+- {d: 0.8, ryosuke: hide, yui: normal look:daichi face:-45, daichi: shy face:45, cam: at -0.6 1.35 5.0 -0.6 1.3 0.55, bgm: kyun, memo: 2人きりになる}
+- {s: daichi, t: …今の、忘れて, e: shy, daichi: shy lookaway, cam: at -0.5 1.45 4.6 -0.85 1.25 0.75}
+- {s: yui, t: やだ。ちゃんと聞きたい, e: smile, yui: smile tilt, cam: at -0.6 1.35 5.0 -0.6 1.3 0.55}
+- {s: daichi, t: 金ないし。高いプレゼントも買えない, yomi: かねないし。たかいプレゼントもかえない, e: sad, daichi: sad lookdown, cam: at -0.5 1.45 4.6 -0.85 1.25 0.75}
+- {s: daichi, t: 結衣が笑ってるとこは、ずっと隣で見てたい, yomi: ゆいがわらってるとこは、ずっととなりでみてたい, e: shy, daichi: shy idle look:yui, cam: at -0.5 1.45 4.6 -0.85 1.25 0.75, sfx: [heartbeat]}
+- {s: daichi, t: 結衣。好きです。付き合ってください, hl: [好きです], e: shy, daichi: shy bow, cam: at -0.6 1.35 5.0 -0.6 1.3 0.55, bgm: stop, sfx: [magic@1.6, kira@1.8], fx: [{holo: daichi, text: '本気度：プライスレス', color: '#ff4d88', size: 58, at: 1.6, keep: true, id: tag2}, {particles: sparkle, who: daichi, area: 1.0, hgt: 2.2, n: 10, at: 1.6, dur: 1.4}], memo: 値札が「値段がつけられない」に変わる}
+- {s: yui, t: …値札、つけられなくなってる, hl: [つけられなく], e: smilecry, yui: smilecry, daichi: shy idle, cam: close yui headroom, bgm: kyun}
+- {s: yui, t: …私も、好き, yomi: わたしも、すき, hl: [好き], e: shy, yui: shy holdhand look:daichi, daichi: surprise idle look:yui, cam: at -0.6 1.35 5.0 -0.6 1.3 0.55, sfx: [kira@0.8], fx: [{holo: yui, text: '本気度：プライスレス', color: '#ff8fb1', size: 54, at: 0.8, keep: true, id: tag3}]}
+- {s: daichi, t: …なあ。結衣の頭、光ってる, e: confused, daichi: confused point look:yui, cam: at -0.5 1.45 4.6 -0.85 1.25 0.75}
+- {s: yui, t: え、うそ！？見えてんの！？, e: surprise, yui: surprise facepalm, daichi: smile look:yui, cam: at -0.6 1.35 5.0 -0.6 1.3 0.55, sfx: [chime], fx: [{particles: hearts, area: 2.2, hgt: 2.6, n: 14, keep: true}, {caption: 「好きの値札」完結, color: '#d81b60'}]}
+tail: 1.0
