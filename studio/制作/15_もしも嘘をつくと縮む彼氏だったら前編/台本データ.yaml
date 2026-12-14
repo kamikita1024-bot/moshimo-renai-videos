@@ -1,0 +1,27 @@
+id: '15'
+title: [もしも嘘をつくと縮む, 彼氏だったら｜前編]
+genre: 恋愛コメディ × 魔法 × 胸キュン（シリーズ「縮む彼氏」第1話・つづく）
+mood: comedy
+set: amusement
+yomi: {陽菜: ひな, 颯太: そうた}
+hook: 「全然怖くねーし」と言った瞬間、彼の体がシュッと縮む
+chars:
+  hina: {name: 陽菜, sex: F, age: 20, h: 1.58, build: slim, hair: long, hc: '#4a2e22', skin: '#f7dccb', top: {c: '#f3c6d3', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#3d3b5c'}, shoes: '#f2f2f2', socks: '#ffffff', acc: ['earrings #ffd166'], eyes: big, persona: からかい上手で、彼の強がりを見抜いている, rel: 颯太の彼女。付き合って半年, voice: {base: f, fm: 0.6, r: 1.12}, pos: [-0.45, 0.4]}
+  sota: {name: 颯太, sex: M, age: 21, h: 1.77, build: slim, hair: messy, hc: '#2b1d16', skin: '#eccaae', top: {c: '#3a6ea5', len: hip, hood: true}, bottom: {t: pants, c: '#2f3542'}, shoes: '#ffffff', acc: [], eyes: tsuri, persona: 見栄っ張りで強がり。本当はビビりで陽菜が大好き, rel: 陽菜の彼氏, voice: {base: m, fm: 0.8, r: 1.12}, pos: [0.45, 0.4]}
+beats:
+- {s: sota, t: お化け屋敷？…全然、怖くねーし, pre: 0.2, e: smug, sota: smug arms look:hina face:-40, hina: smile look:sota face:40, cam: at 0 1.3 5.9 0 1.3 0.4, bgm: comedy, sfx: [boing_down@2.7], fx: [{scale: sota, s: 0.86, ramp: 0.35, at: 2.7, keep: true}], memo: 冒頭で指を止める。強がった瞬間に縮む}
+- {s: hina, t: …ほら。また縮んだ, hl: [縮んだ], e: smug, hina: smug point, cam: close hina headroom, fx: [{caption: 嘘をつくと体が縮む彼氏}], sfx: [laugh]}
+- {s: sota, t: 縮んでねーし！, e: angry, sota: angry flail, cam: at 0 1.3 5.9 0 1.3 0.4, sfx: [boing_down@0.7], fx: [{scale: sota, from: 0.86, s: 0.74, ramp: 0.35, at: 0.7, keep: true}]}
+- {s: hina, t: また縮んだ, e: smile, hina: smile clap, cam: close hina headroom, sfx: [laugh]}
+- {s: hina, t: じゃあ、次は観覧車ね。高いとこ平気？, e: smug, hina: smug tilt look:sota, cam: close hina headroom}
+- {s: sota, t: よゆー。むしろ大好き, e: smug, sota: smug arms, cam: at 0 1.3 5.9 0 1.3 0.4, sfx: [boing_down@1.3], fx: [{scale: sota, from: 0.74, s: 0.62, ramp: 0.35, at: 1.3, keep: true}]}
+- {d: 1.0, hina: surprise, sota: confused lookdown, cam: at 0 1.3 5.9 0 1.3 0.4, memo: 陽菜の胸の高さになる}
+- {s: hina, t: もう私より小さいじゃん！, e: surprise, hina: surprise point, cam: close hina headroom}
+- {s: sota, t: …知ってるし。わざとだし, e: shy, sota: shy lookaway, cam: at 0 1.3 5.9 0 1.3 0.4, sfx: [boing_down@1.5], fx: [{scale: sota, from: 0.62, s: 0.54, ramp: 0.35, at: 1.5, keep: true}]}
+- {s: hina, t: もう嘘つくの禁止。…最後に1個だけ聞くね, e: normal, hina: normal kneel look:sota, cam: at 0 1.2 5.4 0 1.15 0.4, bgm: kyun}
+- {s: hina, t: 颯太って、私のこと…好き？, yomi: そうたって、わたしのこと、すき？, hl: [好き], e: shy, hina: shy kneel, cam: close hina headroom, sfx: [heartbeat]}
+- {d: 0.9, sota: surprise, cam: slow sota headroom, sfx: [heartbeat], memo: 固まる}
+- {s: sota, t: …べ、別に。好きとかじゃ, e: shy, sota: shy lookaway, cam: at 0.1 1.0 4.9 0.1 1.0 0.4, bgm: stop, sfx: [whoosh@1.8, boing_down@1.9], fx: [{scale: sota, from: 0.54, s: 0.3, ramp: 0.6, at: 1.8, keep: true}], memo: いちばんの嘘で一気に縮む}
+- {s: hina, t: ちょっと！？これ以上縮んだら、消えちゃう！, red: true, e: fear, hina: fear flail, cam: close hina headroom shake, sfx: [stinger]}
+- {d: 1.4, cam: at 0 1.3 5.9 0 1.3 0.4, fx: [{card: つづく, color: '#d81b60', dur: 1.4}], sfx: [stinger], memo: いちばん気になる所で切る}
+tail: 0.1
