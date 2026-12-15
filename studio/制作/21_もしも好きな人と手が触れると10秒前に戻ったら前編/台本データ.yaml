@@ -1,0 +1,28 @@
+id: '21'
+title: [もしも好きな人と手が触れると, 10秒前に戻ったら｜前編]
+genre: 学校・青春・胸キュン × タイムリープ × 恋愛コメディ（シリーズ「10秒前の帰り道」第1話・つづく）
+mood: kyun
+set: street
+yomi: {杏: あん, 奏汰: かなた, 10秒前: じゅうびょうまえ}
+hook: 帰り道、好きな人と手が触れた瞬間、世界が巻き戻る
+chars:
+  an: {name: 杏, sex: F, age: 17, h: 1.55, build: petite, hair: bob, hc: '#2a1b14', skin: '#f7dccb', top: {c: '#7a2e3a', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#3d3d55'}, shoes: '#3e2723', socks: '#1f1f2e', acc: ['scarf #f4d35e'], eyes: big, persona: 照れるとすぐ顔に出る。奏汰に片想い中, rel: 奏汰のクラスメイト。いつも同じ道で帰る, voice: {base: f, fm: 1.0, r: 1.12}, pos: [-0.3, 0.2]}
+  kanata: {name: 奏汰, sex: M, age: 17, h: 1.74, build: slim, hair: center, hc: '#1b1410', skin: '#eccaae', top: {c: '#7a2e3a', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#3d3d55'}, shoes: '#222222', acc: ['scarf #5b8fb9'], eyes: tare, persona: 穏やかでまっすぐ。じつは何かを隠している, rel: 杏のクラスメイト, voice: {base: m, fm: 1.2, r: 1.08}, pos: [0.3, 0.2]}
+beats:
+- {d: 1.1, an: shy holdhandL look:kanata face:20, kanata: shy holdhand look:an face:-20, cam: at 0 1.3 3.6 0 1.1 0.2, bgm: kyun, sfx: [heartbeat, scratch@0.6], fx: [{glitch: {i: 0.9}, at: 0.6, dur: 0.5}, {tint: mono, at: 0.6, dur: 0.5}, {card: 10秒前, color: '#3949ab', at: 0.7, dur: 0.8}], memo: 冒頭1秒。手が触れた瞬間、巻き戻る}
+- {s: an, t: …まただ。手が触れると、10秒戻る, red: true, e: confused, an: confused idle look:cam, kanata: normal idle look:an, cam: close an headroom, fx: [{caption: 好きな人と手が触れると、10秒前に戻る}], memo: 視聴者にだけ言う}
+- {s: kanata, t: 杏。今日、一緒に帰れてうれしい, yomi: あん。きょう、いっしょにかえれてうれしい, e: smile, kanata: smile talk look:an, cam: close kanata headroom, sfx: [pop@0.3], fx: [{holo: an, text: このセリフ、もう3回目, color: '#ffe066', size: 50, dur: 2.4}]}
+- {s: an, t: …う、うん。私も, yomi: う、うん。わたしも, e: shy, an: shy lookdown look:kanata, cam: close an headroom}
+- {s: an, t: つまり私たち、まだ一回も手つないでない, yomi: つまりわたしたち、まだいっかいもてつないでない, hl: [一回も], e: blank, an: blank look:cam, cam: close an headroom, sfx: [laugh], memo: 視聴者にだけ言う}
+- {d: 0.9, kanata: shy reach look:an, an: surprise, cam: at 0 1.3 3.6 0 1.1 0.2, sfx: [heartbeat], memo: 奏汰がまた手をのばす}
+- {s: an, t: あっ、だめ！, e: surprise, an: surprise backstep, cam: at 0 1.3 3.6 0 1.1 0.2, sfx: [boing_up@0.2]}
+- {s: kanata, t: …ごめん。嫌だった？, e: sad, kanata: sad lookdown, cam: close kanata headroom, bgm: sad}
+- {s: an, t: 嫌じゃないよ！むしろ…, hl: [嫌じゃない], e: shy, an: shy flail look:kanata, cam: close an headroom}
+- {s: kanata, t: …じゃあ、いいよな, e: shy, kanata: shy look:an, cam: slow kanata headroom, bgm: kyun}
+- {d: 1.1, an: surprise holdhandL, kanata: shy holdhand, cam: at 0 1.3 3.6 0 1.1 0.2, sfx: [heartbeat, scratch@0.5], fx: [{glitch: {i: 0.9}, at: 0.5, dur: 0.5}, {tint: mono, at: 0.5, dur: 0.5}, {card: 10秒前, color: '#3949ab', at: 0.6, dur: 0.6}], memo: 手をつないだ瞬間、また巻き戻る}
+- {s: an, t: …あーもう、また戻った, e: sad, an: sad facepalm, kanata: normal idle, cam: close an headroom, sfx: [laugh]}
+- {s: an, t: 手、つなぎたいだけなのに…, yomi: て、つなぎたいだけなのに, hl: [つなぎたい], e: sad, an: sad lookdown look:cam, cam: close an headroom}
+- {s: kanata, t: …なあ、杏。今、時間戻ったよな？, yomi: なあ、あん。いま、じかんもどったよな？, red: true, e: normal, kanata: normal look:an, cam: zoom kanata headroom, bgm: stop, sfx: [stinger]}
+- {s: kanata, t: 俺これ、12回目なんだけど, yomi: おれこれ、じゅうにかいめなんだけど, hl: [12回目], e: shy, kanata: shy lookaway, cam: close kanata headroom, sfx: [heartbeat]}
+- {d: 1.3, an: surprise backstep, cam: zoom an headroom, sfx: [stinger], fx: [{card: つづく, color: '#d81b60', dur: 1.3}], memo: 奏汰も覚えていた。いちばん気になる所で切る}
+tail: 0.1
