@@ -1,0 +1,30 @@
+id: '20'
+title: [もしも既読をつけた瞬間, 彼の部屋にワープしたら｜後編]
+genre: SNS・LINE × 恋愛コメディ × 胸キュン（シリーズ「既読ワープ」第2話・完結）
+mood: comedy
+set: apartment:variant=boy
+yomi: {莉央: りお, 晴人: はると, LINE: ライン}
+hook: 告白の途中で通知を開いた彼女が、光って消える
+chars:
+  rio: {name: 莉央, sex: F, age: 20, h: 1.58, build: slim, hair: long, hc: '#4a3022', skin: '#f7dccb', top: {c: '#f8bbd0', len: hip, hood: true}, bottom: {t: pants, c: '#f48fb1'}, shoes: '#ffffff', acc: [], eyes: big, persona: 思ったことがすぐ顔に出る。晴人が気になっている, rel: 晴人の大学の友だち, voice: {base: f, fm: 0.6, r: 1.12}, pos: [-0.45, 0.1]}
+  haruto: {name: 晴人, sex: M, age: 20, h: 1.76, build: slim, hair: messy, hc: '#231a14', skin: '#eccaae', top: {c: '#78909c', len: hip, hood: true}, bottom: {t: pants, c: '#37474f'}, shoes: '#eeeeee', acc: [], eyes: tare, persona: 落ち着いて見えて、じつは莉央のことで頭がいっぱい, rel: 莉央の大学の友だち, voice: {base: m, fm: 0.8, r: 1.1}, pos: [0.45, 0.1]}
+beats:
+- {s: haruto, t: …言うよ。俺、莉央のことが, yomi: いうよ。おれ、りおのことが, pre: 0.2, e: shy, haruto: shy look:rio face:-30, rio: shy phone prop:phone look:haruto face:30, cam: at 0 1.35 3.35 0 1.15 0.1, bgm: kyun, sfx: [heartbeat, notify@1.3], fx: [{caption: 前回：既読をつけると、相手の部屋にワープする, dur: 1.3}, {notify: {text: 'ゼミのグループ：明日の発表やばい', at: 1.3}}], memo: 前編ラスト「言いたいことって、なに？」の直後}
+- {s: rio, t: あっ、ごめん開いちゃ—, sub: あっ、ごめん開いちゃ…, yomi: あっ、ごめんひらいちゃ, e: surprise, rio: surprise phone, cam: close rio headroom, bgm: stop}
+- {d: 0.7, rio: hide, cam: at 0 1.35 3.35 0 1.15 0.1, sfx: [whoosh, magic], fx: [{flash: {color: '#f8bbd0', dur: 0.4}}, {particles: sparkle, who: rio, area: 0.8, hgt: 2.0, n: 12, dur: 0.7}], memo: 告白の途中で莉央が消える}
+- {s: haruto, t: …また消えた！グループLINEかよ！, red: true, e: angry, haruto: angry facepalm look:cam, cam: close haruto headroom, bgm: comedy, sfx: [laugh]}
+- {d: 1.3, haruto: normal phone prop:phone, cam: close haruto headroom, sfx: [pop@0.1, ping@0.8], fx: [{phone: {kind: chat, header: 莉央, dark: true, msgs: [{side: out, text: 戻ってきて, at: 0.1}, {side: out, text: 既読つけて, at: 0.5, read: 既読, big: true}]}}], memo: 晴人がLINEで呼びもどす}
+- {d: 0.7, rio: show surprise phone look:haruto, haruto: surprise look:rio, cam: at 0 1.35 3.35 0 1.15 0.1, sfx: [magic, whoosh@0.05], fx: [{flash: {color: '#f8bbd0', dur: 0.4}}, {particles: sparkle, who: rio, area: 0.8, hgt: 2.0, n: 12, dur: 0.7}]}
+- {s: rio, t: …ゼミの先輩の部屋に飛んでた。気まず, yomi: ゼミのせんぱいのへやにとんでた。きまず, e: blank, rio: blank look:cam, cam: close rio headroom, sfx: [laugh]}
+- {s: rio, t: ごめん！通知って、つい開いちゃうじゃん, yomi: ごめん！つうちって、ついひらいちゃうじゃん, e: shy, rio: shy facepalm, cam: close rio headroom}
+- {s: haruto, t: …じゃあ、スマホ貸して, e: normal, haruto: normal reach look:rio, cam: close haruto headroom}
+- {s: rio, t: え、なんで？, e: confused, rio: confused tilt prop:none, cam: close rio headroom}
+- {s: haruto, t: 最後まで、ちゃんと聞いてほしいから, hl: [最後まで], e: shy, haruto: shy look:rio, cam: slow haruto headroom, bgm: kyun, sfx: [heartbeat]}
+- {s: haruto, t: 莉央。好きだ。俺と付き合って, yomi: りお。すきだ。おれとつきあって, hl: [好きだ], e: shy, haruto: shy look:rio, cam: close haruto headroom, bgm: stop}
+- {d: 0.9, rio: surprise, cam: slow rio headroom, sfx: [heartbeat], memo: 告白を聞いて固まる}
+- {s: rio, t: …うん。私も、晴人が好き, yomi: うん。わたしも、はるとがすき, hl: [好き], e: smile, rio: smile holdhand look:haruto, cam: close rio headroom, bgm: kyun, sfx: [kira], fx: [{particles: hearts, area: 1.6, hgt: 2.4, n: 12, dur: 2.0}]}
+- {d: 0.9, haruto: smile phone, cam: at 0 1.35 3.35 0 1.15 0.1, sfx: [notify], fx: [{notify: {text: '母：晴人、まだ起きてるの？'}}], memo: こんどは晴人のスマホに母から}
+- {s: haruto, t: あ、母さんだ。…あ, yomi: あ、かあさんだ。あ, e: surprise, haruto: surprise phone, cam: close haruto headroom, bgm: stop}
+- {d: 0.7, haruto: hide, cam: at 0 1.35 3.35 0 1.15 0.1, sfx: [whoosh, magic], fx: [{flash: {color: '#b3e5fc', dur: 0.4}}, {particles: sparkle, who: haruto, area: 0.8, hgt: 2.0, n: 12, dur: 0.7}], memo: 晴人が母の部屋へワープ}
+- {s: rio, t: …ここ、晴人の部屋なんだけど！？, yomi: ここ、はるとのへやなんだけど！？, e: angry, rio: angry flail look:cam, cam: close rio headroom, bgm: comedy, sfx: [laugh], fx: [{caption: 「既読ワープ」完結, color: '#d81b60'}]}
+tail: 0.8

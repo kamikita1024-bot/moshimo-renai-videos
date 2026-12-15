@@ -1,0 +1,28 @@
+id: '19'
+title: [もしも既読をつけた瞬間, 彼の部屋にワープしたら｜前編]
+genre: SNS・LINE × 恋愛コメディ × 非現実（シリーズ「既読ワープ」第1話・つづく）
+mood: comedy
+set: apartment:variant=boy
+yomi: {莉央: りお, 晴人: はると, LINE: ライン}
+hook: 夜中、パジャマ姿の彼女が光とともに彼の部屋にワープしてくる
+chars:
+  rio: {name: 莉央, sex: F, age: 20, h: 1.58, build: slim, hair: long, hc: '#4a3022', skin: '#f7dccb', top: {c: '#f8bbd0', len: hip, hood: true}, bottom: {t: pants, c: '#f48fb1'}, shoes: '#ffffff', acc: [], eyes: big, persona: 思ったことがすぐ顔に出る。晴人が気になっている, rel: 晴人の大学の友だち, voice: {base: f, fm: 0.6, r: 1.12}, pos: [-0.45, 0.1]}
+  haruto: {name: 晴人, sex: M, age: 20, h: 1.76, build: slim, hair: messy, hc: '#231a14', skin: '#eccaae', top: {c: '#78909c', len: hip, hood: true}, bottom: {t: pants, c: '#37474f'}, shoes: '#eeeeee', acc: [], eyes: tare, persona: 落ち着いて見えて、じつは莉央のことで頭がいっぱい, rel: 莉央の大学の友だち, voice: {base: m, fm: 0.8, r: 1.1}, pos: [0.45, 0.1]}
+beats:
+- {s: haruto, t: は！？莉央！？なんで俺の部屋にいんの！？, yomi: は！？りお！？なんでおれのへやにいんの！？, red: true, pre: 0.3, e: surprise, haruto: surprise backstep prop:phone look:rio face:-30, rio: show surprise phone prop:phone look:haruto face:30, cam: at 0 1.35 3.35 0 1.15 0.1, bgm: comedy, sfx: [magic, whoosh@0.05], fx: [{flash: {color: '#f8bbd0', dur: 0.5}}, {particles: sparkle, who: rio, area: 0.8, hgt: 2.0, n: 14, dur: 1.2}, {caption: 既読をつけると、相手の部屋にワープする}], memo: 冒頭1秒でワープを見せる}
+- {d: 1.1, cam: close rio headroom, sfx: [pop], fx: [{phone: {kind: chat, header: 晴人, dark: true, msgs: [{side: in, text: 起きてる？, read: 既読, big: true}]}}], memo: 莉央が既読をつけたメッセージ}
+- {s: rio, t: 既読つけた瞬間、ここにいた！, e: fear, rio: fear flail, cam: close rio headroom}
+- {s: haruto, t: どういう仕組み…てか、パジャマじゃん, hl: [パジャマ], e: confused, haruto: confused point, cam: close haruto headroom, sfx: [laugh]}
+- {s: rio, t: 見ないで！帰る！…どうやって帰んの！？, yomi: みないで！かえる！どうやってかえんの！？, e: angry, rio: angry facepalm, cam: close rio headroom, sfx: [boing_up@0.4]}
+- {s: rio, t: てか、なんで夜中にLINEしてきたの, e: smug, rio: smug tilt look:haruto, cam: close rio headroom}
+- {s: haruto, t: それは…その、ちょっと言いたいことが, e: shy, haruto: shy lookaway, cam: close haruto headroom, bgm: kyun, sfx: [heartbeat]}
+- {d: 0.7, rio: surprise phone, cam: close rio headroom, sfx: [notify], fx: [{notify: {text: 'ママ：お風呂あいたよー'}}], memo: 母からのLINE}
+- {s: rio, t: あ、ママからだ。…あっ、開いちゃった, e: surprise, rio: surprise phone, cam: close rio headroom, bgm: stop}
+- {d: 0.8, rio: hide, cam: at 0 1.35 3.35 0 1.15 0.1, sfx: [whoosh, magic], fx: [{flash: {color: '#f8bbd0', dur: 0.4}}, {particles: sparkle, who: rio, area: 0.8, hgt: 2.0, n: 12, dur: 0.8}], memo: 莉央が母の部屋へワープして消える}
+- {s: haruto, t: …消えた。いいとこだったのに, e: blank, haruto: blank shrug look:cam, cam: close haruto headroom, bgm: comedy, sfx: [laugh]}
+- {d: 1.3, haruto: normal phone, cam: close haruto headroom, sfx: [pop@0.2, pop@0.8], fx: [{phone: {kind: chat, header: 莉央, dark: true, msgs: [{side: out, text: さっきの続き, at: 0.1}, {side: out, text: ちゃんと言いたい, at: 0.7}]}}], memo: 晴人がLINEを送る}
+- {s: haruto, t: …これに既読ついたら、また来るよな, e: shy, haruto: shy phone lookdown, cam: slow haruto headroom, bgm: kyun, sfx: [heartbeat, heartbeat@0.8]}
+- {d: 0.8, rio: show surprise look:haruto, cam: at 0 1.35 3.35 0 1.15 0.1, sfx: [magic, whoosh@0.05], fx: [{flash: {color: '#f8bbd0', dur: 0.4}}, {particles: sparkle, who: rio, area: 0.8, hgt: 2.0, n: 12, dur: 0.8}], memo: 莉央がもどってくる}
+- {s: rio, t: …来ちゃった。言いたいことって、なに？, hl: [言いたいこと], e: shy, rio: shy phone look:haruto, cam: close rio headroom}
+- {d: 1.3, haruto: surprise backstep, cam: zoom haruto headroom, bgm: stop, sfx: [stinger], fx: [{card: つづく, color: '#d81b60', dur: 1.3}], memo: いちばん気になる所で切る}
+tail: 0.1
