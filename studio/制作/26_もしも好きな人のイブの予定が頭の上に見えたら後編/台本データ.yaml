@@ -1,0 +1,27 @@
+id: '26'
+title: [もしも好きな人のイブの予定が, 頭の上に見えたら｜後編]
+genre: クリスマス × 学校・青春・胸キュン（シリーズ「イブの予定」第2話・完結）
+mood: kyun
+set: classroom:time=sunset
+yomi: {澪: みお, 悠真: ゆうま, 美咲: みさき}
+hook: 告白の相手「み…」は美咲？それとも私？彼は頭の上の文字に気づかないまま、自分の言葉で誘う
+chars:
+  mio: {name: 澪, sex: F, age: 17, h: 1.55, build: petite, hair: halfup, hc: '#3a2618', skin: '#f7dccb', top: {c: '#2c3a5a', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#5b4a5e'}, shoes: '#3e2723', socks: '#2c3a5a', acc: ['ribbon #d32f2f'], eyes: big, persona: 思いこみが強くて、すぐ顔に出る。悠真に片想い, rel: 悠真のクラスメイト, voice: {base: f, fm: 0.8, r: 1.12}, pos: [-0.45, -1.0]}
+  yuma: {name: 悠真, sex: M, age: 17, h: 1.76, build: slim, hair: mush, hc: '#1f1610', skin: '#eccaae', top: {c: '#2c3a5a', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#363b47'}, shoes: '#222222', acc: ['tie #d32f2f'], eyes: tare, persona: 照れ屋で不器用。言葉が少ない, rel: 澪のクラスメイト, voice: {base: m, fm: 1.0, r: 1.08}, pos: [0.45, -1.0]}
+beats:
+- {s: yuma, t: …み？なに、急に大きい声出して, yomi: み？なに、きゅうにおおきいこえだして, pre: 0.2, e: confused, yuma: confused look:mio face:-30, mio: fear flail look:yuma face:30, cam: close yuma headroom, bgm: comedy, fx: [{caption: '前回：彼の頭の上に「イブの予定」が見える', dur: 1.3}, {holo: yuma, text: '12/24 告白（相手：み…）', color: '#ff4d88', size: 56, at: 0.2, keep: true, id: p}], memo: 前編ラスト「私も美咲も『み』なんだけど！」の直後から}
+- {s: mio, t: な、なんでもない！…イブ、がんばってね, yomi: な、なんでもない！イブ、がんばってね, e: sad, mio: sad idle lookdown, cam: close mio headroom, bgm: sad}
+- {s: yuma, t: え。…なんで知ってんの, yomi: え。なんでしってんの, red: true, e: surprise, yuma: surprise backstep, cam: zoom yuma headroom, sfx: [stinger]}
+- {s: mio, t: 相手、美咲でしょ。応援する, yomi: あいて、みさきでしょ。おうえんする, hl: [応援する], e: sad, mio: sad look:yuma, cam: close mio headroom}
+- {s: yuma, t: …は？なんで美咲？, yomi: はあ？なんでみさき？, e: confused, yuma: confused tilt, cam: close yuma headroom, bgm: stop, sfx: [boing_down]}
+- {s: mio, t: だって…美咲、かわいいし, yomi: だって、みさき、かわいいし, e: sad, mio: sad lookdown, cam: close mio headroom}
+- {s: yuma, t: ちがうって。俺が誘いたいのは…, yomi: ちがうって。おれがさそいたいのは, e: shy, yuma: shy lookaway, cam: close yuma headroom, sfx: [heartbeat]}
+- {d: 0.8, yuma: shy lookaway, cam: close yuma headroom, sfx: [heartbeat], memo: 腹をくくる顔}
+- {s: yuma, t: …もう、イブまで待てねーわ, yomi: もう、イブまでまてねーわ, e: shy, yuma: shy look:mio, pos: {yuma: [0.25, -0.95]}, cam: close yuma headroom, bgm: kyun}
+- {s: yuma, t: 澪。イブ、空けといて, yomi: みお。イブ、あけといて, hl: [空けといて], e: shy, yuma: shy look:mio, cam: slow yuma headroom, sfx: [heartbeat@0.8], memo: 頭の上の文字に気づく前に、自分の言葉で言う}
+- {d: 1.0, mio: surprise, cam: close mio headroom, sfx: [kira], fx: [{holo: yuma, text: '12/24 告白（相手：澪）', color: '#ff4d88', size: 58, keep: true, id: p}]}
+- {s: mio, t: …え。相手、私！？, yomi: え。あいて、わたし！？, red: true, e: surprise, mio: surprise backstep look:yuma, cam: close mio headroom}
+- {s: yuma, t: …ほかに誰がいんの, yomi: ほかにだれがいんの, e: shy, yuma: shy lookaway, cam: close yuma headroom}
+- {s: mio, t: …うん。ぜったい空けとく, yomi: うん。ぜったいあけとく, hl: [ぜったい], e: smilecry, mio: smilecry look:yuma, cam: close mio headroom, sfx: [chime]}
+- {d: 1.8, mio: shy holdhandL look:yuma, yuma: shy holdhand look:mio, cam: at 0 1.4 3.0 -0.1 1.15 -1.0, sfx: [kira, heartbeat@0.6], fx: [{holo: yuma, text: '12/24 予定：確定', color: '#ff4d88', size: 62, keep: true, id: p}, {particles: hearts, area: 2.8, hgt: 2.8, n: 7, keep: true}], memo: 表示が「予定：確定」に変わってキュンのまま終わる}
+tail: 0.6

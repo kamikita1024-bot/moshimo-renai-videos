@@ -1,0 +1,27 @@
+id: '24'
+title: [もしも彼氏のヤキモチが, 頭の上に温度で出たら｜後編]
+genre: 浮気・嫉妬・三角関係 × 恋愛コメディ × 大逆転・胸キュン（シリーズ「ヤキモチ温度計」第2話・完結）
+mood: tense
+set: city
+yomi: {小春: こはる, 海斗: かいと, 藤堂: とうどう}
+hook: ヤキモチ100℃の彼が先輩の前に立つ。でも先輩が持ってきたのは、彼への誕生日プレゼントだった
+chars:
+  koharu: {name: 小春, sex: F, age: 20, h: 1.57, build: slim, hair: long, hc: '#4a2e22', skin: '#f7dccb', top: {c: '#f2e6d8', len: knee, open: true, in: '#c2185b'}, bottom: {t: skirt, c: '#2b2b38'}, shoes: '#3e2723', socks: '#2b2b38', acc: ['earrings #ffd54f'], eyes: big, persona: からかい上手で、ちょっと小悪魔, rel: 海斗の彼女。付き合って半年, voice: {base: f, fm: 0.8, r: 1.12}, pos: [-0.25, 0.4]}
+  kaito: {name: 海斗, sex: M, age: 21, h: 1.77, build: slim, hair: messy, hc: '#1b1410', skin: '#eccaae', top: {c: '#263238', len: hip, open: true, in: '#b0bec5'}, bottom: {t: pants, c: '#3e4a59'}, shoes: '#ffffff', acc: ['scarf #c62828'], eyes: tsuri, persona: クールぶっているが、じつはヤキモチやき, rel: 小春の彼氏, voice: {base: m, fm: 0.6, r: 1.1}, pos: [0.6, 0.5]}
+  todo: {name: 藤堂, sex: M, age: 22, h: 1.80, build: normal, hair: short, hc: '#5d4037', skin: '#e9c6aa', top: {c: '#8d6e63', len: knee}, bottom: {t: pants, c: '#263238'}, shoes: '#3e2723', acc: ['glasses #222222'], eyes: tare, persona: さわやかで天然, rel: 小春のバイト先の先輩, voice: {base: m, fm: -1.2, r: 1.08}, pos: [1.4, 0.65]}
+beats:
+- {s: kaito, t: こいつ今、俺とデート中なんで, yomi: こいつ、いま、おれとデートちゅうなんで, red: true, pre: 0.2, e: angry, kaito: angry idle look:todo face:-60, todo: surprise look:kaito face:-90, koharu: fear look:kaito face:30, cam: close kaito headroom, bgm: tense, sfx: [stinger], fx: [{caption: '前回：彼のヤキモチが頭の上に温度で見える', dur: 1.3}, {holo: kaito, text: 'ヤキモチ 100℃ ⚠限界', color: '#ff1744', size: 64, at: 0.2, keep: true, id: y}], memo: 前編ラスト「先輩。ちょっといいすか」の直後から}
+- {s: todo, t: え、デート？…あ、ごめんごめん！, yomi: え、デート？あ、ごめんごめん！, e: surprise, todo: surprise backstep look:kaito, cam: close todo headroom, sfx: [boing_up@0.3]}
+- {s: todo, t: 小春ちゃん、これ。頼まれてたやつ, yomi: こはるちゃん、これ。たのまれてたやつ, e: smile, todo: smile offer prop:box look:koharu face:-70, cam: close todo headroom, bgm: stop, sfx: [pop@0.4]}
+- {s: koharu, t: 先輩、しーっ！まだ言っちゃだめ！, yomi: せんぱい、しーっ！まだいっちゃだめ！, e: fear, koharu: fear flail look:todo, cam: close koharu headroom, sfx: [boing_up]}
+- {s: todo, t: 誕生日プレゼント、一緒に選んだやつ, yomi: たんじょうびプレゼント、いっしょにえらんだやつ, hl: [誕生日プレゼント], e: smile, todo: smile offer, cam: close todo headroom, bgm: comedy, sfx: [chime]}
+- {d: 1.1, kaito: surprise idle look:todo, cam: zoom kaito headroom, sfx: [boing_down@0.2], fx: [{holo: kaito, count: [100, 0], prefix: 'ヤキモチ ', suffix: '℃', cdur: 0.7, at: 0.2, color: '#4fc3f7', size: 64, keep: true, id: y}], memo: 温度が一気に0へ}
+- {s: kaito, t: …え。俺の？, yomi: え。おれの？, e: surprise, kaito: surprise look:koharu face:-20, cam: close kaito headroom}
+- {s: koharu, t: …サプライズだったのに, yomi: サプライズだったのに, e: sad, koharu: sad lookdown face:20, cam: close koharu headroom, sfx: [laugh]}
+- {s: todo, t: 彼女待たせてるから。お幸せに！, yomi: かのじょまたせてるから。おしあわせに！, e: smile, todo: smile wave prop:none, cam: close todo headroom, memo: 先輩には彼女がいた}
+- {d: 0.8, todo: normal look:none face:90, pos: {todo: [3.6, 0.9]}, kaito: shy look:koharu, cam: at 0.15 1.35 4.6 0.15 1.2 0.45, sfx: [steps], fx: [{stop: holo}], memo: 先輩が去る}
+- {s: kaito, t: …ごめん。勝手にヤキモチやいて, yomi: ごめん。かってにヤキモチやいて, e: shy, kaito: shy lookdown look:koharu, cam: close kaito headroom, bgm: kyun}
+- {s: koharu, t: 100度のヤキモチ、ちょっとうれしかった, yomi: ひゃくどのヤキモチ、ちょっとうれしかった, hl: [うれしかった], e: shy, koharu: shy look:kaito, cam: close koharu headroom, sfx: [heartbeat]}
+- {s: kaito, t: …それくらい、小春が好きってこと, yomi: それくらい、こはるがすきってこと, hl: [好き], e: shy, kaito: shy look:koharu, cam: close kaito headroom, sfx: [kira], fx: [{holo: kaito, text: '好き 100℃', color: '#ff4d88', size: 64, keep: true, id: y}]}
+- {d: 1.6, koharu: shy holdhandL look:kaito, kaito: shy holdhand look:koharu, pos: {kaito: [0.25, 0.45]}, cam: at 0.0 1.35 4.4 0.0 1.2 0.4, sfx: [heartbeat, kira@0.8], fx: [{particles: hearts, area: 2.2, hgt: 2.6, n: 10, keep: true}], memo: キュンのまま終える}
+tail: 0.8
