@@ -1,0 +1,25 @@
+id: '27'
+title: [もしもイルミネーションが彼の, 会いたいの数だけ光ったら｜前編]
+genre: クリスマス × 切ない恋愛 × 非現実（シリーズ「会いたいイルミ」第1話・つづく）
+mood: sad
+set: city:illum=1
+yomi: {莉子: りこ, 大和: やまと, イルミ: いるみ}
+hook: イブの待ち合わせ。彼が来たとたん、街じゅうのイルミネーションが消える
+chars:
+  riko: {name: 莉子, sex: F, age: 22, h: 1.58, build: slim, hair: long, hc: '#2b1a12', skin: '#f7dccb', top: {c: '#b71c1c', len: knee, open: true, in: '#f5f5f5'}, bottom: {t: skirt, c: '#2b2b38'}, shoes: '#3e2723', socks: '#2b2b38', acc: ['scarf #f5f5f5', 'earrings #ffd54f'], eyes: big, persona: さみしがりで、すぐ不安になる, rel: 大和の彼女。付き合って2年, voice: {base: f, fm: 0.4, r: 1.08}, pos: [-0.45, 0.4]}
+  yamato: {name: 大和, sex: M, age: 24, h: 1.79, build: normal, hair: short, hc: '#1b1410', skin: '#e9c6aa', top: {c: '#3e2723', len: knee, open: true, in: '#90a4ae'}, bottom: {t: pants, c: '#263238'}, shoes: '#212121', acc: ['scarf #1a237e'], eyes: tare, persona: まじめで不器用。大事な時ほど緊張する, rel: 莉子の彼氏, voice: {base: m, fm: -0.2, r: 1.04}, pos: [0.45, 0.4]}
+beats:
+- {s: riko, t: …うそ。会いたい度、0？, yomi: うそ。あいたいど、ゼロ？, red: true, pre: 0.5, e: surprise, riko: surprise look:none face:10, yamato: smile wave look:riko face:-20, cam: at 0 1.5 4.8 0 1.45 0.2, bgm: sad, sfx: [buzz@0.4], fx: [{lights: {a: 1, b: 1}, keep: true}, {lights: {a: 0, b: 1}, at: 0.45, keep: true}, {particles: snow, area: 9, hgt: 6, n: 200, keep: true}, {holo: yamato, text: '会いたい度：0', color: '#9fa8ff', size: 58, at: 0.5, keep: true, id: h}], memo: 冒頭1秒。彼が来た瞬間、街じゅうのイルミが消える}
+- {s: yamato, t: 莉子、ごめん。待った？, yomi: りこ、ごめん。まった？, e: smile, yamato: smile talk look:riko, cam: close yamato headroom, fx: [{caption: イルミネーションは、彼の「会いたい」の数だけ光る}]}
+- {s: riko, t: 大和が来たとたん、ぜんぶ消えた, yomi: やまとがきたとたん、ぜんぶきえた, hl: [ぜんぶ消えた], e: confused, riko: confused look:cam, cam: close riko headroom}
+- {s: riko, t: …去年のイブは、街じゅう光ってたのにな, yomi: きょねんのイブは、まちじゅうひかってたのにな, e: sad, riko: sad lookdown look:cam, cam: close riko headroom, memo: 視聴者にだけ言う}
+- {s: riko, t: ねえ。…私に、会いたくなかった？, yomi: ねえ。わたしに、あいたくなかった？, e: sad, riko: sad look:yamato, cam: close riko headroom}
+- {s: yamato, t: え？会いたかったに決まってんじゃん, yomi: え？あいたかったにきまってんじゃん, e: confused, yamato: confused look:riko, cam: close yamato headroom}
+- {d: 1.0, riko: sad look:none, cam: at 0 1.5 4.8 0 1.45 0.2, sfx: [wind], memo: それでも光は増えない}
+- {s: riko, t: …光、ひとつも増えない, yomi: ひかり、ひとつもふえない, hl: [ひとつも], e: cry, riko: cry look:cam, cam: close riko headroom}
+- {s: riko, t: …もう、私のこと好きじゃないのかな, yomi: もう、わたしのことすきじゃないのかな, e: cry, riko: cry lookdown, cam: close riko headroom}
+- {s: yamato, t: …なあ、莉子, yomi: なあ、りこ, e: normal, yamato: normal look:riko face:-40, riko: sad look:yamato face:30, cam: slow yamato headroom, bgm: stop, sfx: [heartbeat]}
+- {s: yamato, t: 今日、大事な話がある, yomi: きょう、だいじなはなしがある, red: true, e: normal, yamato: normal look:riko, cam: close yamato headroom, sfx: [buzz@1.0, thump@1.0], fx: [{lights: {a: 0, b: 0}, at: 1.0, keep: true}, {tint: dark, at: 1.0, keep: true}], memo: 残っていた光までふっと消える}
+- {s: riko, t: …それって、別れ話？, yomi: それって、わかればなし？, e: cry, riko: cry look:yamato, cam: close riko headroom, bgm: sad}
+- {d: 1.3, cam: at 0 1.5 4.8 0 1.45 0.2, sfx: [stinger], fx: [{stop: holo}, {card: つづく, color: '#d81b60', y: 520, dur: 1.3}], memo: 別れ話…？で切る}
+tail: 0.1

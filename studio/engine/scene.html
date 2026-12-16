@@ -276,6 +276,15 @@ const SETS = {
     const sig = new THREE.Group(); sig.position.set(-5, 0, 0); g.add(sig); box(sig, 0.12, 3.2, 0.12, '#444', 0, 1.6, 0); box(sig, 0.35, 0.8, 0.25, '#222', 0, 3.2, 0); box(sig, 0.18, 0.18, 0.05, '#ff3b30', 0, 3.42, 0.14, { basic: true }); box(sig, 0.18, 0.18, 0.05, '#333', 0, 3.0, 0.14);
     P.car(g, -9, -4, Math.PI / 2, '#ecf0f1'); P.car(g, 10, -4, -Math.PI / 2, '#e74c3c'); P.vending(g, 2.5, -3, 0, '#0984e3'); P.vending(g, 3.6, -3, 0, '#d63031');
     for (let i = 0; i < 5; i++) P.person(g, -8 + i * 4, -2.5 - (i % 2), 130 + i, { walk: i % 2 ? 0.6 : -0.6, range: 16 });
+    if (o.illum) { // イルミネーション（illumA＝街じゅう、illumB＝2人の近く）。fx lights {a, b, sweep} で点け消し
+      const A = new THREE.Group(); A.name = 'illumA'; g.add(A); const B = new THREE.Group(); B.name = 'illumB'; g.add(B);
+      const cols = ['#ffd166', '#ff5c8a', '#7ee8fa', '#fff3b0', '#9b8cff'];
+      const bulb = (grp, x, y, z, i, sz = 0.12) => box(grp, sz, sz, sz, cols[i % cols.length], x, y, z, { basic: true });
+      for (const [y, z, x0, x1, n] of [[2.7, -2.6, -9, 9, 46], [3.3, -5.0, -12, 12, 52], [2.4, -7.2, -14, 14, 50]]) for (let i = 0; i < n; i++) { const x = lerp(x0, x1, i / (n - 1)); bulb(A, x, y - Math.abs(Math.sin(i / 5 * Math.PI)) * 0.3, z, i); }
+      for (const [tx, tz, ts] of [[-3.6, -3.6, 1.0], [4.2, -3.8, 1.15], [-7.5, -1.8, 0.9], [8.0, -1.5, 0.9]]) { const tg = new THREE.Group(); tg.position.set(tx, 0, tz); tg.scale.setScalar(ts); g.add(tg); box(tg, 0.2, 0.6, 0.2, '#5d4037', 0, 0.3, 0); cone(tg, 0.9, 1.4, '#1b5e20', 0, 1.2, 0); cone(tg, 0.7, 1.1, '#1b5e20', 0, 1.9, 0); cone(tg, 0.45, 0.8, '#1b5e20', 0, 2.5, 0);
+        for (let i = 0; i < 26; i++) { const hh = 0.7 + (i / 26) * 2.0, rr = 0.95 * (1 - (hh - 0.5) / 2.6), a = i * 2.4; bulb(A, tx + Math.cos(a) * rr * ts, hh * ts, tz + Math.sin(a) * rr * ts + 0.05, i, 0.08); } bulb(A, tx, 3.05 * ts, tz, 0, 0.18); }
+      for (let i = 0; i < 18; i++) { const x = lerp(-2.4, 2.4, i / 17); bulb(B, x, 2.5 - Math.sin(i / 17 * Math.PI) * 0.35, -1.0, i, 0.1); }
+    }
     return { bg: '#080a1a', hemi: ['#9aa5ff', '#2a2a33', 1.0], key: ['#ffd1f5', 1.1, [2, 5, 5]], fog: ['#0b0d1c', 20, 70] };
   },
   conbini(g, o) {
@@ -930,7 +939,7 @@ window.setT = function (t) {
   const ts = fx.find(f => f.type === 'timestop');
   updateExtras(t, ts ? ts.since : null);
   // 名前付きの背景オブジェクト（観覧車・電車など）
-  S.g.traverse(o => { if (o.name === 'wheel') o.rotation.z = (ts ? ts.since : t) * 0.05; if (o.name === 'passing') o.position.z = ((t * 6) % 3.2); if (o.name === 'train') { const tf = fx.find(f => f.type === 'train'); o.position.x = tf ? lerp(40, -10, ss((t - tf.since) / (tf.dur || 3))) : 40; } });
+  S.g.traverse(o => { if (o.name === 'wheel') o.rotation.z = (ts ? ts.since : t) * 0.05; if (o.name === 'passing') o.position.z = ((t * 6) % 3.2); if (o.name === 'illumA' || o.name === 'illumB') { const lf = fx.find(f => f.type === 'lights'); const on = lf ? !!lf[o.name === 'illumA' ? 'a' : 'b'] : true; const sw = lf && lf.sweep ? clamp((t - lf.since) / lf.sweep, 0, 1) : 1; o.children.forEach(c => { c.visible = on && (sw >= 1 || (c.position.x + 14) / 28 <= sw); }); } if (o.name === 'train') { const tf = fx.find(f => f.type === 'train'); o.position.x = tf ? lerp(40, -10, ss((t - tf.since) / (tf.dur || 3))) : 40; } });
   for (const f of fx) if (f.type === 'prop') S.g.traverse(o => { if (o.name === f.name) o.visible = f.show !== false; });
   updateChars(t, k, fx);
   // カメラ
