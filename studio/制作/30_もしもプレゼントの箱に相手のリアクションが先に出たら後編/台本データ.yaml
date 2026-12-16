@@ -1,0 +1,24 @@
+id: '30'
+title: [もしもプレゼントの箱に相手の, リアクションが先に出たら｜後編]
+genre: クリスマス × 恋愛コメディ × 胸キュン（シリーズ「リアクション予報」第2話・完結）
+mood: comedy
+set: apartment:variant=boy:xmas=1:day=25
+yomi: {芽衣: めい, 蒼汰: そうた}
+hook: 「彼のリアクション：泣く」。手編みマフラーで彼が泣いた本当の理由
+chars:
+  mei: {name: 芽衣, sex: F, age: 21, h: 1.57, build: slim, hair: bun, hc: '#4a2e22', skin: '#f7dccb', top: {c: '#5c6bc0', len: hip}, bottom: {t: longskirt, c: '#6d4c41'}, shoes: '#ffffff', acc: ['earrings #ffd54f'], eyes: big, persona: 心配性でがんばり屋, rel: 蒼汰の彼女。付き合って3か月, voice: {base: f, fm: 1.0, r: 1.12}, alts: {scarf: {scarf: '#d32f2f'}}, pos: [-0.45, 0.3]}
+  souta: {name: 蒼汰, sex: M, age: 21, h: 1.76, build: slim, hair: messy, hc: '#231a14', skin: '#eccaae', top: {c: '#455a64', len: hip, hood: true}, bottom: {t: pants, c: '#37474f'}, shoes: '#eeeeee', acc: [], eyes: tare, persona: のんびりしていて、思ったことがすぐ顔に出る, rel: 芽衣の彼氏, voice: {base: m, fm: 0.8, r: 1.08}, alts: {scarf: {scarf: '#d32f2f'}}, pos: [0.45, 0.3]}
+beats:
+- {s: mei, t: 泣くって、なんで！？重すぎて！？, yomi: なくって、なんで！？おもすぎて！？, red: true, pre: 0.2, e: fear, mei: fear offer prop:box look:cam face:20, souta: normal look:mei face:-20, cam: close mei headroom, bgm: comedy, sfx: [boing_up@0.4], fx: [{caption: '前回：プレゼントの箱に、彼のリアクションが先に出る', dur: 1.4}, {holo: mei, text: '彼のリアクション：泣く', color: '#ff4d88', size: 60, at: 0.2, keep: true, id: r}], memo: 前編ラスト「え、泣く！？」の直後から}
+- {s: souta, t: …さっきから、なにひとりでさわいでんの, yomi: さっきから、なにひとりでさわいでんの, e: confused, souta: confused tilt, cam: close souta headroom, sfx: [laugh]}
+- {s: mei, t: …もういい！はい、メリークリスマス！, yomi: もういい！はい、メリークリスマス！, e: shy, mei: shy offer look:souta, cam: close mei headroom, sfx: [pop@0.8]}
+- {d: 1.1, mei: shy idle prop:none, souta: surprise offer prop:box look:mei, cam: close souta headroom, sfx: [paper@0.3], fx: [{stop: holo}], memo: 蒼汰が受け取って箱を開ける}
+- {s: souta, t: …マフラー？これ、手編み？, yomi: マフラー？これ、てあみ？, e: surprise, souta: surprise offer, cam: close souta headroom}
+- {s: mei, t: …重いよね。ごめん, yomi: おもいよね。ごめん, e: sad, mei: sad lookdown, cam: close mei headroom, bgm: sad}
+- {s: souta, t: …やば。泣きそう, yomi: やば。なきそう, e: cry, souta: cry wipe, cam: close souta headroom, bgm: stop, sfx: [heartbeat], fx: [{holo: souta, text: 'リアクション：泣く（的中）', color: '#ff4d88', size: 56, keep: true, id: r2}]}
+- {s: mei, t: え、ほんとに泣いてる！？, yomi: え、ほんとにないてる！？, e: surprise, mei: surprise look:souta, cam: close mei headroom}
+- {s: souta, t: 好きな人から、初めてもらった, yomi: すきなひとから、はじめてもらった, hl: [初めて], e: smilecry, souta: smilecry look:mei, cam: close souta headroom, bgm: kyun}
+- {s: mei, t: …来年も編むね。その次も, yomi: らいねんもあむね。そのつぎも, e: smilecry, mei: smilecry look:souta, cam: close mei headroom, sfx: [kira]}
+- {s: souta, t: …これ、長いし。一緒に巻こ, yomi: これ、ながいし。いっしょにまこ, e: smile, souta: smile look:mei prop:none, pos: {souta: [0.2, 0.3]}, cam: at 0 1.4 3.3 0 1.15 0.3, fx: [{stop: holo}]}
+- {d: 1.9, mei: shy holdhandL look:souta, souta: shy holdhand look:mei, pos: {mei: [-0.22, 0.3]}, cam: at 0 1.4 3.3 0 1.15 0.3, sfx: [kira, heartbeat@0.7], fx: [{outfit: {who: mei, alt: scarf}, keep: true}, {outfit: {who: souta, alt: scarf}, keep: true}, {particles: hearts, area: 2.6, hgt: 2.6, n: 7, keep: true}], memo: マフラーをふたりで巻いて、キュンのまま終わる}
+tail: 0.6

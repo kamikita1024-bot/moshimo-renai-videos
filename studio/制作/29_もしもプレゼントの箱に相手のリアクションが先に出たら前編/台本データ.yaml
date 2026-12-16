@@ -1,0 +1,26 @@
+id: '29'
+title: [もしもプレゼントの箱に相手の, リアクションが先に出たら｜前編]
+genre: クリスマス × 恋愛コメディ（シリーズ「リアクション予報」第1話・つづく）
+mood: comedy
+set: apartment:variant=boy:xmas=1:day=25
+yomi: {芽衣: めい, 蒼汰: そうた}
+hook: 手編みマフラーの箱に「彼のリアクション：『…重っ』」
+chars:
+  mei: {name: 芽衣, sex: F, age: 21, h: 1.57, build: slim, hair: bun, hc: '#4a2e22', skin: '#f7dccb', top: {c: '#5c6bc0', len: hip}, bottom: {t: longskirt, c: '#6d4c41'}, shoes: '#ffffff', acc: ['earrings #ffd54f'], eyes: big, persona: 心配性でがんばり屋, rel: 蒼汰の彼女。付き合って3か月, voice: {base: f, fm: 1.0, r: 1.12}, alts: {scarf: {scarf: '#d32f2f'}}, pos: [-0.45, 0.3]}
+  souta: {name: 蒼汰, sex: M, age: 21, h: 1.76, build: slim, hair: messy, hc: '#231a14', skin: '#eccaae', top: {c: '#455a64', len: hip, hood: true}, bottom: {t: pants, c: '#37474f'}, shoes: '#eeeeee', acc: [], eyes: tare, persona: のんびりしていて、思ったことがすぐ顔に出る, rel: 芽衣の彼氏, voice: {base: m, fm: 0.8, r: 1.08}, alts: {scarf: {scarf: '#d32f2f'}}, pos: [0.45, 0.3]}
+beats:
+- {s: mei, t: 待って待って、渡せない！, yomi: まってまって、わたせない！, red: true, pre: 0.5, e: fear, mei: fear offer prop:box look:none face:20, souta: normal look:mei face:-20, cam: close mei headroom, bgm: comedy, sfx: [pop@0.1, boing_up@0.6], fx: [{holo: mei, text: '彼のリアクション：「…重っ」', color: '#ffe066', size: 54, at: 0.1, keep: true, id: r}], memo: 冒頭1秒。箱の上に彼のリアクションが先に出る}
+- {s: souta, t: 芽衣？どうしたの, yomi: めい？どうしたの, e: confused, souta: confused tilt, cam: close souta headroom, fx: [{caption: プレゼントの箱に、相手のリアクションが先に出る}]}
+- {s: mei, t: な、なんでもない！, e: fear, mei: fear flail, cam: close mei headroom}
+- {s: mei, t: 手編みのマフラー、三週間かかったのに…, yomi: てあみのマフラー、さんしゅうかんかかったのに, hl: [手編み], e: sad, mei: sad offer look:cam, cam: close mei headroom, memo: 視聴者にだけ言う}
+- {s: mei, t: …重いよね。そりゃそうだよね, yomi: おもいよね。そりゃそうだよね, e: sad, mei: sad lookdown, cam: close mei headroom, bgm: sad}
+- {s: souta, t: それ、もしかして俺に？, yomi: それ、もしかしておれに？, e: smile, souta: smile point look:mei, cam: close souta headroom, bgm: comedy}
+- {s: mei, t: ち、ちがう！これは…お母さんの！, yomi: ち、ちがう！これは、おかあさんの！, e: fear, mei: fear flail, cam: close mei headroom, sfx: [boing_up]}
+- {s: souta, t: …でもリボンに「蒼汰へ」って書いてあるよ, sub: でもリボンに「蒼汰へ」って書いてある, yomi: でもリボンに、そうたへって、かいてあるよ, e: smug, souta: smug point, cam: close souta headroom, sfx: [laugh]}
+- {s: mei, t: …っ！見ないで！, yomi: っ！みないで！, e: shy, mei: shy facepalm, cam: close mei headroom}
+- {s: souta, t: 芽衣がくれるなら、なんでもうれしいけど, yomi: めいがくれるなら、なんでもうれしいけど, e: smile, souta: smile look:mei, cam: close souta headroom, bgm: kyun}
+- {s: mei, t: …やっぱ、また今度にする！, yomi: やっぱ、またこんどにする！, e: fear, mei: fear turnback, cam: close mei headroom, memo: 箱を隠そうとする}
+- {d: 1.2, mei: fear offer, cam: zoom mei headroom, bgm: stop, sfx: [glitch, stinger@0.5], fx: [{glitch: {i: 0.6}, dur: 0.4}, {holo: mei, text: '彼のリアクション：泣く', color: '#ff4d88', size: 60, at: 0.5, keep: true, id: r}], memo: 隠そうとしたら表示が変わる}
+- {s: mei, t: …え、泣く！？, yomi: え、なく！？, red: true, e: surprise, mei: surprise backstep look:cam, cam: close mei headroom shake}
+- {d: 1.3, cam: at 0 1.4 3.3 0 1.15 0.3, sfx: [stinger], fx: [{stop: holo}, {card: つづく, color: '#d81b60', y: 520, dur: 1.3}], memo: 「泣く」で切る}
+tail: 0.1
