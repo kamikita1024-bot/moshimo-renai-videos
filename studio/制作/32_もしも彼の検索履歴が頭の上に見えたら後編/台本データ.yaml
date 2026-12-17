@@ -1,0 +1,24 @@
+id: '32'
+title: [もしも彼の検索履歴が, 頭の上に見えたら｜後編]
+genre: SNS・スマホ × 修羅場（別れ話の疑い） × 大逆転・感動・胸キュン（シリーズ「検索履歴」第2話・完結）
+mood: tense
+set: park
+yomi: {紗良: さら, 湊: みなと}
+hook: 「検索：彼女 泣かせたら どうする」。別れ話だと思ったら、続きがあった
+chars:
+  sara: {name: 紗良, sex: F, age: 22, h: 1.58, build: slim, hair: wolf, hc: '#3b2a20', skin: '#f6d9c7', top: {c: '#efe3d3', len: knee, open: true, in: '#7b1f3a'}, bottom: {t: skirt, c: '#2e2e3a'}, shoes: '#3e2723', socks: '#2e2e3a', acc: ['earrings #e0e0e0', 'scarf #c9b7a7'], eyes: big, persona: 思いこみが激しいけど一途, rel: 湊と付き合って1年。お正月は実家に帰る, voice: {base: f, fm: 0.6, r: 1.1}, pos: [-0.45, 0.3]}
+  minato: {name: 湊, sex: M, age: 23, h: 1.77, build: slim, hair: center, hc: '#241a14', skin: '#eccaae', top: {c: '#3d4f6b', len: hip, open: true, in: '#e8e8e8'}, bottom: {t: pants, c: '#2b2b2b'}, shoes: '#eeeeee', acc: ['scarf #8e2c2c'], eyes: tare, persona: まじめで、大事なことほど検索してから言う, rel: 紗良の彼氏, voice: {base: m, fm: 0.2, r: 1.06}, pos: [0.45, 0.3]}
+beats:
+- {s: sara, t: 泣かせるつもりなんだ…別れ話で, sub: 別れ話で、泣かせる気？, yomi: なかせるつもりなんだ。わかればなしで, red: true, pre: 0.2, e: cry, sara: cry backstep look:minato face:20, minato: normal look:sara face:-20, cam: close sara headroom, bgm: sad, sfx: [thump], fx: [{caption: '前回：彼の検索が、頭の上に見える', dur: 1.4}, {holo: minato, text: '検索：彼女 泣かせたら どうする', color: '#ff5c7a', size: 54, at: 1.5, keep: true, id: k}], memo: 前編ラスト（泣かせたら どうする→紗良のおびえた顔）の直後}
+- {s: minato, t: は！？別れ話！？なんで！？, yomi: はあ！？わかればなし！？なんで！？, e: surprise, minato: surprise backstep, cam: close minato headroom, bgm: comedy, sfx: [boing_up], fx: [{holo: minato, text: '検索：彼女 泣かせたら どうする', color: '#ff5c7a', size: 54, keep: true, id: k}]}
+- {s: sara, t: 見えてるの。湊の検索、頭の上に, yomi: みえてるの。みなとのけんさく、あたまのうえに, hl: [頭の上], e: cry, sara: cry point look:minato, cam: at 0 1.5 4.6 0 1.25 0.3}
+- {s: sara, t: 『彼女、別れ、切り出し方』って, sub: 「彼女 別れ 切り出し方」って, yomi: かのじょ、わかれ、きりだしかたって, e: sad, sara: sad wipe, cam: close sara headroom}
+- {s: minato, t: …それ、最後まで見て, yomi: それ、さいごまでみて, e: shy, minato: shy facepalm, cam: close minato headroom, sfx: [pop@0.5], fx: [{holo: minato, text: '検索：彼女 別れ際 切り出し方', color: '#7fdcff', size: 54, at: 0.5, keep: true, id: k}], memo: 「別れ…」の続きは「別れ際」}
+- {s: sara, t: …別れ、ぎわ？, yomi: わかれ、ぎわ？, hl: [別れ際], e: confused, sara: confused tilt, cam: close sara headroom, bgm: stop}
+- {s: minato, t: 駅で別れる前に、言おうと思ってた, yomi: えきでわかれるまえに、いおうとおもってた, e: shy, minato: shy look:sara, cam: close minato headroom, bgm: warm}
+- {s: minato, t: お正月、紗良の家族に、挨拶させてほしい, yomi: おしょうがつ、さらのかぞくに、あいさつさせてほしい, hl: [挨拶させてほしい], e: shy, minato: shy bow, cam: at 0 1.5 4.6 0 1.25 0.3, sfx: [chime@0.6], fx: [{holo: minato, text: '検索：彼女の親 挨拶 手土産', color: '#ffd166', size: 54, at: 0.6, keep: true, id: k}]}
+- {s: sara, t: …年内に言いたいことって、それ？, yomi: ねんないにいいたいことって、それ？, e: smilecry, sara: smilecry look:minato, minato: shy idle look:sara, cam: close sara headroom, bgm: kyun}
+- {s: minato, t: うん。…泣かせたらって、こわくてさ, sub: …泣かせるの、こわくてさ, yomi: うん。なかせたらって、こわくてさ, e: shy, minato: shy lookaway, cam: close minato headroom}
+- {d: 1.2, sara: smilecry wipe, cam: close minato headroom, sfx: [kira@0.3], fx: [{holo: minato, text: '検索：彼女 うれし泣き 正解？', color: '#ff8fb1', size: 54, at: 0.3, keep: true, id: k}], memo: 最後の検索}
+- {s: sara, t: …正解だよ。ばか, yomi: せいかいだよ。ばか, hl: [正解], e: smilecry, sara: smilecry hug look:minato, minato: smile hug look:sara, pos: {sara: [-0.2, 0.3], minato: [0.22, 0.3]}, cam: at 0 1.5 4.6 0 1.25 0.3, sfx: [chime], fx: [{stop: holo}, {particles: hearts, area: 2.4, hgt: 2.6, n: 12, keep: true}, {caption: 「検索履歴」完結, color: '#d81b60'}]}
+tail: 0.8
