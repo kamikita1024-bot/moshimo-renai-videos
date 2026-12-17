@@ -1,0 +1,24 @@
+id: '34'
+title: [もしも好きが100％になると, 告白しちゃう体だったら｜後編]
+genre: 学校・青春・胸キュン × 超能力 × 恋愛コメディ（シリーズ「好き100％」第2話・完結）
+mood: comedy
+set: train
+yomi: {陽菜: ひな, 朔: さく}
+hook: 電車の中で、勝手に「好き！」。でも彼は、その数字がずっと見えていた
+chars:
+  hina: {name: 陽菜, sex: F, age: 17, h: 1.55, build: petite, hair: ponytail, hc: '#3a2a1e', skin: '#f7dccb', top: {c: '#2c3e66', len: knee}, bottom: {t: skirt, c: '#5b5f6b'}, shoes: '#3e2723', socks: '#1f2633', acc: ['scarf #f48fb1'], eyes: big, persona: 顔に出やすくて、ごまかすのが下手, rel: 朔とは中学からの同級生。片想い3年目, voice: {base: f, fm: 1.2, r: 1.12}, pos: [-0.38, -0.6]}
+  saku: {name: 朔, sex: M, age: 17, h: 1.76, build: slim, hair: mush, hc: '#1d1611', skin: '#eccaae', top: {c: '#1f2a3d', len: knee}, bottom: {t: pants, c: '#2b2f38'}, shoes: '#eeeeee', acc: ['scarf #546e7a'], eyes: tare, persona: 口数が少なくて、さりげなくやさしい, rel: 陽菜の同級生。冬期講習の帰りがいつも一緒, voice: {base: m, fm: 0.8, r: 1.06}, pos: [0.38, -0.6]}
+beats:
+- {s: hina, t: 好きっ！…ずっと、好きでした！, yomi: すきっ！ずっと、すきでした！, red: true, pre: 0.2, e: shy, hina: shy idle look:saku face:20, saku: surprise look:hina face:-30, cam: zoom hina headroom, bgm: stop, sfx: [stinger@0.1], fx: [{holo: hina, text: '好き 100％', color: '#ff1744', size: 66, keep: true, id: s}], memo: 前編ラスト「す…」の続き。口が勝手に告白}
+- {d: 1.2, hina: shy facepalm, saku: surprise, cam: at 0 1.45 3.0 0 1.3 -0.6, sfx: [train], fx: [{caption: '前回：好き100％で勝手に告白', dur: 2.0}], memo: 電車の音だけ}
+- {s: hina, t: …言っちゃった。電車の中で, yomi: いっちゃった。でんしゃのなかで, e: cry, hina: cry facepalm look:cam, cam: close hina headroom, bgm: comedy, sfx: [boing_down]}
+- {s: saku, t: …やっと、100いった, yomi: やっと、ひゃくいった, hl: ['100'], e: smile, saku: smile look:hina, cam: close saku headroom, sfx: [pop]}
+- {s: hina, t: …え。見えてたの！？この数字, sub: え、見えてたの！？, yomi: え。みえてたの！？このすうじ, red: true, e: surprise, hina: surprise backstep look:saku, cam: close hina headroom, sfx: [boing_up]}
+- {s: saku, t: うん。毎日ちょっとずつ、上げてた, sub: 毎日ちょっとずつ、上げてた, yomi: うん。まいにちちょっとずつ、あげてた, e: smug, saku: smug look:hina, cam: close saku headroom, sfx: [laugh]}
+- {s: hina, t: じゃあマフラーも、半分こも…わざと！？, yomi: じゃあマフラーも、はんぶんこも、わざと！？, e: angry, hina: angry point look:saku, cam: close hina headroom}
+- {s: saku, t: …フラれたくなかったから。100になるまで、待ってた, sub: 100になるまで、待ってた, yomi: フラれたくなかったから。ひゃくになるまで、まってた, e: shy, saku: shy lookaway, cam: close saku headroom, bgm: kyun}
+- {s: hina, t: …ずるい, yomi: ずるい, e: shy, hina: shy look:saku, cam: close hina headroom}
+- {s: saku, t: じゃ、次は俺の番, yomi: じゃ、つぎはおれのばん, e: shy, saku: shy look:hina, cam: at 0 1.45 3.0 0 1.3 -0.6, sfx: [magic@0.5], fx: [{holo: saku, text: '好き 100％', color: '#ff8fb1', size: 60, at: 0.5, keep: true, id: k}]}
+- {s: saku, t: 好きです。…中1の春から, yomi: すきです。ちゅういちのはるから, hl: [好きです], e: shy, saku: shy holdhand look:hina, hina: smilecry holdhandL look:saku, pos: {hina: [-0.22, -0.6], saku: [0.24, -0.6]}, cam: at 0 1.45 3.0 0 1.3 -0.6, sfx: [chime], fx: [{holo: saku, count: [100, 300], prefix: '好き ', suffix: '％', cdur: 1.2, color: '#ff4d88', size: 60, keep: true, id: k}]}
+- {d: 1.8, cam: at 0 1.45 3.0 0 1.3 -0.6, sfx: [kira, heartbeat@0.7], fx: [{particles: hearts, area: 2.2, hgt: 2.6, n: 10, keep: true}], memo: ふたりの好きが並んで、キュンのまま終わる}
+tail: 0.4

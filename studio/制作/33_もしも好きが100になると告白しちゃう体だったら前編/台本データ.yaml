@@ -1,0 +1,25 @@
+id: '33'
+title: [もしも好きが100％になると, 告白しちゃう体だったら｜前編]
+genre: 学校・青春・胸キュン × 超能力 × 恋愛コメディ（シリーズ「好き100％」第1話・つづく）
+mood: comedy
+set: train
+yomi: {陽菜: ひな, 朔: さく}
+hook: 帰りの電車。彼がマフラーを直した瞬間、私の頭の上の「好き」が85％→93％
+chars:
+  hina: {name: 陽菜, sex: F, age: 17, h: 1.55, build: petite, hair: ponytail, hc: '#3a2a1e', skin: '#f7dccb', top: {c: '#2c3e66', len: knee}, bottom: {t: skirt, c: '#5b5f6b'}, shoes: '#3e2723', socks: '#1f2633', acc: ['scarf #f48fb1'], eyes: big, persona: 顔に出やすくて、ごまかすのが下手, rel: 朔とは中学からの同級生。片想い3年目, voice: {base: f, fm: 1.2, r: 1.12}, pos: [-0.38, -0.6]}
+  saku: {name: 朔, sex: M, age: 17, h: 1.76, build: slim, hair: mush, hc: '#1d1611', skin: '#eccaae', top: {c: '#1f2a3d', len: knee}, bottom: {t: pants, c: '#2b2f38'}, shoes: '#eeeeee', acc: ['scarf #546e7a'], eyes: tare, persona: 口数が少なくて、さりげなくやさしい, rel: 陽菜の同級生。冬期講習の帰りがいつも一緒, voice: {base: m, fm: 0.8, r: 1.06}, pos: [0.38, -0.6]}
+beats:
+- {s: hina, t: 待って待って、上がんないで…！, yomi: まってまって、あがんないで！, red: true, pre: 0.4, e: fear, hina: fear look:cam face:20, saku: normal touch look:hina face:-30, cam: close hina headroom, bgm: comedy, sfx: [boing_up@0.2], fx: [{holo: hina, count: [85, 93], prefix: '好き ', suffix: '％', cdur: 0.6, at: 0.1, color: '#ff6fa3', size: 62, keep: true, id: s}], memo: 冒頭1秒。彼がマフラーを直すと、私の頭の上の好きが上がる}
+- {s: saku, t: マフラー、曲がってたから, yomi: マフラー、まがってたから, e: normal, saku: normal idle look:hina, cam: close saku headroom, fx: [{caption: 好きが100％で、勝手に告白しちゃう体}]}
+- {s: hina, t: 100％になったら、口が勝手に告白しちゃうの, yomi: ひゃくパーセントになったら、くちがかってにこくはくしちゃうの, hl: [100％], e: fear, hina: fear look:cam, cam: close hina headroom, memo: 視聴者にだけ言う}
+- {s: hina, t: 電車の中でとか、ぜったいムリ！, yomi: でんしゃのなかでとか、ぜったいムリ！, e: fear, hina: fear flail, cam: close hina headroom, sfx: [boing_down]}
+- {s: saku, t: 寒くね？…これ、半分こする？, yomi: さむくね？これ、はんぶんこする？, e: smile, saku: smile offer prop:cup look:hina, cam: close saku headroom, bgm: kyun}
+- {d: 0.9, hina: shy idle look:saku, cam: close hina headroom, sfx: [boing_up@0.2], fx: [{holo: hina, count: [93, 97], prefix: '好き ', suffix: '％', cdur: 0.5, at: 0.2, color: '#ff4d88', size: 62, keep: true, id: s}]}
+- {s: hina, t: …97。あと3％, yomi: きゅうじゅうなな。あとさんパーセント, hl: [あと3％], e: fear, hina: fear idle look:cam, cam: close hina headroom, sfx: [heartbeat]}
+- {s: hina, t: 目さえ見なきゃ、大丈夫…, yomi: めさえみなきゃ、だいじょうぶ, e: shy, hina: shy lookaway, cam: close hina headroom}
+- {s: saku, t: 陽菜。…こっち向いて, yomi: ひな。こっちむいて, e: normal, saku: normal idle prop:none look:hina, cam: close saku headroom, bgm: stop}
+- {s: saku, t: 俺さ、ずっと言いたかったことがある, yomi: おれさ、ずっといいたかったことがある, hl: [言いたかったこと], e: shy, saku: shy look:hina, cam: slow saku headroom, bgm: tense}
+- {d: 1.0, hina: surprise look:saku, cam: zoom hina headroom shake, sfx: [beep, beep@0.3, glitch@0.6], fx: [{holo: hina, count: [97, 100], prefix: '好き ', suffix: '％', cdur: 0.6, color: '#ff1744', size: 66, keep: true, id: s}, {glitch: {i: 0.8}, at: 0.6, dur: 0.4}], memo: ついに100％}
+- {s: hina, t: す…す…っ, sub: す…, yomi: す、す、っ, red: true, e: surprise, hina: surprise look:saku, cam: close hina headroom, sfx: [stinger@0.2], fx: [{stop: holo}, {words: , who: hina, text: 'す…', size: 130, color: '#ff4d88', above: true, keep: true}], memo: 口が勝手に動きだす}
+- {d: 1.4, hina: surprise facepalm, cam: close hina headroom, sfx: [heartbeat], fx: [{card: つづく, color: '#d81b60', y: 520, dur: 3.6}], memo: 「す…」で切る}
+tail: 0.1
