@@ -1,0 +1,26 @@
+id: '35'
+title: [もしも別れると思い出を, AIが消す世界だったら｜前編]
+genre: AI・未来 × 切ない恋愛（シリーズ「思い出削除」第1話・つづく）
+mood: sf
+set: office:variant=memory
+yomi: {千夏: ちなつ, 悠真: ゆうま}
+hook: お別れ登録の窓口。ふたりの上に「思い出削除まで：30秒」のカウントダウン
+chars:
+  chinatsu: {name: 千夏, sex: F, age: 24, h: 1.6, build: slim, hair: long, hc: '#4a3226', skin: '#f6d9c7', top: {c: '#d9c2a7', len: knee, open: true, in: '#f5f5f5'}, bottom: {t: longskirt, c: '#4b4f63'}, shoes: '#3e2723', acc: ['earrings #e0e0e0'], eyes: big, persona: 強がりで、泣くのをがまんする, rel: 悠真と付き合って3年。最近すれちがってばかり, voice: {base: f, fm: 0.3, r: 1.08}, pos: [-0.35, -2.7]}
+  yuma: {name: 悠真, sex: M, age: 25, h: 1.77, build: normal, hair: center, hc: '#231a15', skin: '#eccaae', top: {c: '#3b4a5e', len: knee}, bottom: {t: pants, c: '#2b2b2b'}, shoes: '#3e2723', acc: ['scarf #9e9e9e'], eyes: tare, persona: 不器用で、本音を言うのが遅い, rel: 千夏の彼氏, voice: {base: m, fm: 0.0, r: 1.04}, pos: [0.45, -2.65]}
+  ai: {name: 窓口AI, sex: F, age: 0, h: 1.0, build: normal, hair: bald, hc: '#ccc', skin: '#eceff1', top: {c: '#eceff1'}, bottom: {t: pants, c: '#eceff1'}, shoes: '#eceff1', persona: ていねいで事務的, rel: 思い出削除センターの受付AI, voice: {base: f, fm: 3.0, r: 0.98, a: 0.6}, pos: [0, -6]}
+beats:
+- {s: chinatsu, t: …あと30秒で、悠真のこと全部忘れるんだ, yomi: あとさんじゅうびょうで、ゆうまのこと、ぜんぶわすれるんだ, red: true, pre: 0.2, e: sad, ai: hide, chinatsu: sad look:yuma face:30, yuma: sad lookdown face:-20, cam: at 0.05 1.5 0.4 0.05 1.25 -2.7, bgm: sf, sfx: [beep@0.1], fx: [{holo: {x: 540, y: 600}, count: [30, 26], prefix: '思い出削除まで：', suffix: '秒', cdur: 4.83, color: '#7fdcff', size: 60, keep: true, id: c}], memo: 冒頭1秒。ふたりの上にカウントダウン}
+- {s: ai, t: お別れ登録、受け付けました。思い出を削除します, yomi: おわかれとうろく、うけつけました。おもいでを、さくじょします, e: normal, cam: at -1.5 1.7 -1.9 0 1.5 -4.3, sfx: [chime], fx: [{caption: 別れると、AIが思い出を消す世界}, {holo: {x: 540, y: 780}, count: [26, 21], prefix: '思い出削除まで：', suffix: '秒', cdur: 4.76, color: '#7fdcff', size: 60, keep: true, id: c}]}
+- {s: yuma, t: …これでもう、ケンカしなくて済むな, yomi: これでもう、ケンカしなくてすむな, e: sad, yuma: sad lookaway, cam: close yuma headroom, fx: [{holo: {x: 540, y: 600}, count: [21, 19], prefix: '思い出削除まで：', suffix: '秒', cdur: 2.41, color: '#7fdcff', size: 60, keep: true, id: c}]}
+- {s: chinatsu, t: うん。…せいせいする, e: sad, chinatsu: sad arms, cam: close chinatsu headroom, bgm: sad, fx: [{holo: {x: 540, y: 600}, count: [19, 17], prefix: '思い出削除まで：', suffix: '秒', cdur: 1.56, color: '#7fdcff', size: 60, keep: true, id: c}]}
+- {d: 1.6, chinatsu: sad lookdown, cam: close chinatsu headroom, sfx: [glitch@0.2, glitch@0.9], fx: [{words: , text: '初デートの水族館…削除', size: 54, color: '#bfe9ff', x: 540, y: 820, dur: 0.8}, {words: , text: '合鍵の記憶…削除', size: 54, color: '#bfe9ff', x: 540, y: 820, at: 0.8, dur: 0.8}, {holo: {x: 540, y: 600}, count: [17, 16], prefix: '思い出削除まで：', suffix: '秒', cdur: 1.6, color: '#7fdcff', size: 60, keep: true, id: c}], memo: 思い出が順に消えていく}
+- {s: chinatsu, t: …ほんとに、消えてく, yomi: ほんとに、きえてく, e: cry, chinatsu: cry look:cam, cam: close chinatsu headroom, fx: [{holo: {x: 540, y: 600}, count: [16, 14], prefix: '思い出削除まで：', suffix: '秒', cdur: 1.81, color: '#7fdcff', size: 60, keep: true, id: c}]}
+- {s: yuma, t: …あのさ。やっぱり、取り消し——, sub: …あのさ。やっぱり、取り消し…, yomi: あのさ。やっぱり、とりけし, e: sad, yuma: sad reach look:cam, cam: close yuma headroom, fx: [{holo: {x: 540, y: 600}, count: [14, 12], prefix: '思い出削除まで：', suffix: '秒', cdur: 2.53, color: '#7fdcff', size: 60, keep: true, id: c}]}
+- {s: ai, t: 開始後の取り消しは、できません, yomi: かいしごの、とりけしは、できません, hl: [できません], e: normal, cam: at -1.5 1.7 -1.9 0 1.5 -4.3, sfx: [buzz], bgm: stop, fx: [{holo: {x: 540, y: 600}, count: [12, 9], prefix: '思い出削除まで：', suffix: '秒', cdur: 2.85, color: '#ff9e80', size: 60, keep: true, id: c}]}
+- {s: yuma, t: …じゃあ最後に、手、つないでいい？, yomi: じゃあさいごに、て、つないでいい？, e: sad, yuma: sad reach look:chinatsu face:-60, cam: close yuma headroom, bgm: sad, fx: [{holo: {x: 540, y: 600}, count: [9, 7], prefix: '思い出削除まで：', suffix: '秒', cdur: 2.69, color: '#ff9e80', size: 60, keep: true, id: c}]}
+- {s: chinatsu, t: …なんで、今さら, yomi: なんで、いまさら, e: cry, chinatsu: cry holdhand look:yuma face:60, yuma: sad holdhandL look:chinatsu face:-60, pos: {chinatsu: [-0.15, -2.7], yuma: [0.3, -2.65]}, cam: at 0.05 1.5 0.4 0.05 1.25 -2.7, fx: [{holo: {x: 540, y: 600}, count: [7, 5], prefix: '思い出削除まで：', suffix: '秒', cdur: 1.66, color: '#ff9e80', size: 60, keep: true, id: c}]}
+- {s: yuma, t: 千夏。…俺、ほんとは, yomi: ちなつ。おれ、ほんとは, e: cry, yuma: cry look:chinatsu, cam: slow yuma headroom, bgm: tense, fx: [{holo: {x: 540, y: 600}, count: [5, 3], prefix: '思い出削除まで：', suffix: '秒', cdur: 2.21, color: '#ff5252', size: 64, keep: true, id: c}]}
+- {d: 1.8, cam: at 0.05 1.5 1.3 0.05 1.15 -2.7 shake, sfx: [beep, beep@0.5, beep@1.0, whiteout@1.4], fx: [{holo: {x: 540, y: 600}, count: [3, 0], prefix: '思い出削除まで：', suffix: '秒', cdur: 1.4, color: '#ff5252', size: 64, keep: true, id: c}, {flash: {at: 1.45, dur: 0.5}}], memo: 3・2・1・0で真っ白}
+- {d: 1.3, cam: at 0.05 1.5 1.3 0.05 1.15 -2.7, chinatsu: blank, yuma: blank, sfx: [stinger@0.1], fx: [{stop: holo}, {words: , text: '削除完了', size: 76, color: '#ff5252', glow: '#ff8a80', x: 540, y: 1250, keep: true}, {card: つづく, color: '#d81b60', dur: 1.3}], memo: 削除完了で切る}
+tail: 0.1

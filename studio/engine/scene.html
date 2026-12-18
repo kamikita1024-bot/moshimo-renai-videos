@@ -251,13 +251,13 @@ const SETS = {
   office(g, o) {
     P.room(g, 12, 12, 4, '#eef3fb', '#dfe6ef', '#ffffff');
     for (let i = 0; i < 3; i++) { const x = -3.5 + i * 3.5; box(g, 2.6, 1.0, 0.8, '#ffffff', x, 0.5, -3.8); box(g, 2.6, 0.04, 0.8, '#00bcd4', x, 1.02, -3.8, { basic: true }); box(g, 1.2, 0.8, 0.02, '#00e5ff', x, 1.7, -3.9, { basic: true, op: 0.45 }); sign(g, `窓口${i + 1}`, 0.9, 0.3, x, 2.5, -5.9, { bg: '#0097a7', fg: '#fff' }); }
-    sign(g, ['AI結婚相手', '抽選センター'], 4.4, 1.2, 0, 3.2, -5.94, { bg: '#ffffff', fg: '#00838f' });
+    const mem = o.variant === 'memory'; sign(g, mem ? ['お別れ登録・', '思い出削除センター'] : ['AI結婚相手', '抽選センター'], 4.4, 1.2, 0, 3.2, -5.94, { bg: '#ffffff', fg: '#00838f' });
     const bot = new THREE.Group(); bot.name = 'robot'; bot.position.set(0, 1.0, -4.3); g.add(bot); box(bot, 0.7, 0.8, 0.5, '#eceff1', 0, 0.6, 0); box(bot, 0.5, 0.35, 0.05, '#263238', 0, 0.7, 0.26); box(bot, 0.08, 0.08, 0.02, '#00e5ff', -0.1, 0.72, 0.29, { basic: true }); box(bot, 0.08, 0.08, 0.02, '#00e5ff', 0.1, 0.72, 0.29, { basic: true }); box(bot, 0.04, 0.2, 0.04, '#90a4ae', 0, 1.1, 0);
     for (let i = 0; i < 6; i++) { cyl(g, 0.06, 0.06, 0.9, '#b0bec5', -4 + i * 1.6, 0.45, 1.5); } for (let i = 0; i < 5; i++) box(g, 1.6, 0.05, 0.05, '#e53935', -3.2 + i * 1.6, 0.85, 1.5);
     for (let i = 0; i < 4; i++) { P.chair(g, -4.5 + i * 0.6, 4, Math.PI, '#4dd0e1'); P.chair(g, 2.7 + i * 0.6, 4, Math.PI, '#4dd0e1'); }
     P.plant(g, -5.3, -5.3, 1.3); P.plant(g, 5.3, -5.3, 1.3); P.plant(g, 5.3, 5.3, 1.1);
     for (let i = 0; i < 4; i++) box(g, 10, 0.04, 0.2, '#ffffff', 0, 3.95, -4 + i * 2.6, { basic: true });
-    box(g, 0.05, 2, 3.5, '#26c6da', 5.95, 2, 0, { basic: true, op: 0.4 }); sign(g, ['本日の当選番号', 'No.0214'], 3.4, 1.6, -5.94, 2.2, 0, { ry: Math.PI / 2, bg: '#004d61', fg: '#e0f7fa' });
+    box(g, 0.05, 2, 3.5, '#26c6da', 5.95, 2, 0, { basic: true, op: 0.4 }); sign(g, mem ? ['本日の削除件数', '1,214件'] : ['本日の当選番号', 'No.0214'], 3.4, 1.6, -5.94, 2.2, 0, { ry: Math.PI / 2, bg: '#004d61', fg: '#e0f7fa' });
     return { bounds: [-5.7, 5.7, -5.7, 5.7], bg: '#eef3fb', hemi: ['#ffffff', '#b0bec5', 1.7], key: ['#e0f7ff', 1.2, [2, 6, 4]], fog: null };
   },
   platform(g, o) {
