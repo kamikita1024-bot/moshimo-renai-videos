@@ -1,0 +1,26 @@
+id: '37'
+title: [もしも彼氏の「かわいい」が, 頭の上に回数で見えたら｜前編]
+genre: 恋愛コメディ × 非現実 × 胸キュン（シリーズ「かわいいカウンター」第1話・つづく）
+mood: comedy
+set: cafe:time=day
+yomi: {莉子: りこ, 隼人: はやと}
+hook: 気合いを入れたデートなのに、彼の頭の上に「今日のかわいい：0回」
+chars:
+  riko: {name: 莉子, sex: F, age: 21, h: 1.57, build: petite, hair: halfup, hc: '#6b4430', skin: '#f7dccb', top: {c: '#f3d1dc', len: hip}, bottom: {t: skirt, c: '#e8e0d0'}, shoes: '#8d6e63', socks: '#f7dccb', acc: ['ribbon #b0526e', 'earrings #ffffff'], eyes: big, persona: 気にしいで、すぐ顔に出る, rel: 隼人と付き合って1年, voice: {base: f, fm: 1.0, r: 1.12}, pos: [-0.7, -0.3, 0]}
+  hayato: {name: 隼人, sex: M, age: 22, h: 1.77, build: slim, hair: messy, hc: '#2b201a', skin: '#ecc9ae', top: {c: '#4a5d3f', len: hip, open: true, in: '#efe8dc'}, bottom: {t: pants, c: '#3a3a3a'}, shoes: '#ffffff', acc: [], eyes: tsuri, persona: 照れ屋で、ほめ言葉が言えない, rel: 莉子の彼氏, voice: {base: m, fm: 0.3, r: 1.06}, pos: [0.7, -0.3, 0]}
+beats:
+- {s: riko, t: …今日の『かわいい』、0回！？, sub: …今日の「かわいい」、0回！？, yomi: きょうの、かわいい、ぜろかい！？, red: true, pre: 0.2, e: surprise, riko: surprise sit face:90, hayato: normal sit prop:cup face:-90 look:riko, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, bgm: comedy, sfx: [boing_down@0.1], fx: [{holo: hayato, text: '今日のかわいい：0回', color: '#ffb3c7', size: 56, keep: true, id: k}], memo: 冒頭1秒。彼の頭の上にカウンター}
+- {s: hayato, t: ん？…どした, yomi: ん？どした, e: normal, hayato: normal sit, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3}
+- {s: riko, t: 彼が私を『かわいい』って思った回数が、見えるんだけど…, sub: 彼が私を「かわいい」って思った回数が見える…, yomi: かれがわたしを、かわいいっておもったかいすうが、みえるんだけど, hl: [回数], e: confused, riko: confused sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3}
+- {s: riko, t: 髪も巻いたし、新しいニットなのに…, yomi: かみもまいたし、あたらしいニットなのに, e: sad, riko: sad sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3}
+- {s: riko, t: ねえ。今日の私、どう？, yomi: ねえ。きょうのわたし、どう？, e: shy, riko: shy sittalk look:hayato, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, sfx: [kira]}
+- {s: hayato, t: …ふつうに、いいんじゃね, yomi: ふつうに、いいんじゃね, e: normal, hayato: normal sit look:none face:-50, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, sfx: [buzz@0.9], fx: [{holo: hayato, text: '今日のかわいい：0回', color: '#ffb3c7', size: 56, keep: true, id: k}]}
+- {s: riko, t: …ふつう, red: true, pre: 0.3, e: cry, riko: cry sit look:cam, cam: at 0.45 1.3 0.25 -0.7 1.05 -0.3, sfx: [boing_down]}
+- {s: riko, t: …前髪も切ったんだけど。気づいた？, yomi: まえがみもきったんだけど。きづいた？, e: sad, riko: sad sittalk look:hayato face:90, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3}
+- {s: hayato, t: え。…あ、うん。切った切った, yomi: え。あ、うん。きったきった, e: confused, hayato: confused sit look:riko face:-90, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, sfx: [buzz@0.8], fx: [{holo: hayato, text: '今日のかわいい：0回', color: '#ffb3c7', size: 56, keep: true, id: k}]}
+- {s: riko, t: 付き合って1年で、もう0回なんだ…, yomi: つきあっていちねんで、もうぜろかいなんだ, hl: [0回], e: sad, riko: sad sit look:none face:60, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, bgm: sad}
+- {s: riko, t: …ねえ。私のこと、かわいいって思ったこと、ある？, sub: 私のこと、かわいいって思ったこと、ある？, yomi: ねえ。わたしのこと、かわいいっておもったこと、ある？, e: sad, riko: sad sittalk look:hayato, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, bgm: stop}
+- {d: 0.8, hayato: normal sit look:riko, cam: at -0.7 1.38 0.45 0.7 1.12 -0.3, sfx: [heartbeat], memo: ため}
+- {s: hayato, t: ……ない, yomi: ない, red: true, gap: 0.4, e: normal, hayato: normal sit look:riko, cam: at -0.45 1.35 0.25 0.7 1.15 -0.3 shake, sfx: [stinger@0.1], bgm: tense, fx: [{holo: hayato, text: '今日のかわいい：0回', color: '#ff5252', size: 58, keep: true, id: k}]}
+- {d: 1.5, riko: cry sit look:hayato, cam: at 0.45 1.3 0.25 -0.7 1.05 -0.3 shake, sfx: [glitch@0.2], fx: [{glitch: {i: 0.6}, at: 0.2, dur: 0.3}, {card: つづく, color: "#d81b60", dur: 2.4}], memo: 莉子の顔で切る}
+tail: 0.1

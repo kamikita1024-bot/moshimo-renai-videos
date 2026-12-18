@@ -854,6 +854,7 @@ function drawHolo(f, t) {
   const tb = LAYOUT.title ? LAYOUT.title[3] + 12 : 250; y = Math.max(y, tb + 45);
   const txt = fmtCount(f, t); const a = Math.min(1, (t - f.since) / 0.2);
   ctx.font = `900 ${f.size || 58}px ${FONT}`; const w = ctx.measureText(txt).width + 50, h = (f.size || 58) + 30; x = clamp(x, w / 2 + 20, W - w / 2 - 20);
+  if (LAYOUT.cards.length) { const capB = Math.max(...LAYOUT.cards.map(c => c[3])); y = Math.max(y, capB + h / 2 + 10); }
   ctx.globalAlpha = a * (0.9 + 0.1 * Math.sin(t * 8)); ctx.fillStyle = f.bg || 'rgba(0,30,60,0.75)'; rr(x - w / 2, y - h / 2, w, h, 18); ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = f.color || '#00e5ff'; ctx.stroke();
   ctx.fillStyle = f.color || '#00e5ff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, x, y + 3); ctx.globalAlpha = 1;
   LAYOUT.holos.push([x - w / 2, y - h / 2, x + w / 2, y + h / 2]);
