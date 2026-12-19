@@ -1,0 +1,23 @@
+id: '39'
+title: [もしも幼なじみの「元カノに, 戻りたい度」が見えたら｜前編]
+genre: 浮気・嫉妬・三角関係 × 切ない片想い（シリーズ「元カノに戻りたい度」第1話・つづく）
+mood: tense
+set: riverbank
+yomi: {紗季: さき, 樹: いつき}
+hook: 夜の河川敷。幼なじみの頭の上に「元カノに戻りたい：98％」
+chars:
+  saki: {name: 紗季, sex: F, age: 20, h: 1.57, build: slim, hair: bob, hc: '#3a2618', skin: '#f6d9c7', top: {c: '#c9a27e', len: knee, open: true, in: '#f4ede4'}, bottom: {t: skirt, c: '#3f4656'}, shoes: '#4e342e', socks: '#3f4656', acc: ['scarf #c0504d'], eyes: big, persona: 気が強くて泣き虫。自分の気持ちに気づいていない, rel: 樹とは家がとなりの幼なじみ。帰省中, voice: {base: f, fm: 0.6, r: 1.1}, pos: [-0.42, -0.8]}
+  itsuki: {name: 樹, sex: M, age: 20, h: 1.77, build: slim, hair: center, hc: '#22180f', skin: '#eccaae', top: {c: '#2f3b4f', len: knee}, bottom: {t: pants, c: '#2a2a2a'}, shoes: '#eeeeee', acc: ['scarf #d7ccc8'], eyes: tare, persona: おだやかで、一途。肝心なことは遠回しに言う, rel: 紗季の幼なじみ, voice: {base: m, fm: 0.4, r: 1.05}, pos: [0.42, -0.8]}
+beats:
+- {s: saki, t: …『元カノに戻りたい』、98％！？, sub: …「元カノに戻りたい」98％！？, yomi: もとカノにもどりたい、きゅうじゅうはちパーセント！？, red: true, pre: 0.2, e: surprise, saki: surprise point look:itsuki face:30, itsuki: normal idle look:none face:-15, cam: at 0 1.55 2.6 0 1.25 -0.8, bgm: tense, sfx: [boing_down@0.1], fx: [{holo: itsuki, text: '元カノに戻りたい：98％', color: '#ff9ec2', size: 58, keep: true, id: m}], memo: 冒頭1秒。幼なじみの頭の上に％が出て、紗季が読み上げる}
+- {s: itsuki, t: ん？…なに指さしてんの, yomi: ん？なに、ゆびさしてんの, e: normal, itsuki: normal look:saki face:-5, saki: surprise idle, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, fx: [{caption: 幼なじみの本音が、頭の上に％で見える}]}
+- {s: saki, t: 樹の元カノって、誰…？そんなの聞いたことない, yomi: いつきのもとカノって、だれ？そんなの、きいたことない, e: jealous, saki: jealous arms look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: saki, t: …ねえ。元カノのこと、まだ好きなの？, yomi: ねえ。もとカノのこと、まだすきなの？, e: jealous, saki: jealous talk look:itsuki face:40, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: itsuki, t: …まあ。ずっと忘れらんない, yomi: まあ。ずっと、わすれらんない, e: shy, itsuki: shy lookaway, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8, sfx: [boing_up@0.5], fx: [{holo: itsuki, count: [98, 99], prefix: '元カノに戻りたい：', suffix: '％', cdur: 0.4, at: 0.5, color: '#ff9ec2', size: 58, keep: true, id: m}]}
+- {s: saki, t: …なんで私、こんなに苦しいんだろ, yomi: なんでわたし、こんなにくるしいんだろ, e: sad, saki: sad idle look:cam, cam: at 0.3 1.5 1.1 -0.42 1.38 -0.8, bgm: sad, memo: 自分の気持ちに気づく}
+- {s: itsuki, t: 泣き虫で、すぐ怒って。…でも、笑うとかわいい, yomi: なきむしで、すぐおこって。でも、わらうとかわいい, hl: [笑うとかわいい], e: smile, itsuki: smile look:none face:-10, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8}
+- {s: saki, t: …やめて。聞きたくない, yomi: やめて。ききたくない, e: cry, saki: cry wipe look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: itsuki, t: 今日さ。その子に、ちゃんと言おうと思って, yomi: きょうさ。そのこに、ちゃんと、いおうとおもって, e: normal, itsuki: normal look:saki face:-5, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8, bgm: stop, sfx: [heartbeat]}
+- {s: itsuki, t: 俺、元カノとやり直したい, yomi: おれ、もとカノと、やりなおしたい, red: true, gap: 0.3, e: shy, itsuki: shy look:saki, cam: at -0.3 1.55 0.75 0.42 1.47 -0.8 shake, bgm: tense, sfx: [stinger@0.1], fx: [{holo: itsuki, count: [99, 100], prefix: '元カノに戻りたい：', suffix: '％', cdur: 0.3, at: 0.2, color: '#ff4d6d', size: 62, keep: true, id: m}]}
+- {d: 1.5, saki: cry idle look:itsuki, cam: at 0.35 1.5 0.95 -0.42 1.5 -0.8 shake, sfx: [glitch@0.2], fx: [{glitch: {i: 0.5}, at: 0.2, dur: 0.3}, {stop: holo}, {card: つづく, color: '#d81b60', dur: 1.4}], memo: 紗季の泣き顔で切る}
+tail: 0.1
