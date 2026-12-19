@@ -1,0 +1,24 @@
+id: '42'
+title: [もしも送信取消したLINEが, 相手の夢に出たら｜後編]
+genre: SNS・LINE × 恋愛コメディ × 両想い（シリーズ「送信取消の夢」第2話・完結）
+mood: kyun
+set: rooftop
+yomi: {柚葉: ユズハ, 朝陽: あさひ}
+hook: 夢の中の返事は「俺も」。そして、まさかの…
+chars:
+  yuzuha: {name: 柚葉, sex: F, age: 17, h: 1.55, build: petite, hair: long, hc: '#3b2a1f', skin: '#f7dccb', top: {c: '#7a2e3a', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#3d3f52'}, shoes: '#3e2723', socks: '#1f2633', acc: ['ribbon #e6b422'], eyes: big, persona: 夜になると大胆で、朝になると後悔するタイプ, rel: 朝陽のクラスメイト。片想い中, voice: {base: f, fm: 1.0, r: 1.12}, pos: [-0.45, -1.5]}
+  asahi: {name: 朝陽, sex: M, age: 17, h: 1.75, build: slim, hair: messy, hc: '#2a1d14', skin: '#eccaae', top: {c: '#2c3446', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#2f3542'}, shoes: '#222222', acc: ['tie #7a2e3a'], eyes: tare, persona: 素直でのんびり。ときどき鋭い, rel: 柚葉のクラスメイト, voice: {base: m, fm: 0.9, r: 1.08}, pos: [0.45, -1.5]}
+beats:
+- {s: asahi, t: 『俺も』って。…3回とも, sub: 「俺も」って。…3回とも, yomi: おれもって。さんかいとも, red: true, pre: 0.2, e: shy, asahi: shy idle look:yuzuha face:-20, yuzuha: surprise idle look:asahi face:25, cam: at -0.4 1.6 0.1 0.45 1.52 -1.5, bgm: kyun, sfx: [heartbeat], fx: [{holo: asahi, text: '夢の中の返事：「俺も」×3回', color: '#ff8fb1', size: 54, keep: true, id: d}, {caption: '前回：消したLINEが、彼の夢に出てた', dur: 2.8}], memo: 前編ラスト「毎回、同じこと言った」の続き}
+- {s: yuzuha, t: …え。俺も、って…, yomi: え。おれも、って, e: surprise, yuzuha: surprise idle, cam: at 0.4 1.45 0.0 -0.45 1.3 -1.5}
+- {s: asahi, t: てかさ。…お前も、俺の夢見てない？, yomi: てかさ。おまえも、おれのゆめ、みてない？, hl: [お前も], e: confused, asahi: confused tilt look:yuzuha, cam: at -0.4 1.55 0.0 0.45 1.42 -1.5, bgm: comedy, sfx: [boing_up]}
+- {s: yuzuha, t: …見た。朝陽に告白される夢、3日連続, yomi: みた。あさひに、こくはくされるゆめ、みっかれんぞく, red: true, e: surprise, yuzuha: surprise point look:asahi, cam: at 0.4 1.5 0.1 -0.45 1.42 -1.5, sfx: [pop@0.2], fx: [{stop: holo, who: asahi}, {holo: yuzuha, text: 'ゆうべの夢：朝陽に告白された', color: '#ffd36b', size: 54, at: 0.2, keep: true, id: y}], memo: ひっくり返し。私の頭の上にも夢が出ている}
+- {s: asahi, t: …ごめん。俺も夜中に送って、消してた, yomi: ごめん。おれも、よなかにおくって、けしてた, e: shy, asahi: shy facepalm look:none, cam: at -0.4 1.55 0.0 0.45 1.42 -1.5, sfx: [laugh], fx: [{stop: holo, who: yuzuha}, {holo: asahi, text: '送信取消：3回', color: '#ffd36b', size: 58, keep: true, id: d}]}
+- {s: yuzuha, t: ふたりして、何やってんの！, yomi: ふたりして、なにやってんの！, e: smile, yuzuha: smile clap look:asahi, cam: at 0.4 1.45 0.0 -0.45 1.3 -1.5, sfx: [laugh]}
+- {s: asahi, t: …だって既読つくの、こわいじゃん, yomi: だって、きどくつくの、こわいじゃん, e: shy, asahi: shy lookaway, cam: at -0.4 1.55 0.0 0.45 1.42 -1.5}
+- {s: yuzuha, t: …じゃあ今、送って。今度は消さないで, yomi: じゃあいま、おくって。こんどは、けさないで, hl: [消さないで], e: shy, yuzuha: shy phone prop:phone look:asahi, cam: at 0.4 1.45 0.0 -0.45 1.3 -1.5, bgm: kyun}
+- {d: 1.6, asahi: shy phone prop:phone look:none, cam: at -0.4 1.55 0.0 0.45 1.42 -1.5, sfx: [notify@0.5], fx: [{stop: holo}, {phone: {kind: chat, header: 朝陽, msgs: [{side: in, text: 好き, at: 0.5, big: true}]}}, {words: , text: '好き', size: 150, color: '#ff4d88', glow: '#ffffff', x: 540, y: 1300, at: 0.6, dur: 1.0}], memo: 今度は消さずに届く}
+- {s: yuzuha, t: …既読。…私も、好き, yomi: きどく。わたしも、すき, e: smile, yuzuha: smile phone prop:phone look:asahi, cam: at 0.4 1.45 0.0 -0.45 1.3 -1.5, sfx: [chime@0.5], fx: [{particles: hearts, who: yuzuha, area: 0.8, hgt: 2.0, n: 8, at: 0.5, dur: 1.4}]}
+- {s: asahi, t: …これ、夢じゃないよな, yomi: これ、ゆめじゃないよな, e: smile, asahi: smile idle prop:none look:yuzuha, yuzuha: smile idle prop:none look:asahi, cam: at 0 1.5 1.3 0 1.25 -1.5, sfx: [pop@0.4], fx: [{holo: asahi, text: '今日：現実で両想い', color: '#ff4d88', size: 58, at: 0.4, keep: true, id: d}]}
+- {d: 1.7, yuzuha: shy holdhand look:asahi, asahi: shy holdhandL look:yuzuha, pos: {yuzuha: [-0.3, -1.5], asahi: [0.3, -1.5]}, cam: at 0 1.5 1.3 0 1.25 -1.5, sfx: [heartbeat@0.2], fx: [{particles: hearts, area: 2.0, hgt: 2.4, n: 10, keep: true}], memo: キュンのまま終わる}
+tail: 0.4
