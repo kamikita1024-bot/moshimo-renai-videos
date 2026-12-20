@@ -1,0 +1,23 @@
+id: '45'
+title: [もしも彼の頭の上の, 「好き」が減っていったら｜前編]
+genre: 恋愛（カップル） × 非現実 × ミステリー（シリーズ「好きなところ残り」第1話・つづく）
+mood: tense
+set: amusement
+yomi: {芽衣: めい, 大和: やまと}
+hook: 付き合って1年の記念日。彼の頭の上に「芽衣の好きなところ：残り3」
+chars:
+  mei: {name: 芽衣, sex: F, age: 21, h: 1.58, build: petite, hair: bob, hc: '#5a3a28', skin: '#f7dccb', top: {c: '#f2efe8', len: hip, open: true, in: '#c75b7a'}, bottom: {t: skirt, c: '#4a4060'}, shoes: '#8d6e63', socks: '#4a4060', acc: ['earrings #ffd166'], eyes: big, persona: 記念日を大事にする。不安になるとすぐ顔に出る, rel: 大和と付き合って1年, voice: {base: f, fm: 0.8, r: 1.12}, pos: [-0.42, 0.4]}
+  yamato: {name: 大和, sex: M, age: 22, h: 1.78, build: normal, hair: short, hc: '#20170f', skin: '#e8c6ab', top: {c: '#4f6a4a', len: hip, hood: true}, bottom: {t: pants, c: '#2f3542'}, shoes: '#eeeeee', acc: [], eyes: tsuri, persona: 口数が少なくて、隠しごとが下手。じつは一途, rel: 芽衣の彼氏, voice: {base: m, fm: 0.3, r: 1.06}, pos: [0.42, 0.4]}
+beats:
+- {s: mei, t: …『芽衣の好きなところ、残り3』？残りって何！？, sub: 「芽衣の好きなところ、残り3」？残りって何！？, yomi: めいのすきなところ、のこりさん？のこりってなに！？, red: true, pre: 0.2, e: surprise, mei: surprise point look:yamato face:25, yamato: normal phone prop:phone look:none face:-10, cam: at 0 1.45 4.5 0 1.2 0.4, bgm: tense, sfx: [ping@0.1], fx: [{holo: yamato, text: '芽衣の好きなところ：残り3', color: '#ff8fb1', size: 56, keep: true, id: y}], memo: 冒頭1秒。彼の頭の上の数字を芽衣が読み上げる}
+- {s: yamato, t: ん？…ごめん、ちょっと待って, yomi: ん？ごめん、ちょっとまって, e: normal, yamato: normal phone look:none, cam: at -0.55 1.6 3.55 0.42 1.4 0.4, fx: [{caption: 頭の上に「私の好きなところ」の数が出る}]}
+- {s: mei, t: 付き合って1年の記念日に、減ってるの…？, yomi: つきあって、いちねんの、きねんびに、へってるの？, hl: [1年の記念日], e: fear, mei: fear look:cam, cam: at 0.55 1.5 3.4 -0.42 1.28 0.4, sfx: [heartbeat]}
+- {s: mei, t: …ねえ。今日、なんの日か覚えてる？, yomi: ねえ。きょう、なんのひか、おぼえてる？, e: shy, mei: shy tilt look:yamato, cam: at 0.55 1.5 3.4 -0.42 1.28 0.4, bgm: stop}
+- {s: yamato, t: …え？あー…なんだっけ, yomi: え？あー、なんだっけ, e: confused, yamato: confused phone look:mei, cam: at -0.55 1.6 3.55 0.42 1.4 0.4, sfx: [boing_down@1.6], fx: [{holo: yamato, text: '芽衣の好きなところ：残り2', color: '#ff8fb1', size: 56, at: 1.6, keep: true, id: y}], memo: 1つ減る}
+- {s: mei, t: …うそでしょ, yomi: うそでしょ, e: sad, mei: sad lookdown look:none, cam: at 0.55 1.5 3.4 -0.42 1.28 0.4, bgm: sad}
+- {s: mei, t: 去年の今日、この観覧車の前で告白してくれたのに, yomi: きょねんのきょう、このかんらんしゃのまえで、こくはくしてくれたのに, e: sad, mei: sad look:yamato, cam: at 0.55 1.5 3.4 -0.42 1.28 0.4}
+- {s: mei, t: …大和。私のこと、まだ好き？, yomi: やまと。わたしのこと、まだすき？, hl: [まだ好き], e: sad, mei: sad look:yamato, cam: at 0.5 1.5 3.2 -0.42 1.3 0.4, sfx: [heartbeat]}
+- {d: 1.2, yamato: normal phone look:none, cam: at 0 1.45 4.5 0 1.2 0.4, sfx: [boing_down@0.5], fx: [{holo: yamato, text: '芽衣の好きなところ：残り1', color: '#ff5a5a', size: 58, at: 0.5, keep: true, id: y}], memo: 返事をせずにスマホを打つ。また1つ減る}
+- {s: yamato, t: …あと1個で、終わるから, yomi: あと、いっこで、おわるから, red: true, gap: 0.3, e: normal, yamato: normal idle prop:none look:mei face:-20, cam: at -0.5 1.6 3.3 0.42 1.42 0.4, bgm: tense, sfx: [stinger@0.1], memo: いちばん最悪に見える瞬間}
+- {d: 1.5, mei: cry idle look:yamato, cam: at 0.5 1.5 3.2 -0.42 1.32 0.4 shake, sfx: [heartbeat@0.2], fx: [{stop: holo}, {card: つづく, color: '#d81b60', dur: 1.4}], memo: 芽衣の顔で切る}
+tail: 0.1

@@ -1,0 +1,23 @@
+id: '46'
+title: [もしも彼の頭の上の, 「好き」が減っていったら｜後編]
+genre: 恋愛（カップル） × 非現実 × 大逆転・感動・胸キュン（シリーズ「好きなところ残り」第2話・完結）
+mood: sad
+set: amusement
+yomi: {芽衣: めい, 大和: やまと}
+hook: 「残り」の本当の意味は——記念日のための100個
+chars:
+  mei: {name: 芽衣, sex: F, age: 21, h: 1.58, build: petite, hair: bob, hc: '#5a3a28', skin: '#f7dccb', top: {c: '#f2efe8', len: hip, open: true, in: '#c75b7a'}, bottom: {t: skirt, c: '#4a4060'}, shoes: '#8d6e63', socks: '#4a4060', acc: ['earrings #ffd166'], eyes: big, persona: 記念日を大事にする。不安になるとすぐ顔に出る, rel: 大和と付き合って1年, voice: {base: f, fm: 0.8, r: 1.12}, pos: [-0.42, 0.4]}
+  yamato: {name: 大和, sex: M, age: 22, h: 1.78, build: normal, hair: short, hc: '#20170f', skin: '#e8c6ab', top: {c: '#4f6a4a', len: hip, hood: true}, bottom: {t: pants, c: '#2f3542'}, shoes: '#eeeeee', acc: [], eyes: tsuri, persona: 口数が少なくて、隠しごとが下手。じつは一途, rel: 芽衣の彼氏, voice: {base: m, fm: 0.3, r: 1.06}, pos: [0.42, 0.4]}
+beats:
+- {s: mei, t: …終わるって、なにが？, yomi: おわるって、なにが？, red: true, pre: 0.2, e: cry, mei: cry idle look:yamato face:25, yamato: normal idle look:mei face:-20, cam: at 0.55 1.5 3.4 -0.42 1.28 0.4, bgm: sad, sfx: [thump], fx: [{holo: yamato, text: '芽衣の好きなところ：残り1', color: '#ff5a5a', size: 58, keep: true, id: y}, {caption: '前回：私の好きなところが残り1', dur: 2.8}], memo: 前編ラスト「あと1個で、終わるから」の直後}
+- {s: yamato, t: …これ。ほんとは、全部書けてから見せたかった, yomi: これ。ほんとは、ぜんぶかけてから、みせたかった, e: shy, yamato: shy phoneshow prop:phone look:mei, cam: at -0.55 1.6 3.55 0.42 1.4 0.4, bgm: warm}
+- {d: 2.4, mei: surprise idle look:yamato, cam: at 0 1.45 4.5 0 1.2 0.4, sfx: [ping@0.2], fx: [{phone: {kind: screen, header: 芽衣の好きなところ, big: 99個, bigColor: '#e84393', lines: ['1. 笑うと目がなくなるとこ', '2. 寒いとすぐ手をつないでくるとこ', '…', '99. 記念日を大事にするとこ']}, at: 0.2, dur: 2.2}], memo: スマホのメモに99個}
+- {s: mei, t: …記念日に、100個書くつもりだったの？, yomi: きねんびに、ひゃっこ、かくつもりだったの？, hl: [100個], e: surprise, mei: surprise idle look:yamato, cam: at 0.55 1.5 3.4 -0.42 1.28 0.4, sfx: [kira]}
+- {s: yamato, t: 最後の1個だけ、ずっと決まんなくてさ, yomi: さいごのいっこだけ、ずっと、きまんなくてさ, e: shy, yamato: shy idle prop:none look:none face:-20, cam: at -0.55 1.6 3.55 0.42 1.4 0.4}
+- {s: mei, t: …『なんだっけ』も、うそ？, sub: 「なんだっけ」も、うそ？, yomi: なんだっけも、うそ？, e: smilecry, mei: smilecry look:yamato, cam: at 0.55 1.5 3.4 -0.42 1.28 0.4}
+- {s: yamato, t: 忘れるわけないだろ。ここで告白した日だぞ, yomi: わすれるわけないだろ。ここで、こくはくしたひだぞ, e: smile, yamato: smile look:mei, cam: at -0.55 1.6 3.55 0.42 1.4 0.4, bgm: kyun}
+- {s: yamato, t: …今、決まった。100個目, yomi: いま、きまった。ひゃっこめ, e: smile, yamato: smile look:mei, cam: at -0.5 1.6 3.3 0.42 1.42 0.4, sfx: [heartbeat]}
+- {s: yamato, t: 泣きながら、笑ってるとこ, yomi: なきながら、わらってるとこ, red: true, e: shy, yamato: shy look:mei, cam: at 0 1.45 4.5 0 1.2 0.4, sfx: [magic@0.3, kira@0.6], fx: [{holo: yamato, text: '芽衣の好きなところ：100個 完成', color: '#ff8fb1', size: 56, at: 0.4, keep: true, id: y}, {particles: sparkle, area: 1.6, hgt: 2.4, n: 12, at: 0.4, dur: 1.8}], memo: 「残り」の意味がひっくり返る}
+- {s: mei, t: …101個目も、書いてよね, yomi: ひゃくいっこめも、かいてよね, e: smilecry, mei: smilecry hug look:yamato, yamato: smile hug look:mei, pos: {mei: [-0.15, 0.4], yamato: [0.15, 0.4]}, cam: at 0 1.6 4.4 0 1.42 0.4, fx: [{stop: holo}]}
+- {d: 1.7, cam: at 0 1.6 4.4 0 1.42 0.4, sfx: [chime], fx: [{particles: hearts, area: 1.8, hgt: 2.6, n: 12, keep: true}, {caption: 「好きなところ残り」完結, color: '#d81b60'}], memo: キュンのまま終わる}
+tail: 0.4
