@@ -1,0 +1,23 @@
+id: '43'
+title: [もしも私をあきらめかけた, 回数が見えたら｜前編]
+genre: 切ない恋愛・片想い × 超能力（シリーズ「あきらめかけた回数」第1話・つづく）
+mood: sad
+set: station
+yomi: {詩織: しおり, 湊: みなと}
+hook: 雨の駅前。バイト先の先輩の頭の上に「詩織をあきらめかけた回数：98」
+chars:
+  shiori: {name: 詩織, sex: F, age: 19, h: 1.57, build: slim, hair: halfup, hc: '#3a2618', skin: '#f6d9c7', top: {c: '#e8dcc8', len: knee, open: true, in: '#7a4a5a'}, bottom: {t: skirt, c: '#3b3f52'}, shoes: '#4e342e', socks: '#3b3f52', acc: ['scarf #b5485d'], eyes: big, persona: 素直になれない。好きな人の前ほどツンとしてしまう, rel: 湊のバイト先の後輩。片想い中, voice: {base: f, fm: 0.5, r: 1.1}, pos: [-0.42, 0.6]}
+  minato: {name: 湊, sex: M, age: 21, h: 1.78, build: slim, hair: center, hc: '#1e1712', skin: '#eccaae', top: {c: '#2b3445', len: knee}, bottom: {t: pants, c: '#2a2a2a'}, shoes: '#1b1b1b', acc: ['scarf #8d8d8d'], eyes: tare, persona: 優しくて、引き際がよすぎる, rel: 詩織のバイト先の先輩, voice: {base: m, fm: 0.0, r: 1.04}, pos: [0.42, 0.6]}
+beats:
+- {s: shiori, t: …『詩織をあきらめかけた回数、98』？, sub: …「詩織をあきらめかけた回数、98」？, yomi: しおりを、あきらめかけたかいすう、きゅうじゅう、八？, red: true, pre: 0.2, e: surprise, shiori: surprise point look:minato face:25, minato: normal idle look:none face:-10, cam: at 0 1.45 4.7 0 1.2 0.6, bgm: sad, sfx: [ping@0.1, rain], fx: [{holo: minato, text: '詩織をあきらめかけた回数：98', color: '#7fdcff', size: 52, keep: true, id: m}], memo: 冒頭1秒。先輩の頭の上の数字を詩織が読み上げる}
+- {s: minato, t: ん？…雨、やまねーな, yomi: ん？あめ、やまねーな, e: normal, minato: normal look:shiori face:-20, cam: at -0.55 1.6 3.55 0.42 1.4 0.6, fx: [{caption: 好きな人の本音が、頭の上に数字で出る}]}
+- {s: shiori, t: …先輩、私のこと好きだったの！？, yomi: せんぱい、わたしのこと、すきだったの！？, hl: [好き], e: shy, shiori: shy look:cam, cam: at 0.55 1.5 3.4 -0.42 1.28 0.6, sfx: [heartbeat]}
+- {s: minato, t: …詩織さ。クリスマス、誰かと過ごした？, yomi: しおりさ。クリスマス、だれかと、すごした？, e: shy, minato: shy idle look:shiori, cam: at -0.55 1.6 3.55 0.42 1.4 0.6, bgm: kyun}
+- {s: shiori, t: …ひとりだったなんて、言えない, yomi: ひとりだったなんて、いえない, e: shy, shiori: shy lookdown look:cam, cam: at 0.55 1.5 3.4 -0.42 1.28 0.6}
+- {s: shiori, t: べ、別に！先輩には関係ないし！, yomi: べ、べつに！せんぱいには、かんけいないし！, e: angry, shiori: angry arms look:minato, cam: at 0 1.45 4.7 0 1.2 0.6, bgm: stop, sfx: [thump@1.6], fx: [{holo: minato, text: '詩織をあきらめかけた回数：99／100', color: '#ffb36b', size: 50, at: 1.6, keep: true, id: m}], memo: ツンとした一言で数字が増える}
+- {s: shiori, t: …あっ。ちがっ…今のは、ちがくて！, yomi: あっ。ちがっ。いまのは、ちがくて！, e: fear, shiori: fear flail look:minato, cam: at 0.55 1.5 3.4 -0.42 1.28 0.6, bgm: tense}
+- {s: shiori, t: 『100回で、あきらめる』ってこと…？, sub: 「100回で、あきらめる」ってこと…？, yomi: ひゃっかいで、あきらめるってこと？, hl: [100回], e: fear, shiori: fear look:cam, cam: at 0.55 1.5 3.4 -0.42 1.28 0.6, sfx: [heartbeat]}
+- {s: minato, t: …そっか。じゃ、俺こっちだから, yomi: そっか。じゃ、おれ、こっちだから, e: sad, minato: sad idle look:none face:-60, pos: {minato: [1.1, 0.3]}, cam: at -0.2 1.6 3.7 0.8 1.4 0.4, sfx: [whoosh]}
+- {s: minato, t: …今まで、ありがとな, yomi: いままで、ありがとな, red: true, gap: 0.3, e: sad, minato: sad turnback look:shiori, cam: at -0.5 1.6 3.3 0.9 1.42 0.4, sfx: [stinger@0.1], fx: [{holo: minato, text: 'あと1回で、あきらめる', color: '#ff5a5a', size: 58, at: 0.2, keep: true, id: m}], memo: いちばん最悪に見える瞬間}
+- {d: 1.5, shiori: cry reach look:minato, cam: at 0.5 1.5 3.2 -0.42 1.32 0.6 shake, sfx: [heartbeat@0.2], fx: [{stop: holo}, {card: つづく, color: '#d81b60', dur: 1.4}], memo: 詩織の顔で切る}
+tail: 0.1

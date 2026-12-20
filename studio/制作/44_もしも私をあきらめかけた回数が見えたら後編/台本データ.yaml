@@ -1,0 +1,23 @@
+id: '44'
+title: [もしも私をあきらめかけた, 回数が見えたら｜後編]
+genre: 切ない恋愛・片想い × 大逆転・胸キュン（シリーズ「あきらめかけた回数」第2話・完結）
+mood: sad
+set: station
+yomi: {詩織: しおり, 湊: みなと}
+hook: 100回目。先輩の頭の上の表示が、まさかの言葉に変わる
+chars:
+  shiori: {name: 詩織, sex: F, age: 19, h: 1.57, build: slim, hair: halfup, hc: '#3a2618', skin: '#f6d9c7', top: {c: '#e8dcc8', len: knee, open: true, in: '#7a4a5a'}, bottom: {t: skirt, c: '#3b3f52'}, shoes: '#4e342e', socks: '#3b3f52', acc: ['scarf #b5485d'], eyes: big, persona: 素直になれない。好きな人の前ほどツンとしてしまう, rel: 湊のバイト先の後輩。片想い中, voice: {base: f, fm: 0.5, r: 1.1}, pos: [0.35, 0.55]}
+  minato: {name: 湊, sex: M, age: 21, h: 1.78, build: slim, hair: center, hc: '#1e1712', skin: '#eccaae', top: {c: '#2b3445', len: knee}, bottom: {t: pants, c: '#2a2a2a'}, shoes: '#1b1b1b', acc: ['scarf #8d8d8d'], eyes: tare, persona: 優しくて、引き際がよすぎる, rel: 詩織のバイト先の先輩, voice: {base: m, fm: 0.0, r: 1.04}, pos: [1.1, 0.3]}
+beats:
+- {s: shiori, t: 待って！…今までって、なに！？, yomi: まって！いままでって、なに！？, red: true, pre: 0.2, e: cry, shiori: cry grab look:minato face:60, minato: sad idle look:none face:-60, cam: at 0.2 1.5 3.7 0.75 1.32 0.4, bgm: tense, sfx: [rain, thump@0.2], fx: [{holo: minato, text: '詩織をあきらめかけた回数：99／100', color: '#ffb36b', size: 50, keep: true, id: m}, {caption: '前回：あと1回で、先輩があきらめる', dur: 2.8}], memo: 前編ラスト「今まで、ありがとな」の直後。袖をつかむ}
+- {s: minato, t: …ごめん。今ので、100回目, yomi: ごめん。いまので、ひゃっかいめ, red: true, e: sad, minato: sad lookdown, cam: at 1.5 1.6 3.3 1.0 1.45 0.3, bgm: stop, sfx: [stinger@0.9], fx: [{holo: minato, text: '詩織をあきらめかけた回数：100／100', color: '#ff5a5a', size: 50, at: 0.9, keep: true, id: m}]}
+- {s: shiori, t: …やだ。あきらめないでよ…, yomi: やだ。あきらめないでよ, e: cry, shiori: cry grab look:minato, cam: at 1.0 1.5 3.2 0.35 1.3 0.55, bgm: sad}
+- {d: 1.3, minato: surprise idle look:none, cam: at 0.7 1.5 4.4 0.7 1.3 0.4, sfx: [glitch@0.1, kira@0.7], fx: [{glitch: , dur: 0.4}, {holo: minato, text: 'あきらめるのを、あきらめた', color: '#ff8fb1', size: 58, at: 0.6, keep: true, id: m}], memo: 100回目で表示が変わる}
+- {s: shiori, t: …『あきらめるのを、あきらめた』…？, sub: …「あきらめるのを、あきらめた」…？, yomi: あきらめるのを、あきらめた？, e: confused, shiori: confused idle look:minato, cam: at 1.0 1.5 3.2 0.35 1.3 0.55}
+- {s: minato, t: 100回あきらめようとして、100回とも、ムリだった, yomi: ひゃっかい、あきらめようとして、ひゃっかいとも、ムリだった, hl: [ムリだった], e: smilecry, minato: smilecry idle look:shiori face:-15, cam: at 1.5 1.6 3.3 1.0 1.45 0.3, bgm: kyun}
+- {s: minato, t: クリスマスも、ほんとは誘いたかった, yomi: クリスマスも、ほんとは、さそいたかった, e: shy, minato: shy idle look:none face:-20, cam: at 1.5 1.6 3.3 1.0 1.45 0.3}
+- {s: minato, t: …詩織が、好きだ, yomi: しおりが、すきだ, red: true, e: shy, minato: shy idle look:shiori face:-30, cam: at 1.45 1.6 3.1 1.0 1.5 0.3, sfx: [heartbeat]}
+- {s: shiori, t: …ばか。私なんて、1回もあきらめてないし, yomi: ばか。わたしなんて、いっかいも、あきらめてないし, hl: [1回も], e: smilecry, shiori: smilecry look:minato, cam: at 1.0 1.5 3.2 0.35 1.3 0.55, sfx: [kira@0.5], fx: [{holo: shiori, text: '湊をあきらめかけた回数：0', color: '#ff8fb1', size: 52, at: 0.5, keep: true, id: s}], memo: 私の頭の上は「0」}
+- {s: minato, t: …じゃあ、一緒に帰る？, yomi: じゃあ、いっしょにかえる？, e: smile, minato: smile idle look:shiori, shiori: shy look:minato, pos: {shiori: [0.75, 0.45]}, cam: at 0.9 1.55 5.0 0.9 1.35 0.4, fx: [{stop: holo}]}
+- {d: 1.8, shiori: smile holdhand look:minato, minato: smile holdhandL look:shiori, cam: at 0.9 1.55 5.0 0.9 1.35 0.4, sfx: [chime], fx: [{particles: hearts, area: 1.6, hgt: 2.4, n: 10, keep: true}, {caption: 「あきらめかけた回数」完結, color: '#d81b60'}], memo: 手をつないでキュンのまま終わる}
+tail: 0.4
