@@ -1,0 +1,23 @@
+id: '49'
+title: [もしも告白するまで、冬休み, 最後の夜が終わらなかったら｜前編]
+genre: タイムリープ × 切ない恋愛 × 恋愛コメディ（シリーズ「終わらない冬休み」第1話・つづく）
+mood: comedy
+set: riverbank
+yomi: {柚葉: ゆずは, 拓海: たくみ}
+hook: 冬休み最後の夜が100回目。彼に「好き」と言えないと明日が来ない
+chars:
+  yuzuha: {name: 柚葉, sex: F, age: 20, h: 1.6, build: slim, hair: long, hc: '#2a1a12', skin: '#f7dccb', top: {c: '#7a8fa6', len: knee, open: true, in: '#f3efe6'}, bottom: {t: skirt, c: '#3a3a48'}, shoes: '#3e2723', socks: '#3a3a48', acc: ['scarf #f2e6d0', 'earrings #e0e0e0'], eyes: big, persona: まっすぐで、ここ一番で言葉が出ない, rel: 拓海と同じサークル。明日から1年間の留学, voice: {base: f, fm: 0.5, r: 1.1}, pos: [-0.42, -0.8]}
+  takumi: {name: 拓海, sex: M, age: 21, h: 1.78, build: normal, hair: center, hc: '#1b130e', skin: '#e9c6aa', top: {c: '#6d4c41', len: knee, open: true, in: '#2f3b4f'}, bottom: {t: pants, c: '#262b33'}, shoes: '#eeeeee', acc: ['scarf #b23a3a'], eyes: tare, persona: やさしくて、さみしさを隠すのが下手, rel: 柚葉と同じサークル, voice: {base: m, fm: 0.1, r: 1.05}, pos: [0.42, -0.8]}
+beats:
+- {s: yuzuha, t: …また、冬休み最後の夜。これで100回目, yomi: また、ふゆやすみ、さいごのよる。これで、ひゃっかいめ, hl: [100回目], red: true, pre: 0.3, e: surprise, yuzuha: surprise idle look:cam face:15, takumi: hide, cam: at 0 1.55 2.7 0 1.25 -0.8, bgm: comedy, sfx: [whiteout, glitch@0.2], fx: [{flash: 1, dur: 0.3}, {glitch: {i: 0.8}, dur: 0.4}, {holo: {x: 540, y: 600}, text: 'ループ：100回目', color: '#7fdcff', size: 54, keep: true, id: L}, {caption: 告白するまで、この夜が終わらない, at: 2.4}], memo: 冒頭0秒。白く光って同じ夜に戻ってくる}
+- {s: takumi, t: 柚葉、お待たせ。あったかいの買ってきた, yomi: ゆずは、おまたせ。あったかいの、かってきた, e: smile, takumi: show smile wave prop:cup look:yuzuha face:-20, yuzuha: normal idle look:takumi face:20, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, sfx: [step]}
+- {s: yuzuha, t: 明日には、もう日本にいないのに…, yomi: あしたには、もう、にほんにいないのに, hl: [日本にいない], e: sad, yuzuha: sad look:cam, takumi: smile idle, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, memo: 視聴者にだけ。留学の前の夜}
+- {s: yuzuha, t: …拓海。あのね、私、ずっと…, yomi: たくみ。あのね、わたし、ずっと, e: shy, yuzuha: shy idle look:takumi, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, bgm: kyun, sfx: [heartbeat]}
+- {s: takumi, t: …っくしゅん！, yomi: っくしゅん, e: surprise, takumi: surprise jump look:none, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, sfx: [boing_up]}
+- {s: yuzuha, t: 99回、ずっとこれ！, yomi: きゅうじゅうきゅうかい、ずっとこれ！, e: angry, yuzuha: angry facepalm look:cam, takumi: normal idle, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, bgm: comedy, sfx: [bonk]}
+- {s: yuzuha, t: 今度こそ。拓海、私…拓海のことが, yomi: こんどこそ。たくみ、わたし、たくみのことが, e: shy, yuzuha: shy idle look:takumi, takumi: normal idle look:yuzuha, cam: at 0 1.55 2.7 0 1.25 -0.8, bgm: kyun, sfx: [heartbeat]}
+- {s: takumi, t: 待って。…それ、言わないで, yomi: まって。それ、いわないで, red: true, e: sad, takumi: sad reach prop:none look:yuzuha, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, bgm: stop, sfx: [thump]}
+- {s: yuzuha, t: …え？, e: surprise, yuzuha: surprise idle look:takumi, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: takumi, t: 言ったら、今夜が終わっちゃうだろ, yomi: いったら、こんやが、おわっちゃうだろ, red: true, e: sad, takumi: sad idle look:yuzuha, cam: at -0.4 1.6 1.3 0.42 1.55 -0.8, bgm: tense, sfx: [stinger@0.2], fx: [{holo: {x: 540, y: 600}, text: 'ループ：100回目', color: '#ff5c7a', size: 54, keep: true, id: L}], memo: 彼もループを知っている…？}
+- {d: 1.6, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8 shake, yuzuha: fear backstep look:takumi, sfx: [heartbeat@0.2], fx: [{stop: holo}, {card: つづく, color: '#d81b60', dur: 1.5}], memo: 柚葉の顔で切る}
+tail: 0.1

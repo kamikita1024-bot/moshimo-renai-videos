@@ -1,0 +1,24 @@
+id: '50'
+title: [もしも告白するまで、冬休み, 最後の夜が終わらなかったら｜後編]
+genre: タイムリープ × 切ない恋愛 × 大逆転・感動・胸キュン（シリーズ「終わらない冬休み」第2話・完結）
+mood: sad
+set: riverbank
+yomi: {柚葉: ゆずは, 拓海: たくみ}
+hook: 夜を終わらせなかったのは、彼のほうだった
+chars:
+  yuzuha: {name: 柚葉, sex: F, age: 20, h: 1.6, build: slim, hair: long, hc: '#2a1a12', skin: '#f7dccb', top: {c: '#7a8fa6', len: knee, open: true, in: '#f3efe6'}, bottom: {t: skirt, c: '#3a3a48'}, shoes: '#3e2723', socks: '#3a3a48', acc: ['scarf #f2e6d0', 'earrings #e0e0e0'], eyes: big, persona: まっすぐで、ここ一番で言葉が出ない, rel: 拓海と同じサークル。明日から1年間の留学, voice: {base: f, fm: 0.5, r: 1.1}, pos: [-0.42, -0.8]}
+  takumi: {name: 拓海, sex: M, age: 21, h: 1.78, build: normal, hair: center, hc: '#1b130e', skin: '#e9c6aa', top: {c: '#6d4c41', len: knee, open: true, in: '#2f3b4f'}, bottom: {t: pants, c: '#262b33'}, shoes: '#eeeeee', acc: ['scarf #b23a3a'], eyes: tare, persona: やさしくて、さみしさを隠すのが下手, rel: 柚葉と同じサークル, voice: {base: m, fm: 0.1, r: 1.05}, pos: [0.42, -0.8]}
+beats:
+- {s: yuzuha, t: …なんで、ループのこと知ってるの！？, yomi: なんで、ループのこと、しってるの！？, red: true, pre: 0.2, e: fear, yuzuha: fear idle look:takumi face:20, takumi: sad idle look:yuzuha face:-20, cam: at 0 1.55 3.0 0 1.25 -0.8, bgm: tense, sfx: [thump], fx: [{holo: {x: 540, y: 570}, text: 'ループ：100回目', color: '#ff5c7a', size: 54, keep: true, id: L, at: 0}, {caption: '前回：告白するまで、この夜が終わらない'}], memo: 前編ラスト「言ったら、今夜が終わっちゃうだろ」の直後}
+- {s: takumi, t: …俺も、100回目だから, yomi: おれも、ひゃっかいめだから, hl: [100回目], e: sad, takumi: sad idle look:yuzuha, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, sfx: [stinger@0.3]}
+- {s: yuzuha, t: じゃあ…あのくしゃみも？, yomi: じゃあ、あの、くしゃみも？, e: confused, yuzuha: confused tilt look:takumi, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: takumi, t: …わざと。99回、ぜんぶ, yomi: わざと。きゅうじゅうきゅうかい、ぜんぶ, e: sad, takumi: sad idle look:yuzuha, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8}
+- {s: yuzuha, t: なんで…？, e: cry, yuzuha: cry idle look:takumi, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, bgm: sad}
+- {s: takumi, t: 夜が明けたら、柚葉、1年いなくなるだろ, yomi: よるがあけたら、ゆずは、いちねん、いなくなるだろ, hl: [1年], e: cry, takumi: cry idle look:yuzuha, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8}
+- {s: takumi, t: だから、この夜を終わらせたくなかった, yomi: だから、このよるを、おわらせたくなかった, e: cry, takumi: cry idle look:yuzuha, cam: at 0 1.55 3.0 0 1.25 -0.8, sfx: [heartbeat]}
+- {s: yuzuha, t: …ばか。99回も、途中で止めて, yomi: ばか。きゅうじゅうきゅうかいも、とちゅうでとめて, e: smilecry, yuzuha: smilecry idle look:takumi, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: yuzuha, t: 今度は、最後まで聞いて, yomi: こんどは、さいごまできいて, e: shy, yuzuha: shy idle look:takumi, pos: {yuzuha: [-0.25, -0.8]}, cam: at 0 1.55 3.0 0 1.25 -0.8, bgm: stop}
+- {s: yuzuha, t: 拓海が好き。1年たっても、ずっと, yomi: たくみがすき。いちねんたっても、ずっと, red: true, e: shy, yuzuha: shy idle look:takumi, cam: at 0.35 1.5 1.35 -0.25 1.33 -0.8, bgm: kyun, sfx: [kira@0.3]}
+- {s: takumi, t: …俺も好きだ。1年、待ってる, yomi: おれもすきだ。いちねん、まってる, red: true, e: smilecry, takumi: smilecry idle look:yuzuha, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, sfx: [heartbeat]}
+- {d: 2.0, yuzuha: smile hug look:takumi, takumi: smile hug look:yuzuha, pos: {yuzuha: [-0.15, -0.8], takumi: [0.15, -0.8]}, cam: at 0 1.6 2.4 0 1.4 -0.8, sfx: [chime, kira@0.5], fx: [{flash: 1, dur: 0.3}, {holo: {x: 540, y: 570}, text: '0:00　ループ、終了', color: '#ffd1e0', size: 54, keep: true, id: L, at: 0.3}, {particles: sparkle, area: 2.0, hgt: 2.6, n: 14, keep: true}, {particles: hearts, area: 1.8, hgt: 2.6, n: 10, at: 0.5, keep: true}, {caption: 「終わらない冬休み」完結, color: '#d81b60', at: 0.5}], memo: やっと夜が明ける。キュンのまま終わる}
+tail: 0.3

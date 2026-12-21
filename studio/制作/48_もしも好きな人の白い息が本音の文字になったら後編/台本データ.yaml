@@ -1,0 +1,25 @@
+id: '48'
+title: [もしも好きな人の白い息が, 本音の文字になったら｜後編]
+genre: 学校・青春・胸キュン × 超能力 × 大逆転（シリーズ「白い息の本音」第2話・完結）
+mood: sad
+set: park
+yomi: {心春: こはる, 蒼真: そうま}
+hook: 「3学期から、もういない」の本当の意味——幼なじみの俺は、もういない
+chars:
+  koharu: {name: 心春, sex: F, age: 16, h: 1.55, build: petite, hair: halfup, hc: '#3a2418', skin: '#f7dccb', top: {c: '#e9dfd0', len: knee, open: true, in: '#2b3550'}, bottom: {t: skirt, c: '#3b3f4c'}, shoes: '#4e342e', socks: '#2b3550', acc: ['scarf #c8414b'], eyes: big, persona: 明るくて、顔にすぐ出る。蒼真のことがずっと好き, rel: 蒼真とは家がとなりの幼なじみ, voice: {base: f, fm: 0.9, r: 1.12}, pos: [-0.45, 0.5]}
+  souma: {name: 蒼真, sex: M, age: 17, h: 1.76, build: slim, hair: messy, hc: '#1b1410', skin: '#eccaae', top: {c: '#2b2f3a', len: knee, open: true, in: '#e8e8e8'}, bottom: {t: pants, c: '#2a2a2a'}, shoes: '#eeeeee', acc: ['scarf #5d7a8c'], eyes: tare, persona: ぶっきらぼうで照れ屋。口では本音を言わない, rel: 心春の幼なじみ, voice: {base: m, fm: 0.4, r: 1.06}, pos: [0.45, 0.5]}
+beats:
+- {s: koharu, t: 戻れないって…どこ行っちゃうの！？, yomi: もどれないって、どこいっちゃうの！？, red: true, pre: 0.2, e: cry, koharu: cry look:souma face:20, souma: sad idle look:koharu face:-20, cam: at 0 1.55 3.9 0 1.3 0.5, bgm: sad, sfx: [thump], fx: [{particles: snow, area: 8, hgt: 5, n: 160, keep: true}, {caption: '前回：寒い日だけ、彼の白い息が本音になる'}], memo: 前編ラスト「今は、言えない」＋息「言ったら、もう戻れない」の直後}
+- {s: souma, t: …どこにも行かねーよ, yomi: どこにもいかねーよ, e: normal, souma: normal idle look:koharu, cam: at -0.45 1.6 2.75 0.45 1.5 0.5, fx: [{words: , who: souma, above: true, text: 'どこにも行かない', size: 64, color: '#ffffff', glow: '#bfe9ff', at: 0.3, dur: 2.2}]}
+- {s: koharu, t: 息も同じ…ほんとなんだ, yomi: いきもおなじ、ほんとなんだ, e: relief, koharu: relief look:cam, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5, memo: 口と息が同じ＝本当}
+- {s: koharu, t: じゃあ、『もういない』って、なに？, sub: じゃあ「もういない」って？, yomi: じゃあ、もういないって、なに？, e: confused, koharu: confused tilt look:souma, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5}
+- {s: souma, t: …はぁ。さみーな, yomi: はあ。さみーな, e: normal, souma: normal idle look:none face:-30, cam: at -0.45 1.6 2.75 0.45 1.5 0.5, bgm: stop, sfx: [stinger@0.5], fx: [{words: , who: souma, above: true, text: '幼なじみは、もうやめたい', size: 64, color: '#cfe8ff', glow: '#7fa8ff', at: 0.4, keep: true}], gap: 0.9, memo: 最悪に聞こえる本音}
+- {s: koharu, t: …幼なじみ、やめたいんだ, yomi: おさななじみ、やめたいんだ, e: cry, koharu: cry idle look:none, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5, bgm: sad, fx: [{stop: words}]}
+- {s: koharu, t: 私といるの、もう疲れちゃった？, yomi: わたしといるの、もうつかれちゃった？, e: cry, koharu: cry idle look:souma, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5}
+- {s: souma, t: ちげーよ, e: angry, souma: angry idle look:koharu face:-20, cam: at -0.45 1.6 2.75 0.45 1.5 0.5, sfx: [bonk], fx: [{words: , who: souma, above: true, text: 'ちがう', size: 64, color: '#ffffff', glow: '#bfe9ff', at: 0.2, dur: 1.4}]}
+- {s: souma, t: 3学期から、幼なじみの俺は、もういない, yomi: さんがっきから、おさななじみのおれは、もういない, hl: [幼なじみの俺], e: shy, souma: shy idle look:koharu, pos: {souma: [0.25, 0.5]}, cam: at 0 1.55 3.9 0 1.3 0.5, bgm: tense, sfx: [heartbeat]}
+- {s: souma, t: …心春の、彼氏になりたいから, yomi: こはるの、かれしになりたいから, red: true, e: shy, souma: shy idle look:koharu, cam: at -0.6 1.6 2.75 0.25 1.5 0.5, bgm: kyun, sfx: [kira@0.4], fx: [{words: , who: souma, above: true, text: 'ずっと好きだった', size: 64, color: '#ffd1e0', glow: '#ff6fa0', at: 0.5, keep: true}], gap: 0.5, memo: 「もういない」の意味がひっくり返る}
+- {s: koharu, t: …ばか。息まで、同じこと言ってる, yomi: ばか。いきまで、おなじこと、いってる, e: smilecry, koharu: smilecry idle look:souma, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5, fx: [{stop: words}]}
+- {s: koharu, t: …私も、ずっと好き, yomi: わたしも、ずっとすき, e: shy, koharu: shy idle look:souma, cam: at 0 1.55 3.9 0 1.3 0.5, sfx: [kira@0.3], fx: [{words: , who: koharu, above: true, text: 'ずっと好き', size: 64, color: '#ffd1e0', glow: '#ff6fa0', at: 0.1, keep: true}], memo: 心春の白い息も本音になる}
+- {d: 2.2, koharu: smile hug look:souma, souma: smile hug look:koharu, pos: {koharu: [-0.15, 0.5], souma: [0.15, 0.5]}, cam: at 0 1.6 3.6 0 1.4 0.5, sfx: [chime], fx: [{particles: hearts, area: 1.8, hgt: 2.6, n: 12, keep: true}, {caption: 「白い息の本音」完結, color: '#d81b60'}], memo: キュンのまま終わる}
+tail: 0.3
