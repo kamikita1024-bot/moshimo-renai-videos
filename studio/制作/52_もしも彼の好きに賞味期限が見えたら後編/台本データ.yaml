@@ -1,0 +1,24 @@
+id: '52'
+title: [もしも彼の「好き」に, 賞味期限が見えたら｜後編]
+genre: カップル × 非現実 × 大逆転・胸キュン（シリーズ「好きの賞味期限」第2話・完結）
+mood: tense
+set: conbini
+yomi: {杏奈: あんな, 直人: なおと}
+hook: 「好き」が期限切れになった瞬間、新しい表示が出る
+chars:
+  anna: {name: 杏奈, sex: F, age: 22, h: 1.58, build: slim, hair: halfup, hc: '#4a2f22', skin: '#f7dccb', top: {c: '#c9a27e', len: knee, open: true, in: '#f5f0e8'}, bottom: {t: skirt, c: '#3d3a4a'}, shoes: '#5d4037', socks: '#3d3a4a', acc: ['earrings #ffd166'], eyes: big, persona: 不安になると先回りして考えすぎる, rel: 直人と付き合って2年, voice: {base: f, fm: 0.6, r: 1.1}, pos: [-0.42, -0.6]}
+  naoto: {name: 直人, sex: M, age: 23, h: 1.77, build: normal, hair: short, hc: '#1e1712', skin: '#e9c6aa', top: {c: '#3c4f6b', len: hip, hood: true}, bottom: {t: pants, c: '#2b2f38'}, shoes: '#eeeeee', acc: ['scarf #9e9e9e'], eyes: tare, persona: 照れ屋で、気持ちを言葉にするのが苦手, rel: 杏奈の彼氏, voice: {base: m, fm: 0.2, r: 1.05}, pos: [0.45, -0.55]}
+beats:
+- {s: anna, t: …終わりって、なに。別れるってこと？, yomi: おわりって、なに。わかれるってこと？, red: true, pre: 0.2, e: cry, anna: cry idle look:naoto face:40, naoto: normal idle prop:none look:anna face:-30, cam: close anna yaw=-30, bgm: tense, sfx: [thump], fx: [{holo: naoto, text: '杏奈への好き　賞味期限：あと1分', color: '#ff5252', size: 54, keep: true, id: k}, {caption: '前回：彼の「好き」に賞味期限', at: 0}], memo: 前編ラスト「俺の好き、今日で終わりにする」の直後}
+- {s: naoto, t: …ちがう。いや、ちがわないのか, yomi: ちがう。いや、ちがわないのか, e: confused, naoto: confused tilt look:anna, cam: close naoto headroom}
+- {s: anna, t: どっち！？泣いていいのか分かんない！, yomi: どっち！？ないていいのか、わかんない！, e: angry, anna: angry flail look:naoto, cam: at 0.02 1.45 3.9 0.02 1.2 -0.6, bgm: comedy, sfx: [bonk]}
+- {s: naoto, t: 2年間、ずっと好きって言ってきたけど, yomi: にねんかん、ずっと、すきって、いってきたけど, e: shy, naoto: shy lookaway, anna: sad idle look:naoto, cam: close naoto headroom, bgm: kyun, fx: [{holo: naoto, text: '杏奈への好き　賞味期限：あと30秒', color: '#ff5252', size: 54, keep: true, id: k}]}
+- {s: naoto, t: 最近、それだけじゃ足りなくて, yomi: さいきん、それだけじゃ、たりなくて, hl: [足りなくて], e: shy, naoto: shy look:anna, cam: close naoto headroom}
+- {s: anna, t: …足りない？, yomi: たりない？, e: confused, anna: confused tilt look:naoto, cam: close anna yaw=-30, fx: [{holo: naoto, text: '杏奈への好き　賞味期限：あと10秒', color: '#ff5252', size: 54, keep: true, id: k}]}
+- {s: naoto, t: 好きって言うたび、軽くなる気がしてさ, yomi: すきって、いうたび、かるくなるきがしてさ, e: sad, naoto: sad lookdown, cam: close naoto headroom, sfx: [boing_down@1.2], fx: [{holo: naoto, text: '杏奈への好き　賞味期限：あと5秒', color: '#ff5252', size: 54, at: 1.2, keep: true, id: k}]}
+- {s: naoto, t: だから今日から、言い方を変える, yomi: だから、きょうから、いいかたを、かえる, e: normal, naoto: normal look:anna, pos: {naoto: [0.25, -0.55]}, cam: close naoto headroom, bgm: stop, sfx: [heartbeat]}
+- {d: 1.3, cam: at 0.02 1.45 3.9 0.02 1.2 -0.6, anna: surprise idle look:naoto, sfx: [beep, beep@0.25, beep@0.5, beep@0.75, beep@1.0, glitch@1.05], fx: [{holo: naoto, count: [5, 0], prefix: '杏奈への好き　賞味期限：あと', suffix: '秒', cdur: 1.0, color: '#ff5252', size: 56, keep: true, id: k}, {glitch: {i: 0.8}, at: 1.0, dur: 0.3}], memo: 3・2・1・0}
+- {s: naoto, t: 杏奈。…愛してる, yomi: あんな。あいしてる, red: true, e: shy, naoto: shy reach look:anna, cam: close naoto headroom, bgm: kyun, sfx: [kira@0.6], fx: [{holo: naoto, text: '杏奈への愛してる　賞味期限：なし', color: '#ffd166', size: 54, at: 0.6, keep: true, id: k}, {particles: sparkle, area: 1.6, hgt: 2.4, n: 12, at: 0.6, keep: true}], memo: 「好き」が期限切れ＝「愛してる」に変わる。いちばん最後の答え}
+- {s: anna, t: …期限、なしだって, yomi: きげん、なしだって, e: smilecry, anna: smilecry idle look:naoto, cam: close anna yaw=-30, sfx: [heartbeat]}
+- {d: 2.0, anna: smile hug look:naoto, naoto: smile hug look:anna, pos: {anna: [-0.12, -0.6], naoto: [0.15, -0.55]}, cam: at 0.02 1.45 3.2 0.02 1.3 -0.6, sfx: [chime, kira@0.5], fx: [{particles: hearts, area: 1.6, hgt: 2.4, n: 10, keep: true}, {caption: 「好きの賞味期限」完結, color: '#d81b60', at: 0.4}], memo: キュンのまま終わる}
+tail: 0.3

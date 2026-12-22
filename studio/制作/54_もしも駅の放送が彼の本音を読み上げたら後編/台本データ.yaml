@@ -1,0 +1,24 @@
+id: '54'
+title: [もしも駅の放送が、, 彼の本音を読み上げたら｜後編]
+genre: 学校・青春・片想い × 非現実 × 両想い・胸キュン（シリーズ「本音アナウンス」第2話・完結）
+mood: kyun
+set: platform
+yomi: {美月: みづき, 瀬名: せな}
+hook: 電車の音で聞こえなかった「好きな人」の名前
+chars:
+  mizuki: {name: 美月, sex: F, age: 18, h: 1.57, build: slim, hair: ponytail, hc: '#2b1c14', skin: '#f6dac9', top: {c: '#1f2b4d', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#5b6170'}, shoes: '#3e2723', socks: '#1f2b4d', acc: ['ribbon #c62835', 'scarf #efe6d6'], eyes: big, persona: 明るいけど、恋の話になると急に弱気, rel: 瀬名と同じクラスの高3。ずっと片想い, voice: {base: f, fm: 0.8, r: 1.12}, pos: [-0.95, -0.1]}
+  sena: {name: 瀬名, sex: M, age: 18, h: 1.77, build: slim, hair: messy, hc: '#191311', skin: '#e9c6aa', top: {c: '#22283a', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#2b2f38'}, shoes: '#212121', acc: ['tie #7a1f2b'], eyes: tsuri, persona: ぶっきらぼうで、肝心なところで逃げる, rel: 美月と同じクラス。帰りの電車がいっしょ, voice: {base: m, fm: 0.4, r: 1.06}, pos: [-0.05, -0.1]}
+  ann: {name: 駅の放送, sex: F, age: 0, h: 1.0, build: normal, hair: bald, hc: '#ccc', skin: '#eceff1', top: {c: '#eceff1'}, bottom: {t: pants, c: '#eceff1'}, shoes: '#eceff1', persona: ていねいで事務的, rel: 美月にだけ聞こえる駅の放送。瀬名の本音を読み上げる, voice: {base: f, fm: 2.5, r: 0.98, a: 0.6}, pos: [0, -30]}
+beats:
+- {s: mizuki, t: 待って、今なんて！？聞こえなかった！, yomi: まって、いまなんて！？きこえなかった！, red: true, pre: 0.2, e: surprise, ann: hide, mizuki: surprise flail look:cam face:40, sena: shy idle look:mizuki face:-40, cam: close mizuki headroom, bgm: comedy, sfx: [boing_up], fx: [{train: , dur: 0.05, keep: true}, {caption: '前回：駅の放送が、彼の本音を読む', at: 0}], memo: 前編ラスト、電車の音で名前が聞こえなかった直後}
+- {s: ann, t: 彼はただいま、フラれるのがこわくて止まっております, yomi: かれは、ただいま、ふられるのが、こわくて、とまっております, hl: [こわくて], e: normal, mizuki: surprise idle, cam: close sena headroom, bgm: kyun, sfx: [chime], fx: [{holo: {x: 540, y: 600}, text: '〈駅の放送〉', color: '#9fd3ff', size: 46, keep: true, id: a}]}
+- {s: mizuki, t: …瀬名、こわいんだ, yomi: せな、こわいんだ, e: shy, mizuki: shy idle look:cam, cam: close mizuki headroom, fx: [{stop: holo}]}
+- {s: ann, t: まもなく、2番線、ドアが閉まります, yomi: まもなく、にばんせん、ドアが、しまります, e: normal, cam: close mizuki headroom, bgm: tense, sfx: [chime, beep@1.6, beep@1.9], fx: [{holo: {x: 540, y: 600}, text: '〈駅の放送〉', color: '#9fd3ff', size: 46, keep: true, id: a}]}
+- {s: sena, t: …電車、行っちゃうぞ。乗れよ, yomi: でんしゃ、いっちゃうぞ。のれよ, e: sad, sena: sad lookaway look:none, cam: close sena headroom, fx: [{stop: holo}]}
+- {s: mizuki, t: …乗らない, yomi: のらない, red: true, e: normal, mizuki: normal idle look:sena, pos: {mizuki: [-0.75, -0.1]}, cam: close mizuki headroom, bgm: stop, sfx: [thump]}
+- {s: mizuki, t: 瀬名の話、ちゃんと聞くまで帰らない, yomi: せなの、話、ちゃんときくまで、かえらない, e: shy, mizuki: shy look:sena, cam: close mizuki headroom, bgm: kyun, sfx: [heartbeat]}
+- {s: sena, t: …美月。俺、入学式の日から、ずっと, yomi: みづき。おれ、にゅうがくしきのひから、ずっと, e: shy, sena: shy look:mizuki face:-60, cam: close sena headroom, sfx: [heartbeat]}
+- {s: ann, t: 3年遅れの告白が、まもなく到着します, yomi: さんねんおくれの、こくはくが、まもなく、とうちゃくします, hl: [3年遅れ], e: normal, mizuki: surprise idle look:sena, cam: close mizuki headroom, sfx: [chime], fx: [{holo: {x: 540, y: 600}, text: '〈駅の放送〉', color: '#ffd1e0', size: 46, keep: true, id: a}]}
+- {s: sena, t: 美月が好きだ, yomi: みづきがすきだ, pre: 0.2, red: true, e: shy, sena: shy reach look:mizuki face:-60, cam: close sena headroom, sfx: [kira@0.3], fx: [{stop: holo}, {particles: sparkle, area: 1.8, hgt: 2.4, n: 12, keep: true}], memo: いちばん知りたい答えは最後の数秒まで取っておく}
+- {s: mizuki, t: …遅いよ。私も、ずっと好き, yomi: おそいよ。わたしも、ずっとすき, red: true, e: smilecry, mizuki: smilecry hug look:sena, sena: smile hug look:mizuki, pos: {mizuki: [-0.62, -0.1], sena: [-0.32, -0.1]}, cam: at -0.47 1.4 3.8 -0.47 1.15 -0.1, sfx: [heartbeat], fx: [{particles: hearts, area: 1.6, hgt: 2.4, n: 10, keep: true}, {caption: 「本音アナウンス」完結, color: '#d81b60', at: 0.8}], memo: キュンのまま終わる}
+tail: 0.8
