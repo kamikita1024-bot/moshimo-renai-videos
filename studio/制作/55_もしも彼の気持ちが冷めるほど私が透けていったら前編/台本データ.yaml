@@ -3,6 +3,7 @@ title: [もしも彼の気持ちが冷めるほど, 私が透けていったら�
 genre: カップル × 切ない恋愛 × 非現実（シリーズ「透ける私」第1話・つづく）
 mood: sad
 set: campus
+length: [70, 80]
 yomi: {紗良: さら, 湊: みなと}
 hook: 0秒目、付き合って2年の彼の隣で、私の体が透けている
 chars:
@@ -13,11 +14,26 @@ beats:
 - {s: minato, t: ん？ごめん、今なんか言った？, yomi: ん？ごめん、いま、なんかいった？, e: normal, minato: normal phone look:none, cam: close minato headroom, sfx: [notify@0.2], fx: [{fade: sara, from: 0.6, op: 0.5, ramp: 1.0, keep: true}], memo: スマホから目を離さない}
 - {s: sara, t: …湊がスマホ見るたび、私が薄くなる, yomi: みなとがスマホみるたび、わたしがうすくなる, hl: [薄くなる], e: sad, sara: sad lookdown look:none, cam: close sara headroom}
 - {s: sara, t: ねえ、土曜日、空いてる？記念日だよ, yomi: ねえ、どようび、あいてる？きねんびだよ, hl: [記念日], e: smile, sara: smile tilt look:minato, cam: two sara minato}
-- {s: minato, t: あー…土曜は無理。バイト入れた, yomi: あー、どようはむり。バイトいれた, e: normal, minato: normal phone look:none, cam: close minato headroom, sfx: [glitch@1.0], fx: [{fade: sara, from: 0.5, op: 0.4, ramp: 0.6, at: 1.0, keep: true}]}
+- {s: minato, t: あー…土曜は無理。バイト入れた, yomi: あー、どようはむり。バイトいれた, e: normal, minato: normal phone look:none, cam: close minato headroom, sfx: [glitch@1.0], fx: [{fade: sara, from: 0.5, op: 0.42, ramp: 0.6, at: 1.0, keep: true}]}
 - {s: sara, t: …最近、ずっとバイトだね, yomi: さいきん、ずっとバイトだね, e: sad, sara: sad lookdown look:none, cam: close sara headroom}
-- {s: minato, t: …まあ、いろいろあって, yomi: まあ、いろいろあって, e: shy, minato: shy lookaway prop:none look:none face:-60, cam: close minato headroom, fx: [{fade: sara, from: 0.4, op: 0.3, ramp: 0.6, keep: true}]}
-- {s: sara, t: どうせ、もう私のこと…, yomi: どうせ、もうわたしのこと, e: cry, sara: cry lookdown, cam: slow sara headroom, bgm: stop, sfx: [heartbeat]}
+- {s: minato, t: …まあ、いろいろあって, yomi: まあ、いろいろあって, e: shy, minato: shy lookaway prop:none look:none face:-60, cam: close minato headroom}
+- {s: sara, t: いろいろって、なに？, yomi: いろいろって、なに？, e: confused, sara: confused tilt look:minato, cam: close sara headroom}
+- {s: minato, t: …今は、言えない, yomi: いまは、いえない, e: shy, minato: shy lookaway look:none, cam: close minato headroom, sfx: [glitch@0.6], fx: [{fade: sara, from: 0.42, op: 0.38, ramp: 0.6, at: 0.6, keep: true}]}
+- {s: sara, t: 付き合って2年。最初は毎日、電話してたのに, yomi: つきあって、にねん。さいしょは、まいにち、でんわしてたのに, e: sad, sara: sad idle look:cam, cam: slow sara headroom, memo: 見ている人に向けたひとりごと}
+- {s: sara, t: おやすみのスタンプも、最近は既読だけ, yomi: おやすみのスタンプも、さいきんは、きどくだけ, hl: [既読だけ], e: sad, sara: sad lookdown look:none, cam: close sara headroom}
+- {s: sara, t: …私だけ、まだ好きなのかな, yomi: わたしだけ、まだ、すきなのかな, hl: [私だけ], e: cry, sara: cry lookdown look:none, cam: slow sara headroom}
+- {s: minato, t: …あ、電話。ごめん、ちょっと出る, yomi: あ、でんわ。ごめん、ちょっとでる, e: surprise, minato: surprise phone prop:phone look:none, pos: {minato: [1.8, 1.0]}, cam: two sara minato, sfx: [notify, steps@0.6]}
+- {d: 1.2, sara: sad idle look:minato, cam: close sara headroom, sfx: [wind], fx: [{fade: sara, from: 0.38, op: 0.35, ramp: 0.8, keep: true}], memo: 置いていかれる}
+- {s: minato, t: はい。来週の土曜で。…はい、ふたりで, yomi: はい。らいしゅうの、どようで。はい、ふたりで, hl: [ふたりで], e: smile, minato: smile phone look:none face:-20, cam: close minato headroom, memo: 遠くで笑いながら電話。相手は分からない}
+- {s: sara, t: …土曜、ふたりで？私とは無理なのに, yomi: どよう、ふたりで？わたしとは、むりなのに, red: true, e: cry, sara: cry idle look:minato, cam: close sara headroom, bgm: tense, sfx: [glitch], fx: [{fade: sara, from: 0.35, op: 0.27, ramp: 0.6, keep: true}]}
+- {s: minato, t: ごめん、お待たせ, yomi: ごめん、おまたせ, e: normal, minato: normal idle prop:none look:sara, pos: {minato: [0.45, 0.4]}, cam: two sara minato, sfx: [steps]}
+- {s: sara, t: …今の電話、誰？, yomi: いまのでんわ、だれ？, e: sad, sara: sad idle look:minato, cam: close sara headroom}
+- {s: minato, t: え？…あー、いや、なんでもない, yomi: え？あー、いや、なんでもない, e: shy, minato: shy lookaway look:none face:-60, cam: close minato headroom}
+- {s: sara, t: どうせ、もう私のこと…, yomi: どうせ、もうわたしのこと, e: cry, sara: cry lookdown look:none, cam: close sara headroom, bgm: stop, sfx: [heartbeat], fx: [{fade: sara, from: 0.27, op: 0.22, ramp: 0.6, keep: true}]}
 - {s: minato, t: …なあ、紗良。ちょっと真面目な話していい？, yomi: なあ、さら。ちょっと、まじめな話、していい？, e: shy, minato: shy idle look:sara face:-30, cam: close minato headroom, bgm: tense, sfx: [heartbeat]}
-- {s: minato, t: 俺たち、そろそろ距離——, sub: 俺たち、そろそろ距離…, yomi: おれたち、そろそろきょり, red: true, e: shy, minato: shy reach look:sara, cam: close minato headroom, sfx: [whoosh@0.9], fx: [{fade: sara, from: 0.3, op: 0.1, ramp: 0.6, at: 0.9, keep: true}], memo: 「距離」で紗良がほとんど消える}
+- {s: minato, t: 最近、ずっと考えてたんだけど, yomi: さいきん、ずっと、かんがえてたんだけど, e: shy, minato: shy lookaway look:none, cam: close minato headroom}
+- {s: minato, t: このままじゃ、だめだなって, yomi: このままじゃ、だめだなって, e: sad, minato: sad lookdown look:none, cam: close minato headroom, sfx: [heartbeat]}
+- {s: sara, t: …やだ。聞きたくない, yomi: やだ。ききたくない, e: cry, sara: cry idle look:minato, cam: close sara headroom, sfx: [heartbeat]}
+- {s: minato, t: 俺たち、そろそろ距離——, sub: 俺たち、そろそろ距離…, yomi: おれたち、そろそろきょり, red: true, e: shy, minato: shy reach look:sara, cam: close minato headroom, sfx: [whoosh@0.9], fx: [{fade: sara, from: 0.22, op: 0.1, ramp: 0.6, at: 0.9, keep: true}], memo: 「距離」で紗良がほとんど消える}
 - {d: 1.7, sara: fear idle look:minato, cam: close sara headroom shake, sfx: [glitch, heartbeat@0.6], fx: [{card: つづく, color: '#d81b60', at: 0.2, dur: 1.4}], memo: ほとんど見えない紗良の顔で切る}
 tail: 0.1
