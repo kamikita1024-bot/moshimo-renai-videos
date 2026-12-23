@@ -1,0 +1,23 @@
+id: '57'
+title: [もしも好きな人の「好きなタイプ」, が毎日書き換わったら｜前編]
+genre: 学校・青春・片想い × 非現実 × 恋愛コメディ（シリーズ「好きなタイプ」第1話・つづく）
+mood: comedy
+set: classroom:time=day
+yomi: {陽菜: ひな, 律: りつ}
+hook: 0秒目、好きな人の頭の上の「好きなタイプ」が、今日も書き換わっている
+chars:
+  hina: {name: 陽菜, sex: F, age: 16, h: 1.55, build: petite, hair: bob, hc: '#3b2418', skin: '#f7dccb', top: {c: '#3a3f58', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#7a5c66'}, shoes: '#3e2723', socks: '#3a3f58', acc: ['ribbon #2e7d32'], eyes: big, persona: 思いこんだら一直線。好きな人に合わせすぎる, rel: 律に片想い中の高1。同じクラス, voice: {base: f, fm: 1.0, r: 1.12}, alts: {red: {scarf: '#d32f2f'}, white: {scarf: '#f4f4f4'}}, pos: [-0.45, -1.0]}
+  ritsu: {name: 律, sex: M, age: 16, h: 1.74, build: slim, hair: messy, hc: '#1c1410', skin: '#eccaae', top: {c: '#3a3f58', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#373a45'}, shoes: '#222222', acc: ['tie #2e7d32'], eyes: tsuri, persona: クールで口数が少ないが、よく人を見ている, rel: 陽菜のクラスメイト。席がとなり, voice: {base: m, fm: 0.6, r: 1.06}, pos: [0.45, -1.0]}
+beats:
+- {s: hina, t: …え、今日は『白いマフラーの子』！？, sub: …え、今日は「白いマフラーの子」！？, yomi: え、きょうは、しろいマフラーのこ！？, red: true, pre: 0.1, e: surprise, hina: surprise point look:ritsu face:30, ritsu: normal idle look:none face:-20, cam: close hina headroom, bgm: comedy, sfx: [boing_up], fx: [{outfit: {who: hina, alt: red}, keep: true}, {holo: ritsu, text: '好きなタイプ：白いマフラーの子', color: '#ff4d88', size: 56, keep: true, id: t}, {caption: 好きな人の「好きなタイプ」が見える, at: 0.6}], memo: 0秒目に不思議。陽菜は赤いマフラー}
+- {s: hina, t: 昨日は『赤いマフラーの子』だったから、赤にしたのに！, sub: 昨日は「赤」だったから、赤にしたのに！, yomi: きのうは、あかいマフラーのこ、だったから、あかにしたのに！, e: angry, hina: angry flail look:cam, cam: close hina headroom}
+- {s: hina, t: 毎日合わせてるのに、毎日変わるの！, yomi: まいにち、あわせてるのに、まいにち、かわるの！, hl: [毎日変わる], e: sad, hina: sad facepalm look:cam, cam: close hina headroom, sfx: [boing_down]}
+- {s: ritsu, t: …さっきから、なに一人でしゃべってんの, yomi: さっきから、なに、ひとりでしゃべってんの, e: confused, ritsu: confused tilt look:hina, cam: close ritsu headroom}
+- {s: hina, t: な、なんでもない！…このマフラー、どう？, yomi: な、なんでもない！このマフラー、どう？, e: shy, hina: shy tilt look:ritsu, cam: close hina headroom, bgm: kyun, sfx: [heartbeat]}
+- {s: ritsu, t: …似合うけど, yomi: にあうけど, e: shy, ritsu: shy lookaway look:none face:-60, cam: close ritsu headroom, sfx: [kira]}
+- {s: hina, t: けど？, yomi: けど？, e: surprise, hina: surprise idle look:ritsu, cam: close hina headroom}
+- {s: ritsu, t: …なんで毎日、変えてんの？, yomi: なんで、まいにち、かえてんの？, e: normal, ritsu: normal idle look:hina face:-30, cam: close ritsu headroom, bgm: stop, sfx: [glitch@0.9], fx: [{holo: ritsu, text: '好きなタイプ：…', color: '#ff4d88', size: 50, at: 0.9, keep: true, id: t}]}
+- {d: 1.0, cam: close ritsu headroom, sfx: [glitch, buzz@0.4], fx: [{glitch: , dur: 0.5}, {holo: ritsu, text: '好きなタイプ：毎日マフラーを変えない子', color: '#ff1744', size: 48, at: 0.4, keep: true, id: t}], memo: 書き換わる}
+- {s: hina, t: …変えない子！？私、毎日変えてるんだけど！, yomi: かえないこ！？わたし、まいにち、かえてるんだけど！, red: true, e: fear, hina: fear backstep look:ritsu, cam: zoom hina headroom, bgm: tense, sfx: [stinger]}
+- {d: 1.6, hina: cry idle look:ritsu, cam: close hina headroom shake, sfx: [heartbeat], fx: [{stop: holo}, {card: つづく, color: '#d81b60', at: 0.2, dur: 1.4}], memo: 陽菜の顔で切る}
+tail: 0.1

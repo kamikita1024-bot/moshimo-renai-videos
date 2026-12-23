@@ -1,0 +1,23 @@
+id: '58'
+title: [もしも好きな人の「好きなタイプ」, が毎日書き換わったら｜後編]
+genre: 学校・青春・片想い × 非現実 × 大逆転・胸キュン（シリーズ「好きなタイプ」第2話・完結）
+mood: kyun
+set: classroom:time=day
+yomi: {陽菜: ひな, 律: りつ}
+hook: 「毎日マフラーを変えない子」の続き。毎日書き換わっていた本当の理由
+chars:
+  hina: {name: 陽菜, sex: F, age: 16, h: 1.55, build: petite, hair: bob, hc: '#3b2418', skin: '#f7dccb', top: {c: '#3a3f58', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#7a5c66'}, shoes: '#3e2723', socks: '#3a3f58', acc: ['ribbon #2e7d32'], eyes: big, persona: 思いこんだら一直線。好きな人に合わせすぎる, rel: 律に片想い中の高1。同じクラス, voice: {base: f, fm: 1.0, r: 1.12}, alts: {red: {scarf: '#d32f2f'}, white: {scarf: '#f4f4f4'}}, pos: [-0.45, -1.0]}
+  ritsu: {name: 律, sex: M, age: 16, h: 1.74, build: slim, hair: messy, hc: '#1c1410', skin: '#eccaae', top: {c: '#3a3f58', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#373a45'}, shoes: '#222222', acc: ['tie #2e7d32'], eyes: tsuri, persona: クールで口数が少ないが、よく人を見ている, rel: 陽菜のクラスメイト。席がとなり, voice: {base: m, fm: 0.6, r: 1.06}, pos: [0.45, -1.0]}
+beats:
+- {s: ritsu, t: …毎日変えてんの、知ってるけど, yomi: まいにち、かえてんの、しってるけど, pre: 0.2, e: normal, ritsu: normal idle look:hina face:-30, hina: cry idle look:ritsu face:30, cam: close ritsu headroom, bgm: comedy, fx: [{outfit: {who: hina, alt: red}, keep: true}, {holo: ritsu, text: '好きなタイプ：毎日マフラーを変えない子', color: '#ff1744', size: 48, keep: true, id: t}, {caption: '前回：彼の好きなタイプが見える', at: 0}], memo: 前編ラスト「私、毎日変えてるんだけど！」の直後}
+- {s: hina, t: え、知ってたの！？, yomi: え、しってたの！？, red: true, e: surprise, hina: surprise backstep look:ritsu, cam: zoom hina headroom, sfx: [boing_up]}
+- {s: ritsu, t: 月曜は白、火曜は赤、昨日は白。…なんで？, yomi: げつようは、しろ。かようは、あか。きのうは、しろ。なんで？, e: confused, ritsu: confused tilt look:hina, cam: close ritsu headroom}
+- {s: hina, t: …律の好きなタイプに、なりたくて, yomi: りつの、すきなタイプに、なりたくて, hl: [なりたくて], e: shy, hina: shy lookdown look:none, cam: close hina headroom, bgm: kyun, sfx: [heartbeat]}
+- {s: ritsu, t: …は？俺の好きなタイプ？, yomi: はあ？おれの、すきなタイプ？, e: surprise, ritsu: surprise idle look:hina, cam: close ritsu headroom, sfx: [boing_down]}
+- {s: hina, t: 白いマフラーの子とか、赤いマフラーの子とか…, sub: 白いマフラーの子とか、赤いマフラーの子とか, yomi: しろいマフラーのことか、あかいマフラーのことか, e: sad, hina: sad lookdown look:none, cam: close hina headroom, bgm: sad}
+- {s: ritsu, t: …それ、全部, yomi: それ、ぜんぶ, e: shy, ritsu: shy lookaway look:none face:-60, cam: close ritsu headroom, bgm: stop, sfx: [heartbeat]}
+- {s: hina, t: 全部…なに？, yomi: ぜんぶ、なに？, e: confused, hina: confused tilt look:ritsu, cam: close hina headroom}
+- {s: ritsu, t: 全部、前の日の陽菜だよ, yomi: ぜんぶ、まえのひの、ひなだよ, red: true, hl: [前の日の陽菜], e: shy, ritsu: shy idle look:hina face:-30, cam: close ritsu headroom, bgm: kyun, sfx: [glitch@1.2, magic@1.4, kira@1.6], fx: [{holo: ritsu, text: '好きなタイプ：陽菜', color: '#ff4d88', size: 60, at: 1.4, keep: true, id: t}, {particles: sparkle, who: ritsu, area: 1.0, hgt: 2.4, n: 10, at: 1.4, dur: 1.6}], memo: いちばん知りたい答えは最後の数秒。タイプは毎日、前の日の陽菜だった}
+- {s: ritsu, t: だから変えなくていい。どの陽菜も、好きだし, yomi: だから、かえなくていい。どのひなも、すきだし, hl: [好き], e: shy, ritsu: shy lookaway look:none, hina: surprise idle look:ritsu, cam: close hina headroom, sfx: [heartbeat]}
+- {s: hina, t: …じゃあ明日も、律の好きなタイプでいる, yomi: じゃあ、あしたも、りつの、すきなタイプでいる, red: true, e: smilecry, hina: smilecry holdhand look:ritsu, ritsu: shy holdhand look:hina, pos: {hina: [-0.25, -1.0], ritsu: [0.25, -1.0]}, cam: at -0.3 1.35 3.6 0 1.2 -1.0, sfx: [kira], fx: [{particles: hearts, area: 1.6, hgt: 2.4, n: 10, keep: true}, {caption: 「好きなタイプ」完結, color: '#d81b60', at: 0.8}], memo: キュンのまま終わる}
+tail: 0.8
