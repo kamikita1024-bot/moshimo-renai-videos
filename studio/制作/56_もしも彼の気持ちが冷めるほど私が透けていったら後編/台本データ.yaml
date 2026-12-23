@@ -11,6 +11,10 @@ chars:
   minato: {name: 湊, sex: M, age: 20, h: 1.76, build: slim, hair: center, hc: '#22180f', skin: '#eccaae', top: {c: '#2f3e4e', len: hip, hood: true}, bottom: {t: pants, c: '#2b2b2b'}, shoes: '#eeeeee', acc: [], eyes: tare, persona: 口下手で、大事なことほど言うのが遅い, rel: 紗良と付き合って2年。最近バイトばかり, voice: {base: m, fm: 0.4, r: 1.05}, pos: [0.45, 0.4]}
 beats:
 - {s: sara, t: やだ！距離置くとか、聞きたくない！, yomi: やだ！きょりおくとか、ききたくない！, red: true, pre: 0.1, e: cry, sara: cry flail look:minato face:30, minato: surprise idle look:sara face:-30, cam: close sara headroom, bgm: sad, sfx: [boing_up], fx: [{fade: sara, from: 0.1, op: 0.1, keep: true}, {caption: '前回：冷めると、私が透ける…？', at: 0}], memo: 前編ラスト「俺たち、そろそろ距離——」の直後。ほとんど透けたまま}
+- {s: sara, t: 付き合って2年。彼の隣で、私が透けはじめた, sub: 付き合って2年。私が透けはじめた, yomi: つきあって、にねん。かれのとなりで、わたしが、すけはじめた, e: sad, sara: sad idle look:cam, minato: normal phone prop:phone look:none face:-20, cam: close sara headroom, bgm: sad, fx: [{tint: sepia, dur: 4.0}, {caption: 前回, dur: 4.0}], memo: ここから前回のふり返り}
+- {s: sara, t: 彼がスマホを見るたび、バイトって言うたび, sub: 彼がスマホを見るたび、「バイト」って言うたび, yomi: かれが、スマホをみるたび、バイトっていうたび, e: sad, sara: sad lookdown look:none, cam: close minato headroom, fx: [{tint: sepia, dur: 4.0}]}
+- {s: minato, t: 俺たち、そろそろ距離——, sub: 俺たち、そろそろ距離…, yomi: おれたち、そろそろきょり, red: true, e: shy, minato: shy reach prop:none look:sara, cam: close minato headroom, sfx: [stinger@0.1], fx: [{tint: sepia, dur: 2.4}], memo: ふり返りここまで}
+- {d: 0.5, sara: cry idle look:minato, minato: surprise idle look:sara, cam: close sara headroom, sfx: [whoosh], fx: [{flash: 1, dur: 0.3}], memo: 今にもどる}
 - {s: minato, t: え、紗良？…どこ？声しか聞こえない, yomi: え、さら？どこ？こえしかきこえない, e: confused, minato: confused tilt look:none face:-60, cam: close minato headroom, bgm: comedy, sfx: [boing_down]}
 - {s: sara, t: うそ、湊にも見えてないの！？, yomi: うそ、みなとにも、みえてないの！？, e: surprise, sara: surprise flail look:minato, cam: two sara minato}
 - {s: minato, t: 見えない！ちょ、待って、どこ行った！？, yomi: みえない！ちょ、まって、どこいった！？, e: fear, minato: fear flail look:none face:60, cam: close minato headroom, sfx: [boing_up]}

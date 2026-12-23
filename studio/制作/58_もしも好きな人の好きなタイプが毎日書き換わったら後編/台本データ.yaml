@@ -12,7 +12,11 @@ chars:
 beats:
 - {s: ritsu, t: …毎日変えてんの、知ってるけど, yomi: まいにち、かえてんの、しってるけど, pre: 0.2, e: normal, ritsu: normal idle look:hina face:-30, hina: cry idle look:ritsu face:30, cam: close ritsu headroom, bgm: comedy, fx: [{outfit: {who: hina, alt: red}, keep: true}, {holo: ritsu, text: '好きなタイプ：毎日マフラーを変えない子', color: '#ff1744', size: 48, keep: true, id: t}, {caption: '前回：彼の好きなタイプが見える', at: 0}], memo: 前編ラスト「私、毎日変えてるんだけど！」の直後}
 - {s: hina, t: え、知ってたの！？, yomi: え、しってたの！？, red: true, e: surprise, hina: surprise backstep look:ritsu, cam: zoom hina headroom, sfx: [boing_up]}
-- {s: ritsu, t: そりゃ、となりの席だし, yomi: そりゃ、となりのせきだし, e: normal, ritsu: normal shrug look:hina, cam: close ritsu headroom}
+- {s: hina, t: 律の頭の上に、毎日『好きなタイプ』が出る, sub: 律の頭の上に、毎日「好きなタイプ」が出る, yomi: りつの、あたまのうえに、まいにち、すきなタイプが、でる, e: sad, hina: sad idle look:cam, cam: close ritsu headroom, bgm: sad, fx: [{tint: sepia, dur: 4.0}, {caption: 前回, dur: 4.0}, {holo: ritsu, text: '好きなタイプ：白いマフラーの子', color: '#ff4d88', size: 56, keep: true, id: t}], memo: ここから前回のふり返り}
+- {s: hina, t: 毎日合わせてきたのに、今日の表示は, sub: 毎日合わせたのに、今日の表示は, yomi: まいにち、あわせてきたのに、きょうの、ひょうじは, e: sad, hina: sad lookdown look:none, cam: close hina headroom, fx: [{tint: sepia, dur: 3.6}]}
+- {d: 1.2, cam: close ritsu headroom, sfx: [glitch, stinger@0.3], fx: [{tint: sepia, dur: 1.2}, {glitch: , dur: 0.4}, {holo: ritsu, text: '好きなタイプ：毎日マフラーを変えない子', color: '#ff1744', size: 48, at: 0.3, keep: true, id: t}], memo: ふり返りここまで}
+- {d: 0.5, hina: surprise idle look:ritsu, cam: close hina headroom, sfx: [whoosh], fx: [{flash: 1, dur: 0.3}], memo: 今にもどる}
+- {s: ritsu, t: そりゃ、となりの席だし, yomi: そりゃ、となりのせきだし, bgm: comedy, e: normal, ritsu: normal shrug look:hina, cam: close ritsu headroom}
 - {s: hina, t: …毎日、見られてた！？, yomi: まいにち、みられてた！？, e: shy, hina: shy facepalm look:cam, cam: close hina headroom, sfx: [heartbeat]}
 - {s: ritsu, t: 月曜は白、火曜は赤、昨日は白。…なんで？, yomi: げつようは、しろ。かようは、あか。きのうは、しろ。なんで？, e: confused, ritsu: confused tilt look:hina, cam: close ritsu headroom}
 - {s: hina, t: …言わなきゃ、だめ？, yomi: いわなきゃ、だめ？, e: shy, hina: shy lookdown look:none, cam: close hina headroom, bgm: kyun, sfx: [heartbeat]}
