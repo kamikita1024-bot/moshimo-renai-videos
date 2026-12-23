@@ -10,15 +10,31 @@ chars:
   saku: {name: 朔, sex: M, age: 17, h: 1.76, build: slim, hair: mush, hc: '#1d1611', skin: '#eccaae', top: {c: '#1f2a3d', len: knee}, bottom: {t: pants, c: '#2b2f38'}, shoes: '#eeeeee', acc: ['scarf #546e7a'], eyes: tare, persona: 口数が少なくて、さりげなくやさしい, rel: 陽菜の同級生。冬期講習の帰りがいつも一緒, voice: {base: m, fm: 0.8, r: 1.06}, pos: [0.38, -0.6]}
 beats:
 - {s: hina, t: 好きっ！…ずっと、好きでした！, yomi: すきっ！ずっと、すきでした！, red: true, pre: 0.2, e: shy, hina: shy idle look:saku face:20, saku: surprise look:hina face:-30, cam: zoom hina headroom, bgm: stop, sfx: [stinger@0.1], fx: [{holo: hina, text: '好き 100％', color: '#ff1744', size: 66, keep: true, id: s}], memo: 前編ラスト「す…」の続き。口が勝手に告白}
-- {d: 1.2, hina: shy facepalm, saku: surprise, cam: at 0 1.45 3.0 0 1.3 -0.6, sfx: [train], fx: [{caption: '前回：好き100％で勝手に告白', dur: 2.0}], memo: 電車の音だけ}
-- {s: hina, t: …言っちゃった。電車の中で, yomi: いっちゃった。でんしゃのなかで, e: cry, hina: cry facepalm look:cam, cam: close hina headroom, bgm: comedy, sfx: [boing_down]}
+- {d: 1.0, hina: shy facepalm, saku: surprise, cam: at 0 1.45 3.0 0 1.3 -0.6, sfx: [train], memo: 電車の音だけ}
+- {s: hina, t: 冬期講習の帰りの電車。好きが100％になると、勝手に告白しちゃう私, sub: 好きが100％で、勝手に告白しちゃう私, yomi: とうきこうしゅうのかえりのでんしゃ。すきがひゃくパーセントになると、かってにこくはくしちゃうわたし, e: sad, hina: shy idle look:saku, saku: normal touch look:hina, cam: close hina headroom, bgm: kyun, fx: [{tint: sepia, dur: 12.5}, {caption: '前回', dur: 12.5}, {holo: hina, count: [85, 97], prefix: '好き ', suffix: '％', cdur: 2.5, color: '#ff6fa3', size: 62, keep: true, id: s}], memo: 前編のふり返り（セピア）}
+- {s: hina, t: マフラー直されて、ほめられて、肩つかまれて…, sub: マフラー、ほめ言葉、肩ぎゅっ…, yomi: マフラーなおされて、ほめられて、かたつかまれて, e: fear, hina: fear look:cam, saku: smile offer prop:cup look:hina, cam: close hina headroom}
+- {s: hina, t: こっち向いてって言われて、100, yomi: こっちむいてっていわれて、ひゃく, hl: ['100'], e: surprise, hina: surprise look:saku, saku: shy prop:none look:hina, cam: zoom hina headroom, sfx: [beep], fx: [{holo: hina, count: [97, 100], prefix: '好き ', suffix: '％', cdur: 0.5, color: '#ff1744', size: 66, keep: true, id: s}]}
+- {s: hina, t: …言っちゃった。電車の中で, yomi: いっちゃった。でんしゃのなかで, e: cry, hina: cry facepalm look:cam, saku: surprise idle look:hina, cam: close hina headroom, bgm: comedy, sfx: [boing_down], fx: [{holo: hina, text: '好き 100％', color: '#ff1744', size: 66, keep: true, id: s}]}
 - {s: saku, t: …やっと、100いった, yomi: やっと、ひゃくいった, hl: ['100'], e: smile, saku: smile look:hina, cam: close saku headroom, sfx: [pop]}
 - {s: hina, t: …え。見えてたの！？この数字, sub: え、見えてたの！？, yomi: え。みえてたの！？このすうじ, red: true, e: surprise, hina: surprise backstep look:saku, cam: close hina headroom, sfx: [boing_up]}
-- {s: saku, t: うん。毎日ちょっとずつ、上げてた, sub: 毎日ちょっとずつ、上げてた, yomi: うん。まいにちちょっとずつ、あげてた, e: smug, saku: smug look:hina, cam: close saku headroom, sfx: [laugh]}
+- {s: saku, t: うん。中2の文化祭くらいから、たまに出てた, yomi: うん。ちゅうにのぶんかさいくらいから、たまにでてた, e: normal, saku: normal look:hina, cam: close saku headroom}
+- {s: hina, t: そんな前から！？, yomi: そんなまえから！？, e: surprise, hina: surprise flail, cam: close hina headroom, sfx: [bonk]}
+- {s: saku, t: さっき、数学のこと考えて88まで下げてたろ, yomi: さっき、すうがくのことかんがえて、ハチジュウハチまでさげてたろ, e: smug, saku: smug look:hina, cam: close saku headroom}
+- {s: saku, t: 笑うの、がまんすんの大変だった, yomi: わらうの、がまんすんのたいへんだった, e: smile, saku: smile look:hina, cam: close saku headroom, sfx: [laugh]}
+- {s: hina, t: ぜんぶ見られてた…さいあく, yomi: ぜんぶみられてた。さいあく, e: cry, hina: cry facepalm look:cam, cam: close hina headroom}
+- {s: saku, t: 毎日ちょっとずつ、上げてた, yomi: まいにちちょっとずつ、あげてた, e: smug, saku: smug look:hina, cam: close saku headroom}
 - {s: hina, t: じゃあマフラーも、半分こも…わざと！？, yomi: じゃあマフラーも、はんぶんこも、わざと！？, e: angry, hina: angry point look:saku, cam: close hina headroom}
+- {s: saku, t: …肩つかんだのは、ほんとにゆれたから, yomi: かたつかんだのは、ほんとにゆれたから, e: shy, saku: shy lookaway, cam: close saku headroom}
+- {s: hina, t: そこだけ本気なの、ずるくない？, yomi: そこだけほんきなの、ずるくない？, e: angry, hina: angry look:saku, cam: close hina headroom}
 - {s: saku, t: …フラれたくなかったから。100になるまで、待ってた, sub: 100になるまで、待ってた, yomi: フラれたくなかったから。ひゃくになるまで、まってた, e: shy, saku: shy lookaway, cam: close saku headroom, bgm: kyun}
 - {s: hina, t: …ずるい, yomi: ずるい, e: shy, hina: shy look:saku, cam: close hina headroom}
+- {s: hina, t: 私だけ告白して、朔の気持ちは見えないの、ずるい, yomi: わたしだけこくはくして、さくのきもちはみえないの、ずるい, e: sad, hina: sad lookdown, cam: close hina headroom}
 - {s: saku, t: じゃ、次は俺の番, yomi: じゃ、つぎはおれのばん, e: shy, saku: shy look:hina, cam: at 0 1.45 3.0 0 1.3 -0.6, sfx: [magic@0.5], fx: [{holo: saku, text: '好き 100％', color: '#ff8fb1', size: 60, at: 0.5, keep: true, id: k}]}
+- {s: hina, t: …え、朔にも、数字…？, yomi: え、さくにも、すうじ？, e: surprise, hina: surprise look:saku, cam: close hina headroom, sfx: [boing_up]}
 - {s: saku, t: 好きです。…中1の春から, yomi: すきです。ちゅういちのはるから, hl: [好きです], e: shy, saku: shy holdhand look:hina, hina: smilecry holdhandL look:saku, pos: {hina: [-0.22, -0.6], saku: [0.24, -0.6]}, cam: at 0 1.45 3.0 0 1.3 -0.6, sfx: [chime], fx: [{holo: saku, count: [100, 300], prefix: '好き ', suffix: '％', cdur: 1.2, color: '#ff4d88', size: 60, keep: true, id: k}]}
-- {d: 1.8, cam: at 0 1.45 3.0 0 1.3 -0.6, sfx: [kira, heartbeat@0.7], fx: [{particles: hearts, area: 2.2, hgt: 2.6, n: 10, keep: true}], memo: ふたりの好きが並んで、キュンのまま終わる}
+- {s: hina, t: 中1って…私より先じゃん, yomi: ちゅういちって、わたしよりさきじゃん, e: smilecry, hina: smilecry look:saku, cam: close hina headroom}
+- {s: saku, t: だから、3年も待ったんだよ, yomi: だから、さんねんもまったんだよ, e: shy, saku: shy look:hina, cam: close saku headroom}
+- {s: hina, t: …次の駅、降りなくていいよね, yomi: つぎのえき、おりなくていいよね, e: shy, hina: shy look:saku, cam: at 0 1.45 3.0 0 1.3 -0.6, sfx: [train]}
+- {s: saku, t: 3つ先まで、ずっと一緒, yomi: みっつさきまで、ずっといっしょ, e: smile, saku: smile look:hina, cam: at 0 1.45 3.0 0 1.3 -0.6}
+- {d: 2.0, cam: at 0 1.45 3.0 0 1.3 -0.6, sfx: [kira, heartbeat@0.7], fx: [{particles: hearts, area: 2.2, hgt: 2.6, n: 10, keep: true}, {caption: 「好き100％」完結, color: '#d81b60'}], memo: ふたりの好きが並んで、キュンのまま終わる}
 tail: 0.4

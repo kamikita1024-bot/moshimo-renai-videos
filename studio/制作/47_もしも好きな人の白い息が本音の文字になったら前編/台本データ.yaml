@@ -12,14 +12,30 @@ beats:
 - {s: koharu, t: …え。蒼真の息に、『帰したくない』って出た, sub: …え。蒼真の息に「帰したくない」って出た, yomi: え。そうまのいきに、かえしたくないって、でた, red: true, pre: 0.2, e: surprise, koharu: surprise point look:souma face:25, souma: normal idle look:none face:-15, cam: at 0 1.55 3.9 0 1.3 0.5, bgm: kyun, sfx: [float@0.1], fx: [{particles: snow, area: 8, hgt: 5, n: 160, keep: true}, {words: , who: souma, above: true, text: '帰したくない', size: 70, color: '#ffffff', glow: '#bfe9ff', dur: 2.4}, {caption: 寒い日だけ、彼の白い息が本音の文字になる, at: 2.4, dur: 3.6}], memo: 冒頭0秒。彼の白い息が本音の文字になり、心春が読み上げる}
 - {s: souma, t: …さむっ。そろそろ帰るか, yomi: さむっ。そろそろかえるか, e: normal, souma: normal idle look:koharu, cam: at -0.45 1.6 2.75 0.45 1.5 0.5, sfx: [wind@0.2], fx: [{caption: 寒い日だけ、彼の白い息が本音の文字になる}]}
 - {s: koharu, t: …言ってることと、息が逆なんだけど, yomi: いってることと、いきが、ぎゃくなんだけど, e: shy, koharu: shy look:cam, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5, memo: 視聴者にだけ言う}
+- {s: koharu, t: 蒼真は、家がとなりの幼なじみ, yomi: そうまは、いえがとなりの、おさななじみ, e: smile, koharu: smile look:cam, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5}
+- {s: koharu, t: 口はぶっきらぼうなのに、冬になると、本音がだだもれ, yomi: くちはぶっきらぼうなのに、ふゆになると、ほんねが、だだもれ, hl: [本音がだだもれ], e: shy, koharu: shy look:cam, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5, sfx: [kira]}
 - {s: koharu, t: ねえ。冬休み、楽しかった？, yomi: ねえ。ふゆやすみ、たのしかった？, e: smile, koharu: smile tilt look:souma, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5}
-- {s: souma, t: べつに。ふつう, e: normal, souma: normal lookaway, cam: at -0.45 1.6 2.75 0.45 1.5 0.5, sfx: [kira@0.5], fx: [{words: , who: souma, above: true, text: '毎日会えて楽しかった', size: 60, color: '#ffffff', glow: '#ffc1d6', at: 0.4, dur: 2.2}]}
+- {s: souma, t: べつに。ふつう, e: normal, souma: normal lookaway, cam: at -0.45 1.6 2.75 0.45 1.5 0.5, sfx: [kira@0.5], fx: [{words: , who: souma, above: true, text: '毎日会えて楽しかった', size: 62, color: '#ffffff', glow: '#ffc1d6', at: 0.4, dur: 2.2}]}
 - {s: koharu, t: …ちょっと待って。にやけちゃう, yomi: ちょっとまって。にやけちゃう, e: shy, koharu: shy idle look:cam, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5, sfx: [heartbeat]}
-- {s: souma, t: …なに笑ってんだよ, yomi: なにわらってんだよ, e: shy, souma: shy idle look:koharu, cam: at -0.45 1.6 2.75 0.45 1.5 0.5, fx: [{words: , who: souma, above: true, text: 'その顔、反則', size: 64, color: '#ffffff', glow: '#ffc1d6', at: 0.4, dur: 2.0}]}
+- {s: souma, t: …なに笑ってんだよ, yomi: なにわらってんだよ, e: shy, souma: shy idle look:koharu, cam: at -0.45 1.6 2.75 0.45 1.5 0.5, fx: [{words: , who: souma, above: true, text: 'その顔、反則', size: 62, color: '#ffffff', glow: '#ffc1d6', at: 0.4, dur: 2.0}]}
+- {s: souma, t: …てか、マフラーずれてる。ほら, yomi: てか、マフラーずれてる。ほら, e: normal, souma: normal reach look:koharu, cam: at -0.45 1.6 2.75 0.45 1.5 0.5, fx: [{words: , who: souma, above: true, text: '近い、かわいい', size: 62, color: '#ffffff', glow: '#ffc1d6', at: 0.6, dur: 2.0}]}
+- {s: koharu, t: …近いし、息がうるさいし。ずるい, yomi: ちかいし、いきがうるさいし。ずるい, e: shy, koharu: shy lookdown look:cam, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5, sfx: [heartbeat]}
+- {s: koharu, t: さむ…手袋、忘れてきちゃった, yomi: さむ。てぶくろ、わすれてきちゃった, e: normal, koharu: normal idle look:souma, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5, sfx: [wind]}
+- {s: souma, t: …ばーか。ポケットにでも入れとけ, yomi: ばーか。ポケットにでもいれとけ, e: normal, souma: normal arms look:koharu, cam: at -0.45 1.6 2.75 0.45 1.5 0.5, fx: [{words: , who: souma, above: true, text: '手、つなげばいいのに', size: 62, color: '#ffffff', glow: '#ffc1d6', at: 0.4, dur: 2.2}]}
+- {s: koharu, t: …息のほうが、ぜったい優しい, yomi: いきのほうが、ぜったいやさしい, e: smile, koharu: smile look:cam, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5, bgm: kyun}
+- {s: koharu, t: ねえ。私といて、楽しい？, yomi: ねえ。わたしといて、たのしい？, e: shy, koharu: shy tilt look:souma, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5}
+- {s: souma, t: …まあ、まあまあ, yomi: まあ、まあまあ, e: shy, souma: shy lookaway, cam: at -0.45 1.6 2.75 0.45 1.5 0.5, sfx: [kira@0.5], fx: [{words: , who: souma, above: true, text: 'いちばん楽しい', size: 62, color: '#ffffff', glow: '#ffc1d6', at: 0.4, dur: 2.0}]}
+- {s: koharu, t: …息、正直すぎでしょ, yomi: いき、しょうじきすぎでしょ, e: smile, koharu: smile look:cam, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5}
 - {s: koharu, t: じゃあさ、3学期も一緒に帰ろ？, yomi: じゃあさ、さんがっきも、いっしょにかえろ？, hl: [3学期], e: smile, koharu: smile talk look:souma, cam: at 0 1.55 3.9 0 1.3 0.5}
 - {s: souma, t: …あー。うん, e: normal, souma: normal idle look:none face:-30, cam: at -0.45 1.6 2.75 0.45 1.5 0.5, bgm: stop, sfx: [stinger@0.5], fx: [{words: , who: souma, above: true, text: '3学期から、もういない', size: 62, color: '#cfe8ff', glow: '#7fa8ff', at: 0.4, keep: true}], gap: 1.1, memo: 息だけが、とんでもない本音。読めるように間を取る}
 - {s: koharu, t: …え。『もういない』って、なに, sub: もういないって…なに？, yomi: え。もういないって、なに, e: fear, koharu: fear backstep look:souma, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5, bgm: sad, sfx: [heartbeat], fx: [{stop: words}]}
 - {s: koharu, t: 蒼真…どっか行っちゃうの？, yomi: そうま、どっかいっちゃうの？, e: sad, koharu: sad look:souma, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5}
+- {s: souma, t: …なんでもねーよ。寒いから、早く帰ろうぜ, yomi: なんでもねーよ。さむいから、はやくかえろうぜ, e: normal, souma: normal lookaway look:none, cam: at -0.45 1.6 2.75 0.45 1.5 0.5, fx: [{words: , who: souma, above: true, text: '最後に、ちゃんと言わなきゃ', size: 62, color: '#cfe8ff', glow: '#7fa8ff', at: 0.6, dur: 2.4}]}
+- {s: koharu, t: …最後って、なに。こわいんだけど, yomi: さいごって、なに。こわいんだけど, hl: [最後], e: fear, koharu: fear look:cam, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5, sfx: [heartbeat]}
+- {s: souma, t: …心春はさ。俺がいなくなったら、さみしい？, yomi: こはるはさ。おれがいなくなったら、さみしい？, e: sad, souma: sad idle look:koharu, cam: at -0.45 1.6 2.75 0.45 1.5 0.5}
+- {s: koharu, t: …さみしいに、決まってるじゃん, yomi: さみしいに、きまってるじゃん, e: cry, koharu: cry look:souma, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5}
+- {s: koharu, t: 小さいころから、ずっと一緒だったじゃん, yomi: ちいさいころから、ずっといっしょだったじゃん, e: sad, koharu: sad look:souma, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5, fx: [{tint: sepia, dur: 3.0}]}
+- {s: koharu, t: お母さんたち、なんにも言ってなかったよ…？, yomi: おかあさんたち、なんにもいってなかったよ？, e: sad, koharu: sad look:souma, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5}
 - {s: koharu, t: 引っ越すとか…？, yomi: ひっこすとか？, e: cry, koharu: cry look:souma, cam: at 0.45 1.5 2.65 -0.45 1.33 0.5}
 - {s: souma, t: …今は、言えない, yomi: いまは、いえない, e: sad, souma: sad idle look:koharu face:-20, cam: at -0.4 1.6 2.6 0.45 1.52 0.5, bgm: tense, sfx: [thump@0.9], fx: [{words: , who: souma, above: true, text: '言ったら、もう戻れない', size: 62, color: '#cfe8ff', glow: '#7fa8ff', at: 0.2, keep: true}], gap: 1.1, memo: 最悪に見える本音で切る}
 - {d: 1.8, cam: at 0 1.55 3.9 0 1.3 0.5 shake, koharu: cry look:souma, sfx: [heartbeat@0.2], fx: [{stop: words}, {card: つづく, color: '#d81b60', at: 0.2, dur: 1.5}], memo: 本音の文字と、泣きそうな心春で切る}

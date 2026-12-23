@@ -12,13 +12,28 @@ beats:
 - {s: sara, t: …『彼女、別れ、切り出し方』？, sub: …「彼女 別れ 切り出し方」？, yomi: かのじょ、わかれ、きりだしかた？, red: true, pre: 0.2, e: surprise, sara: surprise look:minato face:20, minato: normal phone prop:phone look:none face:-20, cam: close minato headroom, bgm: tense, sfx: [thump], fx: [{holo: minato, text: '検索：彼女 別れ… 切り出し方', color: '#7fdcff', size: 54, keep: true, id: k}], memo: 冒頭1秒。スマホを見る彼の頭の上に検索ワード}
 - {s: minato, t: …ん？なに、じっと見て, yomi: ん？なに、じっとみて, e: normal, minato: normal phone look:sara, cam: close minato headroom, fx: [{caption: 彼のスマホの検索が、頭の上に見える}]}
 - {s: sara, t: …べつに。なんでもない, e: sad, sara: sad lookdown, cam: close sara headroom}
-- {d: 1.0, minato: normal phone look:none, cam: close minato headroom, sfx: [pop@0.3], fx: [{holo: minato, text: '検索：別れ話 年内に言うべき？', color: '#7fdcff', size: 54, at: 0.3, keep: true, id: k}], memo: 次の検索が出る}
+- {d: 0.8, cam: at 0 1.5 4.6 0 1.25 0.3, minato: normal phone look:none, sara: sad lookdown, fx: [{stop: holo}], memo: 間}
+- {s: sara, t: 今日は、年末の公園デート, yomi: きょうは、ねんまつのこうえんデート, e: sad, sara: sad look:cam, cam: close sara headroom, bgm: sad, memo: 視聴者に状況を話す}
+- {s: sara, t: 付き合って1年。クリスマスも、すっごく楽しかったのに, yomi: つきあっていちねん。クリスマスも、すっごくたのしかったのに, e: sad, sara: sad look:cam, cam: close sara headroom, fx: [{tint: warm, dur: 2.6}, {particles: snow, dur: 2.6}]}
+- {s: sara, t: なんで急に、こんな検索…, yomi: なんできゅうに、こんなけんさく, e: confused, sara: confused tilt look:cam, cam: close sara headroom}
+- {s: minato, t: 紗良、寒くない？手、冷たそう, yomi: さら、さむくない？て、つめたそう, e: smile, minato: smile prop:none look:sara, cam: close minato headroom, bgm: warm, sfx: [pop@0.4], fx: [{holo: minato, text: '検索：彼女 手が冷たい あたためる', color: '#ffd166', size: 54, at: 0.4, keep: true, id: k}]}
+- {s: sara, t: …え、やさしい。やっぱり気のせい？, yomi: え、やさしい。やっぱりきのせい？, e: shy, sara: shy look:cam, cam: close sara headroom, sfx: [kira]}
+- {d: 1.0, minato: normal phone prop:phone look:none, cam: close minato headroom, bgm: tense, sfx: [pop@0.3], fx: [{holo: minato, text: '検索：別れ話 年内に言うべき？', color: '#7fdcff', size: 54, at: 0.3, keep: true, id: k}], memo: 次の検索が出る}
 - {s: sara, t: 年内って…あと5日しかないじゃん, yomi: ねんないって、あといつかしかないじゃん, hl: [あと5日], e: fear, sara: fear look:cam, cam: at 0 1.5 4.6 0 1.25 0.3, sfx: [heartbeat], memo: 視聴者にだけ言う}
-- {s: sara, t: おとといのクリスマス、あんなに楽しかったのに…, yomi: おとといのクリスマス、あんなにたのしかったのに, e: sad, sara: sad lookdown, cam: at 0 1.5 4.6 0 1.25 0.3, bgm: sad}
+- {s: sara, t: …ねえ、お正月って、どうする？, yomi: ねえ、おしょうがつって、どうする？, e: normal, sara: normal talk look:minato, cam: close sara headroom, memo: さぐりを入れる}
+- {s: minato, t: あ、お正月…。それは、その…, yomi: あ、おしょうがつ。それは、その, e: shy, minato: shy lookaway, cam: close minato headroom, sfx: [boing_down@0.5], fx: [{holo: minato, text: '検索：いきなり言ったら 引かれる？', color: '#7fdcff', size: 54, at: 0.5, keep: true, id: k}]}
+- {s: sara, t: 引かれるって何！？こわいんだけど, yomi: ひかれるってなに！？こわいんだけど, hl: [引かれる], e: fear, sara: fear look:cam, cam: close sara headroom, sfx: [bonk]}
+- {s: minato, t: いや、なんでもない。…ちょっと、待ってて, yomi: いや、なんでもない。ちょっと、まってて, e: normal, minato: normal phone look:none, cam: two sara minato}
+- {d: 1.0, cam: close minato headroom, sfx: [tick, tick@0.5], fx: [{holo: minato, text: '検索：大事な話 どこで言う 公園', color: '#7fdcff', size: 54, keep: true, id: k}], memo: 場所まで調べている}
+- {s: sara, t: 場所まで調べてる…本気なんだ, yomi: ばしょまでしらべてる。ほんきなんだ, e: sad, sara: sad lookdown, cam: close sara headroom, bgm: sad}
+- {s: sara, t: おとといのクリスマス、あんなに笑ってたのに…, yomi: おとといのクリスマス、あんなにわらってたのに, e: cry, sara: cry look:cam, cam: at 0 1.5 4.6 0 1.25 0.3}
 - {s: sara, t: ねえ、湊。…私に、なんか隠してない？, yomi: ねえ、みなと。わたしに、なんかかくしてない？, e: sad, sara: sad talk look:minato, cam: at 0 1.5 4.6 0 1.25 0.3}
 - {s: minato, t: え。…べ、別に？, yomi: え。べ、べつに？, e: shy, minato: shy phone lookaway, cam: close minato headroom, sfx: [boing_down@0.6], fx: [{holo: minato, text: '検索：彼女 勘づいた 対処法', color: '#7fdcff', size: 54, at: 0.6, keep: true, id: k}]}
-- {s: sara, t: …『勘づいた』って出てるし, sub: …「勘づいた」って出てるし, yomi: かんづいたって、でてるし, e: cry, sara: cry look:cam, cam: close sara headroom, bgm: sad}
-- {s: minato, t: …あのさ、紗良, yomi: あのさ、さら, e: normal, minato: normal prop:none look:sara, cam: close minato headroom, bgm: stop}
+- {s: sara, t: …『勘づいた』って出てるし, sub: …「勘づいた」って出てるし, yomi: かんづいたって、でてるし, e: cry, sara: cry look:cam, cam: close sara headroom}
+- {s: sara, t: …いいよ。言いたいことあるなら、今言って, yomi: いいよ。いいたいことあるなら、いまいって, e: sad, sara: sad look:minato, cam: close sara headroom, memo: 強がる}
+- {s: minato, t: …今は、まだ。ちゃんと準備してから言いたい, yomi: いまは、まだ。ちゃんとじゅんびしてからいいたい, e: normal, minato: normal prop:none look:sara, cam: close minato headroom, bgm: stop}
+- {s: sara, t: 準備って…別れる準備？, yomi: じゅんびって、わかれるじゅんび？, hl: [準備], e: cry, sara: cry look:minato, cam: close sara headroom, sfx: [heartbeat]}
+- {s: minato, t: …あのさ、紗良, yomi: あのさ、さら, e: normal, minato: normal look:sara, cam: close minato headroom}
 - {s: minato, t: 年内に、ちゃんと言いたいことがある, yomi: ねんないに、ちゃんといいたいことがある, hl: [言いたいこと], e: normal, minato: normal talk look:sara, cam: slow minato headroom, bgm: tense}
 - {d: 1.4, cam: zoom minato headroom, minato: normal look:sara, sfx: [glitch, stinger@0.3], fx: [{holo: minato, text: '検索：彼女 泣かせたら どうする', color: '#ff5c7a', size: 54, keep: true, id: k}, {glitch: {i: 0.8}, dur: 0.4}], memo: 最悪に見える検索}
 - {d: 1.3, cam: close sara headroom, sara: fear backstep look:minato, sfx: [heartbeat], fx: [{stop: holo}, {card: つづく, color: '#d81b60', y: 520, dur: 1.3}], memo: 紗良の顔で切る}

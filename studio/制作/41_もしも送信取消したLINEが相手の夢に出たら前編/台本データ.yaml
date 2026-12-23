@@ -12,11 +12,27 @@ beats:
 - {s: yuzuha, t: …ゆうべの夢、『柚葉に告白された』！？, sub: …夢で、柚葉に告白された！？, yomi: ゆうべのゆめ、ユズハに、こくはくされた！？, red: true, pre: 0.2, e: surprise, yuzuha: surprise point look:asahi face:25, asahi: normal idle look:none face:-10, cam: at 0 1.5 1.3 0 1.25 -1.5, bgm: comedy, sfx: [boing_up@0.1], fx: [{holo: asahi, text: 'ゆうべの夢：柚葉に告白された', color: '#ffd36b', size: 54, keep: true, id: d}], memo: 冒頭1秒。彼の頭の上に夢の中身が出て、柚葉が読み上げる}
 - {s: asahi, t: ん？…なんか俺、変な夢見てさ, yomi: ん？なんかおれ、へんなゆめみてさ, e: normal, asahi: normal look:yuzuha face:-20, cam: at -0.4 1.6 0.1 0.45 1.52 -1.5, fx: [{caption: 消したLINEが、相手の夢に出る世界}]}
 - {s: yuzuha, t: うそ。夜中に送って、すぐ消したやつ…！, yomi: うそ。よなかにおくって、すぐけしたやつ, hl: [すぐ消した], e: fear, yuzuha: fear look:cam, cam: at 0.4 1.45 0.0 -0.45 1.3 -1.5, sfx: [pop@0.2], fx: [{phone: {kind: chat, header: 朝陽, msgs: [{side: out, text: 'メッセージの送信を取り消しました', at: 0.2}]}, dur: 2.0}]}
+- {s: yuzuha, t: 夜の私、なんであんなに強気なの…, yomi: よるのわたし、なんであんなに、つよきなの, e: shy, yuzuha: shy facepalm look:cam, cam: at 0.4 1.45 0.0 -0.45 1.3 -1.5, memo: 視聴者に}
 - {s: asahi, t: 夢の中のお前、めっちゃ顔赤くてさ, yomi: ゆめのなかのおまえ、めっちゃかお、あかくてさ, e: smile, asahi: smile talk look:yuzuha, cam: at -0.4 1.55 0.0 0.45 1.42 -1.5, sfx: [laugh]}
 - {s: yuzuha, t: ゆ、夢でしょ！私そんなこと言わないし！, yomi: ゆ、ゆめでしょ！わたし、そんなこといわないし！, e: shy, yuzuha: shy flail look:asahi, cam: at 0.4 1.45 0.0 -0.45 1.3 -1.5, sfx: [boing_down]}
+- {s: asahi, t: 『ずっと前から好き。返事はいらない』って, sub: 「ずっと前から好き。返事はいらない」って, yomi: ずっとまえからすき。へんじはいらないって, hl: [ずっと前から好き], e: normal, asahi: normal look:yuzuha, cam: at -0.4 1.55 0.0 0.45 1.42 -1.5, sfx: [pop@0.3]}
+- {s: yuzuha, t: 一字一句、私が打ったのと同じ…！, yomi: いちじいっく、わたしがうったのと、おなじ, e: fear, yuzuha: fear look:cam, cam: at 0.4 1.45 0.0 -0.45 1.3 -1.5 shake, sfx: [bonk], fx: [{phone: {kind: chat, header: 朝陽, msgs: [{side: out, text: 'ずっと前から好き。返事はいらない', at: 0.1}, {side: out, text: 'メッセージの送信を取り消しました', at: 0.9}]}, dur: 2.2}]}
 - {s: asahi, t: しかも、3日連続, yomi: しかも、みっかれんぞく, hl: [3日連続], e: normal, asahi: normal arms look:yuzuha, cam: at -0.4 1.55 0.0 0.45 1.42 -1.5, sfx: [pop@0.3], fx: [{holo: asahi, text: '柚葉に告白される夢：3日連続', color: '#ffd36b', size: 54, at: 0.3, keep: true, id: d}]}
 - {s: yuzuha, t: …3回とも、消しちゃったんだ…, yomi: さんかいとも、けしちゃったんだ, e: shy, yuzuha: shy facepalm look:cam, cam: at 0.4 1.45 0.0 -0.45 1.3 -1.5}
+- {s: asahi, t: お前、夢の中だと、めっちゃ素直なのな, yomi: おまえ、ゆめのなかだと、めっちゃすなおなのな, e: smile, asahi: smile look:yuzuha, cam: at -0.4 1.55 0.0 0.45 1.42 -1.5}
+- {s: yuzuha, t: …現実の私だって、素直だし, yomi: げんじつのわたしだって、すなおだし, e: shy, yuzuha: shy arms lookaway, cam: at 0.4 1.45 0.0 -0.45 1.3 -1.5}
+- {s: asahi, t: さっきから、ぜんぜん目合わないけど？, yomi: さっきから、ぜんぜんめ、あわないけど？, e: smug, asahi: smug tilt look:yuzuha, cam: at -0.4 1.55 0.0 0.45 1.42 -1.5, sfx: [boing_down@0.5]}
+- {s: asahi, t: 1日目は教室で、2日目はこの屋上, yomi: いちにちめは、きょうしつで、ふつかめは、このおくじょう, e: normal, asahi: normal talk look:none, cam: at -0.4 1.55 0.0 0.45 1.42 -1.5}
+- {s: asahi, t: 3日目なんか、お前泣きながら言ってた, yomi: みっかめなんか、おまえ、なきながらいってた, e: confused, asahi: confused tilt look:yuzuha, cam: at -0.4 1.55 0.0 0.45 1.42 -1.5}
+- {s: yuzuha, t: …きのう、送るとき泣いてたの、バレてる…, yomi: きのう、おくるとき、ないてたの、バレてる, e: cry, yuzuha: cry look:cam, cam: at 0.4 1.45 0.0 -0.45 1.3 -1.5, bgm: sad}
+- {s: yuzuha, t: ち、ちがうの！それは、あの、夢だから！, yomi: ち、ちがうの！それは、あの、ゆめだから！, e: shy, yuzuha: shy flail look:asahi, cam: at 0.4 1.45 0.0 -0.45 1.3 -1.5, bgm: comedy, sfx: [boing_down]}
+- {s: asahi, t: …ふーん。夢、ね, yomi: ふーん。ゆめ、ね, e: smug, asahi: smug arms look:yuzuha, cam: at -0.4 1.55 0.0 0.45 1.42 -1.5, memo: ときどき鋭い}
+- {s: yuzuha, t: もう二度と、夜中にLINEしない…, yomi: もうにどと、よなかに、ラインしない, e: sad, yuzuha: sad lookdown look:cam, cam: at 0.4 1.45 0.0 -0.45 1.3 -1.5}
+- {s: asahi, t: え、今日は来ないの？…ちょっと楽しみにしてたのに, yomi: え、きょうはこないの？ちょっと、たのしみにしてたのに, hl: [楽しみ], e: shy, asahi: shy lookaway, cam: at -0.4 1.55 0.0 0.45 1.42 -1.5, sfx: [kira]}
+- {s: yuzuha, t: …楽しみって、なに, yomi: たのしみって、なに, e: confused, yuzuha: confused tilt look:asahi, cam: at 0.4 1.45 0.0 -0.45 1.3 -1.5, sfx: [heartbeat]}
+- {s: yuzuha, t: 夢の中の朝陽は、どんな顔してたんだろ…, yomi: ゆめのなかのあさひは、どんなかお、してたんだろ, e: shy, yuzuha: shy look:cam, cam: at 0.4 1.45 0.0 -0.45 1.3 -1.5}
 - {s: asahi, t: なあ。夢の中の俺、なんて返事したと思う？, yomi: なあ。ゆめのなかのおれ、なんてへんじしたとおもう？, hl: [返事], e: shy, asahi: shy idle look:yuzuha, cam: at -0.4 1.55 0.0 0.45 1.42 -1.5, bgm: stop, sfx: [heartbeat]}
+- {s: yuzuha, t: …べ、別に聞きたくないし, yomi: べ、べつに、ききたくないし, e: shy, yuzuha: shy arms lookaway, cam: at 0.4 1.45 0.0 -0.45 1.3 -1.5}
 - {s: yuzuha, t: …な、なんて言ったの, yomi: な、なんていったの, e: shy, yuzuha: shy idle look:asahi, cam: at 0.3 1.45 -0.4 -0.45 1.35 -1.5, bgm: kyun}
 - {s: asahi, t: …毎回、同じこと言った, yomi: まいかい、おなじこと、いった, red: true, gap: 0.3, e: shy, asahi: shy idle look:yuzuha, cam: at -0.4 1.6 0.05 0.45 1.52 -1.5, bgm: tense, sfx: [stinger@0.1]}
 - {d: 1.5, yuzuha: surprise idle look:asahi, cam: at 0.3 1.45 -0.45 -0.45 1.45 -1.5 shake, sfx: [heartbeat@0.2], fx: [{stop: holo}, {card: つづく, color: '#d81b60', dur: 1.4}], memo: 柚葉の顔で切る}

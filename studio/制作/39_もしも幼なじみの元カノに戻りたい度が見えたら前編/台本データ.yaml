@@ -11,13 +11,30 @@ chars:
 beats:
 - {s: saki, t: …『元カノに戻りたい』、98％！？, sub: …「元カノに戻りたい」98％！？, yomi: もとカノにもどりたい、きゅうじゅうはちパーセント！？, red: true, pre: 0.2, e: surprise, saki: surprise point look:itsuki face:30, itsuki: normal idle look:none face:-15, cam: at 0 1.55 2.6 0 1.25 -0.8, bgm: tense, sfx: [boing_down@0.1], fx: [{holo: itsuki, text: '元カノに戻りたい：98％', color: '#ff9ec2', size: 58, keep: true, id: m}], memo: 冒頭1秒。幼なじみの頭の上に％が出て、紗季が読み上げる}
 - {s: itsuki, t: ん？…なに指さしてんの, yomi: ん？なに、ゆびさしてんの, e: normal, itsuki: normal look:saki face:-5, saki: surprise idle, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, fx: [{caption: 幼なじみの本音が、頭の上に％で見える}]}
-- {s: saki, t: 樹の元カノって、誰…？そんなの聞いたことない, yomi: いつきのもとカノって、だれ？そんなの、きいたことない, e: jealous, saki: jealous arms look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: saki, t: な、なんでもない！, yomi: な、なんでもない！, e: surprise, saki: surprise arms look:itsuki, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, sfx: [bonk]}
+- {s: saki, t: 冬休みで、半年ぶりに地元に帰ってきた, yomi: ふゆやすみで、はんとしぶりに、じもとにかえってきた, e: normal, saki: normal look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, bgm: sad, fx: [{stop: holo}], memo: 視聴者に状況}
+- {s: saki, t: 樹は、家がとなりの幼なじみ。ただ、それだけ, yomi: いつきは、いえがとなりの、おさななじみ。ただ、それだけ, hl: [幼なじみ], e: normal, saki: normal look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: saki, t: …なのに。樹の元カノって、誰？そんなの聞いたことない, yomi: なのに。いつきのもとカノって、だれ？そんなの、きいたことない, e: jealous, saki: jealous arms look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, bgm: tense}
+- {s: saki, t: ねえ樹。…大学で、彼女とかできた？, yomi: ねえいつき。だいがくで、かのじょとか、できた？, e: normal, saki: normal talk look:itsuki face:40, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, memo: さぐりを入れる}
+- {s: itsuki, t: いや？できてないけど, yomi: いや？できてないけど, e: normal, itsuki: normal look:saki, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8, sfx: [pop@0.4], fx: [{holo: itsuki, text: '元カノに戻りたい：98％', color: '#ff9ec2', size: 58, at: 0.4, keep: true, id: m}]}
+- {s: saki, t: じゃあ、高校のとき？…美術部の、あの子？, yomi: じゃあ、こうこうのとき？びじゅつぶの、あのこ？, e: jealous, saki: jealous tilt look:itsuki, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: itsuki, t: ちがう。もっと前, yomi: ちがう。もっとまえ, e: smile, itsuki: smile lookaway, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8, sfx: [boing_down@0.3]}
+- {s: saki, t: 中学…？え、私の知らない子？, yomi: ちゅうがく？え、わたしのしらないこ？, e: confused, saki: confused tilt look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: itsuki, t: …いや。紗季もよく知ってる, yomi: いや。さきも、よくしってる, hl: [よく知ってる], e: shy, itsuki: shy look:saki, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8, sfx: [heartbeat]}
+- {s: saki, t: 私が知ってる子…？だれ、だれ…！, yomi: わたしがしってるこ？だれ、だれ！, e: fear, saki: fear flail look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8 shake, sfx: [tick, tick@0.4]}
 - {s: saki, t: …ねえ。元カノのこと、まだ好きなの？, yomi: ねえ。もとカノのこと、まだすきなの？, e: jealous, saki: jealous talk look:itsuki face:40, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
 - {s: itsuki, t: …まあ。ずっと忘れらんない, yomi: まあ。ずっと、わすれらんない, e: shy, itsuki: shy lookaway, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8, sfx: [boing_up@0.5], fx: [{holo: itsuki, count: [98, 99], prefix: '元カノに戻りたい：', suffix: '％', cdur: 0.4, at: 0.5, color: '#ff9ec2', size: 58, keep: true, id: m}]}
-- {s: saki, t: …なんで私、こんなに苦しいんだろ, yomi: なんでわたし、こんなにくるしいんだろ, e: sad, saki: sad idle look:cam, cam: at 0.3 1.5 1.1 -0.42 1.38 -0.8, bgm: sad, memo: 自分の気持ちに気づく}
+- {s: saki, t: …99％。なんで私、こんなに苦しいんだろ, yomi: きゅうじゅうきゅうパーセント。なんでわたし、こんなにくるしいんだろ, e: sad, saki: sad idle look:cam, cam: at 0.3 1.5 1.1 -0.42 1.38 -0.8, bgm: sad, memo: 自分の気持ちに気づく}
+- {s: saki, t: …どんな子、なの, yomi: どんなこ、なの, e: sad, saki: sad lookdown, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
 - {s: itsuki, t: 泣き虫で、すぐ怒って。…でも、笑うとかわいい, yomi: なきむしで、すぐおこって。でも、わらうとかわいい, hl: [笑うとかわいい], e: smile, itsuki: smile look:none face:-10, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8}
-- {s: saki, t: …やめて。聞きたくない, yomi: やめて。ききたくない, e: cry, saki: cry wipe look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: itsuki, t: あと、マフラーいっつも赤いの巻いてる, yomi: あと、マフラー、いっつもあかいの、まいてる, e: smile, itsuki: smile look:none, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8, memo: ヒント（紗季のマフラーは赤）}
+- {s: saki, t: …やめて。もう聞きたくない, yomi: やめて。もう、ききたくない, e: cry, saki: cry wipe look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, memo: 自分のマフラーに気づかない}
+- {s: saki, t: ずっととなりにいたの、私なのに…, yomi: ずっととなりにいたの、わたしなのに, e: cry, saki: cry lookdown, cam: at 0.3 1.5 1.1 -0.42 1.38 -0.8}
+- {s: itsuki, t: …紗季？泣いてんの？, yomi: さき？ないてんの？, e: confused, itsuki: confused look:saki, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8}
+- {s: saki, t: 泣いてない！寒いだけ！, yomi: ないてない！さむいだけ！, e: angry, saki: angry arms look:itsuki, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, sfx: [bonk]}
+- {s: itsuki, t: …そういうとこ、ほんと変わんないな, yomi: そういうとこ、ほんと、かわんないな, e: smile, itsuki: smile look:saki, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8, sfx: [pop@0.4], fx: [{holo: itsuki, text: '元カノに戻りたい：99％', color: '#ff9ec2', size: 58, keep: true, id: m}]}
 - {s: itsuki, t: 今日さ。その子に、ちゃんと言おうと思って, yomi: きょうさ。そのこに、ちゃんと、いおうとおもって, e: normal, itsuki: normal look:saki face:-5, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8, bgm: stop, sfx: [heartbeat]}
+- {s: saki, t: …今日？今から、会いに行くの？, yomi: きょう？いまから、あいにいくの？, e: sad, saki: sad look:itsuki, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
 - {s: itsuki, t: 俺、元カノとやり直したい, yomi: おれ、もとカノと、やりなおしたい, red: true, gap: 0.3, e: shy, itsuki: shy look:saki, cam: at -0.3 1.55 0.75 0.42 1.47 -0.8 shake, bgm: tense, sfx: [stinger@0.1], fx: [{holo: itsuki, count: [99, 100], prefix: '元カノに戻りたい：', suffix: '％', cdur: 0.3, at: 0.2, color: '#ff4d6d', size: 62, keep: true, id: m}]}
 - {d: 1.5, saki: cry idle look:itsuki, cam: at 0.35 1.5 0.95 -0.42 1.5 -0.8 shake, sfx: [glitch@0.2], fx: [{glitch: {i: 0.5}, at: 0.2, dur: 0.3}, {stop: holo}, {card: つづく, color: '#d81b60', dur: 1.4}], memo: 紗季の泣き顔で切る}
 tail: 0.1
