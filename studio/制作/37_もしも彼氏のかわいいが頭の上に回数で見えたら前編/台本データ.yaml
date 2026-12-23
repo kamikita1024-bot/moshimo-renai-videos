@@ -11,13 +11,31 @@ chars:
 beats:
 - {s: riko, t: …今日の『かわいい』、0回！？, sub: …今日の「かわいい」、0回！？, yomi: きょうの、かわいい、ぜろかい！？, red: true, pre: 0.2, e: surprise, riko: surprise sit face:90, hayato: normal sit prop:cup face:-90 look:riko, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, bgm: comedy, sfx: [boing_down@0.1], fx: [{holo: hayato, text: '今日のかわいい：0回', color: '#ffb3c7', size: 56, keep: true, id: k}], memo: 冒頭1秒。彼の頭の上にカウンター}
 - {s: hayato, t: ん？…どした, yomi: ん？どした, e: normal, hayato: normal sit, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3}
+- {s: riko, t: …う、ううん。なんでもない, yomi: う、ううん。なんでもない, e: confused, riko: confused sit look:hayato, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3}
 - {s: riko, t: 彼が私を『かわいい』って思った回数が、見えるんだけど…, sub: 彼が私を「かわいい」って思った回数が見える…, yomi: かれがわたしを、かわいいっておもったかいすうが、みえるんだけど, hl: [回数], e: confused, riko: confused sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3}
 - {s: riko, t: 髪も巻いたし、新しいニットなのに…, yomi: かみもまいたし、あたらしいニットなのに, e: sad, riko: sad sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3}
+- {s: riko, t: 朝から2時間かけたのに、0回って何！？, yomi: あさからにじかんかけたのに、ぜろかいってなに！？, hl: [2時間], e: angry, riko: angry sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, sfx: [bonk]}
+- {s: riko, t: …よし。作戦その1, yomi: よし。さくせん、そのいち, e: smug, riko: smug sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, sfx: [pop], fx: [{card: 作戦1, color: '#ff6fa3', y: 480, dur: 1.2}]}
+- {s: riko, t: 見て、このニット。新しいの, yomi: みて、このニット。あたらしいの, e: shy, riko: shy sittalk look:hayato, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, sfx: [kira]}
+- {s: hayato, t: へー。…あったかそう, yomi: へー。あったかそう, e: normal, hayato: normal sit look:riko, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, sfx: [buzz@0.8], fx: [{holo: hayato, text: '今日のかわいい：0回', color: '#ffb3c7', size: 56, keep: true, id: k}]}
+- {s: riko, t: …感想、それ？, yomi: かんそう、それ？, e: confused, riko: confused sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, sfx: [boing_down]}
+- {s: riko, t: 作戦その2。…見て、ラテアート、ハートだよ。かわいくない？, sub: 作戦2。ラテアート、ハートだよ。かわいくない？, yomi: さくせん、そのに。みて、ラテアート、ハートだよ。かわいくない？, e: smile, riko: smile sittalk look:hayato, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, sfx: [pop], fx: [{card: 作戦2, color: '#ff6fa3', y: 480, dur: 1.2}]}
+- {s: hayato, t: うん、かわいい, yomi: うん、かわいい, e: smile, hayato: smile sit look:none face:-50, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, sfx: [buzz@0.6], fx: [{holo: hayato, text: '今日のかわいい：0回', color: '#ffb3c7', size: 56, keep: true, id: k}]}
+- {s: riko, t: それ、ラテに言ったやつ！カウントされてないし！, yomi: それ、ラテにいったやつ！カウントされてないし！, e: angry, riko: angry sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, sfx: [bonk]}
+- {s: riko, t: 作戦その3。…上目づかい, yomi: さくせん、そのさん。うわめづかい, e: shy, riko: shy sit look:hayato, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, sfx: [pop], fx: [{card: 作戦3, color: '#ff6fa3', y: 480, dur: 1.2}]}
+- {s: hayato, t: …どした？目にゴミ入った？, yomi: どした？めに、ゴミ入った？, e: confused, hayato: confused sit look:riko, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, sfx: [buzz@0.9], fx: [{holo: hayato, text: '今日のかわいい：0回', color: '#ffb3c7', size: 56, keep: true, id: k}]}
+- {s: riko, t: 入ってない！, yomi: はいってない！, e: angry, riko: angry sit look:hayato, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, sfx: [bonk]}
 - {s: riko, t: ねえ。今日の私、どう？, yomi: ねえ。きょうのわたし、どう？, e: shy, riko: shy sittalk look:hayato, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, sfx: [kira]}
 - {s: hayato, t: …ふつうに、いいんじゃね, yomi: ふつうに、いいんじゃね, e: normal, hayato: normal sit look:none face:-50, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, sfx: [buzz@0.9], fx: [{holo: hayato, text: '今日のかわいい：0回', color: '#ffb3c7', size: 56, keep: true, id: k}]}
 - {s: riko, t: …ふつう, red: true, pre: 0.3, e: cry, riko: cry sit look:cam, cam: at 0.45 1.3 0.25 -0.7 1.05 -0.3, sfx: [boing_down]}
+- {s: riko, t: ふつうって…いちばん言われたくないやつ, yomi: ふつうって、いちばんいわれたくないやつ, e: cry, riko: cry sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3}
 - {s: riko, t: …前髪も切ったんだけど。気づいた？, yomi: まえがみもきったんだけど。きづいた？, e: sad, riko: sad sittalk look:hayato face:90, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3}
 - {s: hayato, t: え。…あ、うん。切った切った, yomi: え。あ、うん。きったきった, e: confused, hayato: confused sit look:riko face:-90, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, sfx: [buzz@0.8], fx: [{holo: hayato, text: '今日のかわいい：0回', color: '#ffb3c7', size: 56, keep: true, id: k}]}
+- {s: riko, t: ぜったい今、気づいたでしょ, yomi: ぜったいいま、きづいたでしょ, e: angry, riko: angry sit look:hayato, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3}
+- {s: hayato, t: …気づいてたって, yomi: きづいてたって, e: normal, hayato: normal sit look:none face:-50, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, sfx: [buzz@0.6], fx: [{holo: hayato, text: '今日のかわいい：0回', color: '#ffb3c7', size: 56, keep: true, id: k}], memo: 後編の伏線}
+- {s: riko, t: …しかも、さっきからずっと窓の外ばっか見てるし, yomi: しかも、さっきからずっと、まどのそとばっかみてるし, e: sad, riko: sad sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3}
+- {s: riko, t: ねえ、こっち見てよ, yomi: ねえ、こっちみてよ, e: sad, riko: sad sittalk look:hayato, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3}
+- {s: hayato, t: …いや、今はちょっと、ムリ, yomi: いや、いまはちょっと、ムリ, e: normal, hayato: normal sit look:none face:-50, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, sfx: [buzz@0.6], fx: [{holo: hayato, text: '今日のかわいい：0回', color: '#ffb3c7', size: 56, keep: true, id: k}], memo: 後編の伏線（にやけるから見られない）}
 - {s: riko, t: 付き合って1年で、もう0回なんだ…, yomi: つきあっていちねんで、もうぜろかいなんだ, hl: [0回], e: sad, riko: sad sit look:none face:60, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, bgm: sad}
 - {s: riko, t: …ねえ。私のこと、かわいいって思ったこと、ある？, sub: 私のこと、かわいいって思ったこと、ある？, yomi: ねえ。わたしのこと、かわいいっておもったこと、ある？, e: sad, riko: sad sittalk look:hayato, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, bgm: stop}
 - {d: 0.8, hayato: normal sit look:riko, cam: at -0.7 1.38 0.45 0.7 1.12 -0.3, sfx: [heartbeat], memo: ため}

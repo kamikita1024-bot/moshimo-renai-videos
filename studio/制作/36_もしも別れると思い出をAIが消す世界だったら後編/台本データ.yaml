@@ -11,15 +11,28 @@ chars:
   ai: {name: 窓口AI, sex: F, age: 0, h: 1.0, build: normal, hair: bald, hc: '#ccc', skin: '#eceff1', top: {c: '#eceff1'}, bottom: {t: pants, c: '#eceff1'}, shoes: '#eceff1', persona: ていねいで事務的, rel: 思い出削除センターの受付AI, voice: {base: f, fm: 3.0, r: 0.98, a: 0.6}, pos: [0, -6]}
 beats:
 - {s: chinatsu, t: …あの。…どちらさま、ですか, yomi: あの。どちらさま、ですか, red: true, pre: 0.2, e: confused, ai: hide, chinatsu: confused holdhand look:yuma face:60, yuma: blank holdhandL look:chinatsu face:-60, cam: at 0.05 1.5 0.4 0.05 1.25 -2.7, bgm: stop, sfx: [thump], fx: [{holo: {x: 540, y: 580}, text: 'ふたりの思い出：0件', color: '#7fdcff', size: 58, keep: true, id: a}], memo: 前編ラスト「削除完了」の直後。手はつないだまま}
-- {s: yuma, t: …え。…俺も、わかんない, yomi: え。おれも、わかんない, e: confused, yuma: confused look:chinatsu, cam: at -0.4 1.5 0.3 0.3 1.3 -2.65, bgm: sad, fx: [{caption: '前回：ふたりの思い出は、全部消された', dur: 2.4}]}
-- {s: ai, t: 削除できなかった項目が、1件あります, yomi: さくじょできなかった、こうもくが、いっけんあります, hl: [1件], e: normal, cam: at -1.5 1.7 -1.9 0 1.5 -4.3, sfx: [beep, beep@0.3]}
+- {s: ai, t: お別れ登録をした、ふたり。削除まで30秒、最後に手をつないだまま…, sub: 削除まで30秒。最後に、手をつないだまま…, yomi: おわかれとうろくをした、ふたり。さくじょまで、さんじゅうびょう、さいごにてをつないだまま, e: normal, cam: at 0.05 1.5 0.4 0.05 1.25 -2.7, bgm: sad, fx: [{tint: sepia, dur: 8.0}, {caption: '前回', dur: 8.0}, {holo: {x: 540, y: 580}, count: [5, 0], prefix: '思い出削除まで：', suffix: '秒', cdur: 4.0, color: '#ff5252', size: 60, keep: true, id: a}], memo: 前編のふり返り（セピア）}
+- {s: ai, t: 思い出の削除は、完了しました, yomi: おもいでのさくじょは、かんりょうしました, e: normal, cam: at 0.05 1.5 0.4 0.05 1.25 -2.7, sfx: [whiteout], fx: [{holo: {x: 540, y: 580}, text: '削除完了', color: '#ff5252', size: 64, keep: true, id: a}]}
+- {s: yuma, t: …え。…俺も、君が誰だか、わかんない, yomi: え。おれも、きみがだれだか、わかんない, e: confused, yuma: confused look:chinatsu, cam: at -0.4 1.5 0.3 0.3 1.3 -2.65, fx: [{holo: {x: 540, y: 580}, text: 'ふたりの思い出：0件', color: '#7fdcff', size: 58, keep: true, id: a}]}
+- {s: chinatsu, t: 知らない人と、なんで手、つないでるんだろ, yomi: しらないひとと、なんでて、つないでるんだろ, e: confused, chinatsu: confused lookdown, cam: at 0.45 1.45 0.3 -0.2 1.2 -2.7}
+- {s: yuma, t: …ごめん。離したほうが、いいよね, yomi: ごめん。はなしたほうが、いいよね, e: shy, yuma: shy lookaway, cam: at -0.4 1.5 0.3 0.3 1.3 -2.65}
+- {s: chinatsu, t: …待って。なんか、離したくない, yomi: まって。なんか、はなしたくない, e: confused, chinatsu: confused look:yuma, cam: at 0.45 1.45 0.3 -0.2 1.2 -2.7, sfx: [heartbeat]}
+- {s: ai, t: 削除できなかった項目が、1件あります, yomi: さくじょできなかった、こうもくが、いっけんあります, hl: [1件], e: normal, cam: at -1.5 1.7 -1.9 0 1.5 -4.3, sfx: [beep, beep@0.3], bgm: tense}
+- {s: yuma, t: 1件って…なにが？, yomi: いっけんって、なにが？, e: confused, yuma: confused look:cam, cam: at -0.4 1.5 0.3 0.3 1.3 -2.65}
+- {s: ai, t: 確認します。少々、お待ちください, yomi: かくにんします。しょうしょう、おまちください, e: normal, cam: at -1.5 1.7 -1.9 0 1.5 -4.3, sfx: [tick, tick@0.5, tick@1.0, tick@1.5]}
+- {s: chinatsu, t: …カバンに、知らない鍵が入ってる, yomi: カバンに、しらないかぎが入ってる, e: confused, chinatsu: confused lookdown, cam: at 0.45 1.45 0.3 -0.2 1.2 -2.7, sfx: [click], memo: 合鍵の回収}
+- {s: yuma, t: それ…たぶん、俺の部屋の鍵。なんでか、わかる, yomi: それ、たぶん、おれのへやのかぎ。なんでか、わかる, e: confused, yuma: confused look:chinatsu, cam: at -0.4 1.5 0.3 0.3 1.3 -2.65}
 - {s: chinatsu, t: …なんで私、この手、離せないんだろ, yomi: なんでわたし、このて、はなせないんだろ, e: confused, chinatsu: confused lookdown, cam: at 0.45 1.45 0.3 -0.2 1.2 -2.7}
 - {s: ai, t: 項目名は、『好き』です, sub: 項目名は「好き」です, yomi: こうもくめいは、すき、です, hl: [好き], red: true, e: normal, chinatsu: surprise holdhand look:yuma, yuma: surprise holdhandL look:chinatsu, cam: at 0.05 1.5 0.4 0.05 1.25 -2.7, bgm: warm, sfx: [magic@0.3, kira@0.6], fx: [{holo: {x: 540, y: 580}, text: '削除できない項目：好き', color: '#ff8fb1', size: 60, at: 0.4, keep: true, id: a}, {particles: sparkle, area: 1.4, hgt: 2.2, n: 10, dur: 1.8}], memo: 仕かけの意味がひっくり返る}
 - {s: yuma, t: …思い出は消えたのに、好きだけ残ったの？, yomi: おもいではきえたのに、すきだけのこったの？, e: smilecry, yuma: smilecry look:chinatsu, cam: at -0.4 1.5 0.3 0.3 1.3 -2.65}
+- {s: chinatsu, t: …なんでだろ。今、すっごくペンギンが見たい, yomi: なんでだろ。いま、すっごくペンギンがみたい, e: smilecry, chinatsu: smilecry look:yuma, cam: at 0.45 1.45 0.3 -0.2 1.2 -2.7, memo: 水族館の回収}
+- {s: yuma, t: 俺も。…水族館、行かなきゃって気がする, yomi: おれも。すいぞくかん、いかなきゃってきがする, e: smile, yuma: smile look:chinatsu, cam: at -0.4 1.5 0.3 0.3 1.3 -2.65}
 - {s: chinatsu, t: …ねえ。名前、教えて, yomi: ねえ。なまえ、おしえて, e: smilecry, chinatsu: smilecry look:yuma, cam: at 0.45 1.45 0.3 -0.2 1.2 -2.7}
 - {s: yuma, t: 悠真。…君は？, yomi: ゆうま。きみは？, e: smile, yuma: smile, cam: at -0.4 1.5 0.3 0.3 1.3 -2.65}
 - {s: chinatsu, t: 千夏。…はじめまして、だよね, yomi: ちなつ。はじめまして、だよね, e: smilecry, chinatsu: smilecry, cam: at 0.45 1.45 0.3 -0.2 1.2 -2.7, bgm: kyun}
 - {s: yuma, t: うん。でも、ずっと前から好きだった気がする, yomi: うん。でも、ずっとまえから、すきだったきがする, hl: [好きだった], e: shy, yuma: shy look:chinatsu, cam: at -0.35 1.5 0.0 0.3 1.32 -2.65}
+- {s: yuma, t: 今度は、記念日、ちゃんと大事にする, yomi: こんどは、きねんび、ちゃんとだいじにする, e: shy, yuma: shy look:chinatsu, cam: at -0.4 1.5 0.3 0.3 1.3 -2.65, memo: ケンカの回収}
+- {s: chinatsu, t: …じゃあ、今日を最初の記念日にしよ, yomi: じゃあ、きょうを、さいしょのきねんびにしよ, e: smile, chinatsu: smile look:yuma, cam: at 0.45 1.45 0.3 -0.2 1.2 -2.7}
 - {s: ai, t: お別れ登録を、取り消しますか？, yomi: おわかれとうろくを、とりけしますか？, e: normal, cam: at -1.5 1.7 -1.9 0 1.5 -4.3, sfx: [chime]}
 - {s: chinatsu, t: …はい。ふたりで、最初から, yomi: はい。ふたりで、さいしょから, hl: [最初から], e: smile, chinatsu: smile hug look:yuma, yuma: smile hug look:chinatsu, pos: {chinatsu: [-0.02, -2.7], yuma: [0.25, -2.65]}, cam: at 0.05 1.5 1.3 0.05 1.15 -2.7, sfx: [chime], fx: [{particles: hearts, area: 2.0, hgt: 2.6, n: 12, keep: true}]}
 - {d: 1.6, cam: at 0.05 1.5 1.3 0.05 1.15 -2.7, sfx: [kira], fx: [{caption: 「思い出削除」完結, color: '#d81b60'}], memo: 消せない「好き」で、キュンのまま終わる}

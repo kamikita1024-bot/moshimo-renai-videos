@@ -9,16 +9,32 @@ chars:
   saki: {name: 紗季, sex: F, age: 20, h: 1.57, build: slim, hair: bob, hc: '#3a2618', skin: '#f6d9c7', top: {c: '#c9a27e', len: knee, open: true, in: '#f4ede4'}, bottom: {t: skirt, c: '#3f4656'}, shoes: '#4e342e', socks: '#3f4656', acc: ['scarf #c0504d'], eyes: big, persona: 気が強くて泣き虫。自分の気持ちに気づいていない, rel: 樹とは家がとなりの幼なじみ。帰省中, voice: {base: f, fm: 0.6, r: 1.1}, pos: [-0.42, -0.8]}
   itsuki: {name: 樹, sex: M, age: 20, h: 1.77, build: slim, hair: center, hc: '#22180f', skin: '#eccaae', top: {c: '#2f3b4f', len: knee}, bottom: {t: pants, c: '#2a2a2a'}, shoes: '#eeeeee', acc: ['scarf #d7ccc8'], eyes: tare, persona: おだやかで、一途。肝心なことは遠回しに言う, rel: 紗季の幼なじみ, voice: {base: m, fm: 0.4, r: 1.05}, pos: [0.42, -0.8]}
 beats:
-- {s: itsuki, t: …だから今、その子に言ってる, yomi: だからいま、そのこに、いってる, red: true, pre: 0.2, e: shy, itsuki: shy idle look:saki face:-5, saki: cry idle look:itsuki face:30, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, bgm: stop, sfx: [thump], fx: [{holo: itsuki, text: '元カノに戻りたい：100％', color: '#ff4d6d', size: 62, keep: true, id: m}, {caption: '前回：「元カノとやり直したい」', dur: 2.8}], memo: 前編ラスト「俺、元カノとやり直したい」の続き}
+- {s: itsuki, t: …だから今、その子に言ってる, yomi: だからいま、そのこに、いってる, red: true, pre: 0.2, e: shy, itsuki: shy idle look:saki face:-5, saki: cry idle look:itsuki face:30, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, bgm: stop, sfx: [thump], fx: [{holo: itsuki, text: '元カノに戻りたい：100％', color: '#ff4d6d', size: 62, keep: true, id: m}], memo: 前編ラスト「俺、元カノとやり直したい」の続き}
 - {s: saki, t: …え？, yomi: え？, e: surprise, saki: surprise idle, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {d: 0.6, cam: at 0 1.55 2.6 0 1.25 -0.8, saki: surprise idle look:itsuki, sfx: [whoosh@0.1], fx: [{tint: sepia, keep: true, id: r}, {caption: '前回', keep: true, id: r}, {holo: itsuki, text: '元カノに戻りたい：98％', color: '#ff9ec2', size: 58, keep: true, id: m}], memo: ここから前編の軽いふり返り（セピア）}
+- {s: saki, t: 幼なじみの頭の上に、『元カノに戻りたい』98％, sub: 幼なじみの頭の上に「元カノに戻りたい：98％」, yomi: おさななじみのあたまのうえに、もとカノにもどりたい、きゅうじゅうはちパーセント, e: sad, saki: sad look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, bgm: sad}
+- {s: itsuki, t: 泣き虫で、すぐ怒って。でも、笑うとかわいい, yomi: なきむしで、すぐおこって。でも、わらうとかわいい, e: smile, itsuki: smile look:none face:-10, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8}
+- {s: itsuki, t: 俺、元カノとやり直したい, yomi: おれ、もとカノと、やりなおしたい, e: shy, itsuki: shy look:saki, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8, sfx: [stinger@0.1], fx: [{holo: itsuki, text: '元カノに戻りたい：100％', color: '#ff4d6d', size: 62, keep: true, id: m}], memo: ふり返りここまで}
+- {d: 0.5, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, saki: confused idle look:itsuki, sfx: [whoosh@0.1], fx: [{stop: tint}, {stop: caption}], memo: 今にもどる}
+- {s: saki, t: …その子って、ここ、私しかいないじゃん, yomi: そのこって、ここ、わたししかいないじゃん, e: confused, saki: confused tilt look:itsuki, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
 - {s: itsuki, t: 俺の元カノって、紗季だよ, yomi: おれのもとカノって、さきだよ, hl: [紗季], e: shy, itsuki: shy point look:saki, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8, bgm: comedy, sfx: [boing_up]}
 - {s: saki, t: はあ！？付き合ったことないじゃん！, sub: はあ！？付き合ってないじゃん！, yomi: はあ！？つきあったこと、ないじゃん！, red: true, e: angry, saki: angry flail look:itsuki, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8 shake, sfx: [bonk]}
 - {s: itsuki, t: 幼稚園のとき。『樹くんの彼女になってあげる』って, sub: 幼稚園のとき。「樹くんの彼女になってあげる」って, yomi: ようちえんのとき。いつきくんの、かのじょになってあげるって, hl: [幼稚園], e: smile, itsuki: smile talk look:saki, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, sfx: [kira]}
 - {s: itsuki, t: で、次の日『やっぱ別れる』って, sub: 次の日「やっぱ別れる」って, yomi: で、つぎのひ、やっぱわかれるって, e: smile, itsuki: smile shrug look:saki, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, sfx: [boing_down@0.8]}
 - {s: saki, t: …あれカウントしてたの！？, sub: あれ、カウントしてたの！？, yomi: あれ、カウントしてたの！？, e: surprise, saki: surprise facepalm look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, sfx: [laugh]}
+- {s: saki, t: てか、1日だけじゃん！, yomi: てか、いちにちだけじゃん！, e: angry, saki: angry arms look:itsuki, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: itsuki, t: 1日でも、彼女は彼女だろ, yomi: いちにちでも、かのじょは、かのじょだろ, e: smile, itsuki: smile look:saki, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8}
+- {s: saki, t: …じゃあ、『もっと前』とか、『よく知ってる』って, sub: じゃあ「もっと前」とか「よく知ってる」って, yomi: じゃあ、もっとまえとか、よくしってるって, e: confused, saki: confused tilt look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, bgm: warm}
+- {s: saki, t: …赤いマフラーも、私？, yomi: あかいマフラーも、わたし？, hl: [赤いマフラー], e: shy, saki: shy touch look:itsuki, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, sfx: [kira]}
+- {s: itsuki, t: それ、中3のとき、俺があげたやつ, yomi: それ、ちゅうさんのとき、おれがあげたやつ, e: shy, itsuki: shy lookaway, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8}
+- {s: itsuki, t: 毎年巻いて帰ってくるから、期待しちゃうじゃん, yomi: まいとしまいて、かえってくるから、きたいしちゃうじゃん, e: shy, itsuki: shy look:saki, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8, sfx: [heartbeat]}
 - {s: itsuki, t: だから俺、15年ずっとフラれたまんま, yomi: だからおれ、じゅうごねん、ずっとフラれたまんま, hl: [15年], e: shy, itsuki: shy lookaway, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8, bgm: kyun}
 - {s: saki, t: …泣き虫で、すぐ怒るのに？, yomi: なきむしで、すぐおこるのに？, e: shy, saki: shy look:itsuki, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, sfx: [heartbeat]}
 - {s: itsuki, t: 笑うとかわいい、のほうが大事, yomi: わらうとかわいい、のほうが、だいじ, hl: [笑うとかわいい], e: smile, itsuki: smile look:saki, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8}
+- {s: saki, t: …さっき苦しかったの、そういうことか, yomi: さっきくるしかったの、そういうことか, e: shy, saki: shy look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, memo: 自分の気持ちに気づく}
+- {s: itsuki, t: …で。返事は？, yomi: で。へんじは？, e: shy, itsuki: shy look:saki, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8, sfx: [tick, tick@0.4]}
+- {s: saki, t: …今それ聞く？, yomi: いまそれきく？, e: shy, saki: shy arms look:itsuki, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, sfx: [boing_down@0.3]}
+- {s: itsuki, t: 今聞かないと、また1日でフラれそうだし, yomi: いまきかないと、またいちにちで、フラれそうだし, e: smile, itsuki: smile shrug look:saki, cam: at -0.45 1.55 1.35 0.42 1.42 -0.8, sfx: [laugh@0.8]}
 - {s: saki, t: …じゃあ、もう1回。今度は別れてあげない, yomi: じゃあ、もういっかい。こんどは、わかれてあげない, e: smile, saki: smile holdhand look:itsuki, itsuki: smile holdhandL look:saki, pos: {saki: [-0.3, -0.8], itsuki: [0.3, -0.8]}, cam: at 0 1.55 2.6 0 1.25 -0.8, sfx: [chime@0.6], fx: [{holo: itsuki, text: '元カノ→彼女：今日から', color: '#ff6fa3', size: 60, at: 0.6, keep: true, id: m}, {particles: sparkle, who: itsuki, area: 1.0, hgt: 2.0, n: 8, at: 0.6, dur: 1.4}], memo: 頭の上の表示が書きかわる}
 - {d: 1.8, saki: smile holdhand look:cam, itsuki: shy holdhandL look:saki, cam: at 0 1.55 2.6 0 1.25 -0.8, sfx: [heartbeat@0.3], fx: [{particles: hearts, area: 2.0, hgt: 2.4, n: 10, keep: true}], memo: キュンのまま終わる}
 tail: 0.4

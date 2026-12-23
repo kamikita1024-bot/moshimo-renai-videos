@@ -12,9 +12,32 @@ beats:
 - {s: yuzuha, t: …また、冬休み最後の夜。これで100回目, yomi: また、ふゆやすみ、さいごのよる。これで、ひゃっかいめ, hl: [100回目], red: true, pre: 0.3, e: surprise, yuzuha: surprise idle look:cam face:15, takumi: hide, cam: at 0 1.55 2.7 0 1.25 -0.8, bgm: comedy, sfx: [whiteout, glitch@0.2], fx: [{flash: 1, dur: 0.3}, {glitch: {i: 0.8}, dur: 0.4}, {holo: {x: 540, y: 600}, text: 'ループ：100回目', color: '#7fdcff', size: 54, keep: true, id: L}, {caption: 告白するまで、この夜が終わらない, at: 2.4}], memo: 冒頭0秒。白く光って同じ夜に戻ってくる}
 - {s: takumi, t: 柚葉、お待たせ。あったかいの買ってきた, yomi: ゆずは、おまたせ。あったかいの、かってきた, e: smile, takumi: show smile wave prop:cup look:yuzuha face:-20, yuzuha: normal idle look:takumi face:20, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, sfx: [step]}
 - {s: yuzuha, t: 明日には、もう日本にいないのに…, yomi: あしたには、もう、にほんにいないのに, hl: [日本にいない], e: sad, yuzuha: sad look:cam, takumi: smile idle, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, memo: 視聴者にだけ。留学の前の夜}
+- {s: yuzuha, t: 明日の朝、1年の留学に出発する, yomi: あしたのあさ、いちねんの、りゅうがくに、しゅっぱつする, e: sad, yuzuha: sad look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, bgm: sad}
+- {s: yuzuha, t: その前に、好きって言うって決めたのに, yomi: そのまえに、すきっていうって、きめたのに, e: shy, yuzuha: shy look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: yuzuha, t: 言えないまま0時になると、また今夜にもどっちゃう, yomi: いえないまま、れいじになると、また、こんやにもどっちゃう, hl: [また今夜に], e: confused, yuzuha: confused tilt look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, sfx: [tick, tick@0.5]}
+- {s: yuzuha, t: 拓海、好き…, yomi: たくみ、すき, e: shy, yuzuha: shy look:takumi, cam: at 0 1.55 2.7 0 1.25 -0.8, bgm: comedy, fx: [{tint: sepia, keep: true}, {holo: {x: 540, y: 600}, text: 'ループ：12回目', color: '#7fdcff', size: 54, keep: true, id: L}, {card: 12回目, color: '#8d6e63', dur: 1.0}], memo: これまでのループ。回想}
+- {s: takumi, t: あっ！流れ星！, yomi: あっ！ながれぼし！, e: surprise, takumi: surprise point look:none, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, sfx: [boing_up]}
+- {s: yuzuha, t: 拓海、私ね…, yomi: たくみ、わたしね, e: shy, yuzuha: shy look:takumi, cam: at 0 1.55 2.7 0 1.25 -0.8, fx: [{holo: {x: 540, y: 600}, text: 'ループ：57回目', color: '#7fdcff', size: 54, keep: true, id: L}, {card: 57回目, color: '#8d6e63', dur: 1.0}], sfx: [whoosh]}
+- {s: takumi, t: やべ、スマホ落とした！, yomi: やべ、スマホおとした！, e: surprise, takumi: surprise flail look:none, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, sfx: [drop]}
+- {s: yuzuha, t: 好きっ…, yomi: すきっ, e: shy, yuzuha: shy look:takumi, cam: at 0 1.55 2.7 0 1.25 -0.8, fx: [{holo: {x: 540, y: 600}, text: 'ループ：83回目', color: '#7fdcff', size: 54, keep: true, id: L}, {card: 83回目, color: '#8d6e63', dur: 1.0}], sfx: [whoosh]}
+- {s: takumi, t: うわ、ココアこぼれた！, yomi: うわ、ココアこぼれた！, e: surprise, takumi: surprise backstep look:none, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, sfx: [bonk]}
+- {s: yuzuha, t: 拓海！あの…, yomi: たくみ！あの, e: shy, yuzuha: shy look:takumi, cam: at 0 1.55 2.7 0 1.25 -0.8, fx: [{holo: {x: 540, y: 600}, text: 'ループ：91回目', color: '#7fdcff', size: 54, keep: true, id: L}, {card: 91回目, color: '#8d6e63', dur: 1.0}], sfx: [whoosh]}
+- {s: takumi, t: …あ、0時だ, yomi: あ、れいじだ, e: normal, takumi: normal phone prop:phone look:none, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, sfx: [chime]}
+- {d: 0.5, cam: at 0 1.55 2.7 0 1.25 -0.8, takumi: smile idle prop:cup, sfx: [whiteout], fx: [{stop: tint}, {flash: 1, dur: 0.3}, {holo: {x: 540, y: 600}, text: 'ループ：100回目', color: '#7fdcff', size: 54, keep: true, id: L}], memo: 今にもどる}
+- {s: yuzuha, t: …毎回、なにかが起きる, yomi: まいかい、なにかがおきる, e: angry, yuzuha: angry arms look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: yuzuha, t: まるで、わざと邪魔してるみたいに, yomi: まるで、わざとじゃましてるみたいに, hl: [わざと], e: confused, yuzuha: confused tilt look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: takumi, t: どうした？ぼーっとして, yomi: どうした？ぼーっとして, e: normal, takumi: normal tilt look:yuzuha, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8}
+- {s: yuzuha, t: …ううん。ココア、ありがと, yomi: ううん。ココア、ありがと, e: smile, yuzuha: smile look:takumi, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, bgm: warm}
+- {s: yuzuha, t: …100回飲んでも、おいしいけどね, yomi: ひゃっかいのんでも、おいしいけどね, e: smile, yuzuha: smile look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: takumi, t: 明日、何時の飛行機だっけ, yomi: あした、なんじのひこうきだっけ, e: normal, takumi: normal idle look:yuzuha, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8}
+- {s: yuzuha, t: 朝の9時。見送り、来てくれる？, yomi: あさのくじ。みおくり、きてくれる？, e: shy, yuzuha: shy tilt look:takumi, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: takumi, t: …そっか。9時か, yomi: そっか。くじか, e: sad, takumi: sad lookdown prop:none look:none, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, memo: 返事をにごす}
+- {s: yuzuha, t: …来てくれないの？, yomi: きてくれないの？, e: sad, yuzuha: sad look:takumi, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}
+- {s: takumi, t: …行けたら、行く, yomi: いけたら、いく, e: sad, takumi: sad lookaway, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8}
+- {s: yuzuha, t: それ、ぜったい来ないやつじゃん, yomi: それ、ぜったいこないやつじゃん, e: sad, yuzuha: sad look:cam, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, bgm: sad}
 - {s: yuzuha, t: …拓海。あのね、私、ずっと…, yomi: たくみ。あのね、わたし、ずっと, e: shy, yuzuha: shy idle look:takumi, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, bgm: kyun, sfx: [heartbeat]}
 - {s: takumi, t: …っくしゅん！, yomi: っくしゅん, e: surprise, takumi: surprise jump look:none, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, sfx: [boing_up]}
-- {s: yuzuha, t: 99回、ずっとこれ！, yomi: きゅうじゅうきゅうかい、ずっとこれ！, e: angry, yuzuha: angry facepalm look:cam, takumi: normal idle, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, bgm: comedy, sfx: [bonk]}
+- {s: yuzuha, t: 99回、ずっと邪魔されてる！, yomi: きゅうじゅうきゅうかい、ずっと、じゃまされてる！, e: angry, yuzuha: angry facepalm look:cam, takumi: normal idle, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8, bgm: comedy, sfx: [bonk]}
 - {s: yuzuha, t: 今度こそ。拓海、私…拓海のことが, yomi: こんどこそ。たくみ、わたし、たくみのことが, e: shy, yuzuha: shy idle look:takumi, takumi: normal idle look:yuzuha, cam: at 0 1.55 2.7 0 1.25 -0.8, bgm: kyun, sfx: [heartbeat]}
 - {s: takumi, t: 待って。…それ、言わないで, yomi: まって。それ、いわないで, red: true, e: sad, takumi: sad reach prop:none look:yuzuha, cam: at -0.45 1.6 1.45 0.42 1.52 -0.8, bgm: stop, sfx: [thump]}
 - {s: yuzuha, t: …え？, e: surprise, yuzuha: surprise idle look:takumi, cam: at 0.45 1.5 1.35 -0.42 1.33 -0.8}

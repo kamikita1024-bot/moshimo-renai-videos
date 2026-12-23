@@ -6,6 +6,7 @@ import sys, os, json, re, subprocess, shutil, math, glob
 import numpy as np, yaml
 from scipy.io import wavfile
 from scipy.signal import lfilter
+MIN_LEN, MAX_LEN = 70.5, 90.0   # 2026-12-23 持ち主の希望：1本 1分10秒以上（収益化のため）
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SR = 48000
@@ -346,14 +347,14 @@ def build(folder):
                 '位置': {cid: p[:] for cid, p in pos.items()}, '表情動作': st, 'カメラ': cam, '背景': setn,
                 '効果音': sfxl, 'BGM': bgm, '特殊演出': fxl, '口パク': envelope(x) if fn else None, 'メモ': b.get('memo', '')})
         total = beats_out[-1]['終了'] + spec.get('tail', 0.1)
-        if total > 40.0 and attempt < 3:
-            speed_scale *= min(1.25, total / 39.3) ; print(f'  長さ {total:.2f}s → 読み上げ速度を {speed_scale:.3f} 倍にして再生成'); continue
-        if total < 30.0 and attempt < 5 and speed_scale <= 0.95:
+        if total > MAX_LEN and attempt < 3:
+            speed_scale *= min(1.25, total / (MAX_LEN - 0.7)) ; print(f'  長さ {total:.2f}s → 読み上げ速度を {speed_scale:.3f} 倍にして再生成'); continue
+        if total < MIN_LEN and attempt < 5 and speed_scale <= 0.95:
             sil = sum(b.get('d', 1.0) for b in spec['beats'] if 't' not in b) * silent_scale
-            if sil > 0 and silent_scale < 1.49: silent_scale = min(1.5, silent_scale * (1 + (30.4 - total) / sil)); print(f'  長さ {total:.2f}s → 無言の間を {silent_scale:.2f} 倍に'); continue
-            spec['tail'] = spec.get('tail', 0.1) + (30.2 - total); total = 30.2 + 0.0; print('  最後の余韻を延長')
-        if total < 30.0 and attempt < 5 and speed_scale > 0.95:
-            speed_scale *= max(0.86, (total - 3) / 28.5) ; print(f'  長さ {total:.2f}s → 読み上げ速度を {speed_scale:.3f} 倍にして再生成'); continue
+            if sil > 0 and silent_scale < 1.49: silent_scale = min(1.5, silent_scale * (1 + (MIN_LEN + 0.4 - total) / sil)); print(f'  長さ {total:.2f}s → 無言の間を {silent_scale:.2f} 倍に'); continue
+            spec['tail'] = spec.get('tail', 0.1) + (MIN_LEN + 0.2 - total); total = MIN_LEN + 0.2; print('  最後の余韻を延長')
+        if total < MIN_LEN and attempt < 5 and speed_scale > 0.95:
+            speed_scale *= max(0.86, (total - 3) / (MIN_LEN - 1.5)) ; print(f'  長さ {total:.2f}s → 読み上げ速度を {speed_scale:.3f} 倍にして再生成'); continue
         break
     # ミックス
     n = int(total * SR) + 1

@@ -15,9 +15,23 @@ beats:
 - {s: sena, t: はあ？急になに。…いねーし, sub: はあ？急になに。いねーし, yomi: はあ？きゅうになに。いねーし, e: shy, sena: shy lookaway look:none, cam: close sena headroom}
 - {s: ann, t: ただいまの発言は、うそです, yomi: ただいまの、はつげんは、うそです, hl: [うそ], e: normal, mizuki: surprise idle, cam: close sena headroom, sfx: [chime, buzz@1.2], fx: [{holo: {x: 540, y: 600}, text: '〈駅の放送〉', color: '#9fd3ff', size: 46, keep: true, id: a}]}
 - {s: mizuki, t: …瀬名には、聞こえてない。…本音だ, yomi: せなには、きこえてない。ほんねだ, e: surprise, mizuki: surprise look:cam, cam: close mizuki headroom, fx: [{stop: holo}]}
-- {s: ann, t: 彼は今日、その人に告白するつもりで来ております, yomi: かれは、きょう、そのひとに、こくはくするつもりで、きております, hl: [告白], e: normal, cam: close sena headroom, sfx: [chime], fx: [{holo: {x: 540, y: 600}, text: '〈駅の放送〉', color: '#9fd3ff', size: 46, keep: true, id: a}]}
+- {s: mizuki, t: …ねえ瀬名。今日の部活、つかれた？, yomi: ねえせな。きょうのぶかつ、つかれた？, e: smile, mizuki: smile tilt look:sena, cam: close mizuki headroom, bgm: comedy, memo: 放送をためす}
+- {s: sena, t: べつに。よゆう, yomi: べつに。よゆう, e: normal, sena: normal arms look:none, cam: close sena headroom}
+- {s: ann, t: 彼は、かなりつかれております, yomi: かれわ、かなり、つかれております, e: normal, cam: close sena headroom, sfx: [chime, boing_down@1.3], fx: [{holo: {x: 540, y: 600}, text: '〈駅の放送〉', color: '#9fd3ff', size: 46, keep: true, id: a}]}
+- {s: mizuki, t: …ほんとだ。この放送、ぜんぶ本音だ, yomi: ほんとだ。このほうそう、ぜんぶほんねだ, e: smile, mizuki: smile look:cam, cam: close mizuki headroom, sfx: [laugh], fx: [{stop: holo}]}
+- {s: mizuki, t: 好きな人って…同じクラスの、あかりちゃんかな, yomi: すきなひとって。おなじクラスの、あかりちゃんかな, e: sad, mizuki: sad lookdown look:none, cam: close mizuki headroom, bgm: sad}
+- {s: ann, t: 彼は、あかりさんのことを、なんとも思っておりません, yomi: かれわ、あかりさんのことを、なんともおもっておりません, e: normal, cam: close sena headroom, sfx: [chime], fx: [{holo: {x: 540, y: 600}, text: '〈駅の放送〉', color: '#9fd3ff', size: 46, keep: true, id: a}]}
+- {s: mizuki, t: …よかった。…じゃあ、だれ？, yomi: よかった。じゃあ、だれ？, e: confused, mizuki: confused tilt look:cam, cam: close mizuki headroom, fx: [{stop: holo}]}
+- {s: ann, t: 彼は今日、その人に告白するつもりで来ております, yomi: かれわ、きょう、そのひとに、こくはくするつもりで、きております, hl: [告白], e: normal, cam: close sena headroom, bgm: tense, sfx: [chime], fx: [{holo: {x: 540, y: 600}, text: '〈駅の放送〉', color: '#9fd3ff', size: 46, keep: true, id: a}]}
 - {s: mizuki, t: …今日？だれに…, yomi: きょう？だれに, e: sad, mizuki: sad lookdown look:none, cam: close mizuki headroom, bgm: sad, fx: [{stop: holo}]}
+- {s: mizuki, t: 告白するなら、私じゃない人…だよね, yomi: こくはくするなら、わたしじゃないひと、だよね, e: sad, mizuki: sad look:cam, cam: close mizuki headroom}
+- {s: sena, t: …お前さ、今日なんか変じゃね？, yomi: おまえさ、きょう、なんかへんじゃね？, e: confused, sena: confused tilt look:mizuki, cam: close sena headroom}
+- {s: mizuki, t: へ、変じゃない！ぜんぜん！, yomi: へっ、へんじゃない！ぜんぜん！, e: shy, mizuki: shy flail look:sena, cam: close mizuki headroom, bgm: comedy, sfx: [bonk]}
 - {s: sena, t: …なあ、美月。聞いてほしいことある, yomi: なあ、みづき。きいてほしいこと、ある, e: shy, sena: shy reach look:mizuki face:-40, cam: close sena headroom, bgm: kyun, sfx: [heartbeat]}
+- {s: mizuki, t: …な、なに？, yomi: な、なに？, e: shy, mizuki: shy idle look:sena, cam: close mizuki headroom}
+- {s: sena, t: …いや、その…えっと, yomi: いや、その。えっと, e: shy, sena: shy lookaway, cam: close sena headroom}
+- {s: ann, t: 彼の心拍数が、ただいま上昇しております, yomi: かれの、しんぱくすうが、ただいま、じょうしょうしております, e: normal, cam: close sena headroom, sfx: [chime, heartbeat@1.0], fx: [{holo: {x: 540, y: 600}, text: '〈駅の放送〉', color: '#9fd3ff', size: 46, keep: true, id: a}]}
+- {s: mizuki, t: 心拍数まで…！, yomi: しんぱくすうまで, e: surprise, mizuki: surprise look:cam, cam: close mizuki headroom, fx: [{stop: holo}]}
 - {s: ann, t: お知らせします。彼の好きな人は——, sub: お知らせします。彼の好きな人は…, yomi: おしらせします。かれの、すきなひとは, red: true, e: normal, mizuki: surprise idle look:sena, cam: close mizuki headroom, bgm: stop, sfx: [chime, train@1.5], fx: [{holo: {x: 540, y: 600}, text: '〈駅の放送〉', color: '#ff8fb1', size: 46, keep: true, id: a}, {train: , at: 1.4, dur: 2.6, keep: true}], memo: 名前の直前で電車が入ってくる}
 - {d: 1.7, cam: close mizuki headroom shake, mizuki: fear idle look:sena, sfx: [whoosh, heartbeat@0.6], fx: [{stop: holo}, {card: つづく, color: '#d81b60', at: 0.2, dur: 1.4}], memo: 電車の音で名前が聞こえない。美月の顔で切る}
 tail: 0.1

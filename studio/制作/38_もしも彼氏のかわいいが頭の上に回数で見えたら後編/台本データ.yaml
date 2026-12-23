@@ -10,11 +10,25 @@ chars:
   hayato: {name: 隼人, sex: M, age: 22, h: 1.77, build: slim, hair: messy, hc: '#2b201a', skin: '#ecc9ae', top: {c: '#4a5d3f', len: hip, open: true, in: '#efe8dc'}, bottom: {t: pants, c: '#3a3a3a'}, shoes: '#ffffff', acc: [], eyes: tsuri, persona: 照れ屋で、ほめ言葉が言えない, rel: 莉子の彼氏, voice: {base: m, fm: 0.3, r: 1.06}, pos: [0.7, -0.3, 0]}
 beats:
 - {s: hayato, t: …思ったことは、ない。ずっと思ってるから, yomi: おもったことは、ない。ずっと、おもってるから, red: true, pre: 0.2, e: shy, riko: cry sit face:90 look:hayato, hayato: shy sit prop:cup face:-90 look:riko, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, bgm: stop, sfx: [thump], fx: [{holo: hayato, text: '今日のかわいい：0回', color: '#ffb3c7', size: 56, keep: true, id: k}], memo: 前編ラスト「…ない」の続き}
-- {s: riko, t: …え。ずっと？, yomi: え。ずっと？, e: surprise, riko: surprise sit, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, fx: [{caption: '前回：彼の「かわいい」は0回', dur: 2.0}]}
+- {s: riko, t: …え。ずっと？, yomi: え。ずっと？, e: surprise, riko: surprise sit, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, fx: []}
+- {s: riko, t: 彼の『かわいい』の回数が、見える私, sub: 彼の「かわいい」の回数が、見える私, yomi: かれの、かわいいのかいすうが、みえるわたし, e: sad, riko: sad sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, bgm: sad, fx: [{tint: sepia, dur: 12.7}, {caption: '前回', dur: 12.7}, {holo: hayato, text: '今日のかわいい：0回', color: '#ffb3c7', size: 56, keep: true, id: k}], memo: 前編のふり返り（セピア）}
+- {s: riko, t: 作戦は全部失敗。前髪も『切った切った』, sub: 作戦は全部失敗。前髪も「切った切った」, yomi: さくせんは、ぜんぶしっぱい。まえがみも、きったきった, e: cry, riko: cry sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3}
+- {s: riko, t: かわいいって思ったことあるか聞いたら…『ない』って, sub: 聞いたら…「ない」って, yomi: かわいいっておもったことあるかきいたら、ないって, e: cry, riko: cry sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, sfx: [stinger@1.6]}
+- {s: hayato, t: …だから、ない。思った『回数』は、ない, sub: だから、思った「回数」は、ない, yomi: だから、ない。おもった、かいすうは、ない, e: shy, hayato: shy sit look:riko, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, bgm: stop, memo: 今に戻る}
 - {s: hayato, t: 店の前で見た瞬間から、一回も止まってない, yomi: みせのまえでみたしゅんかんから、いっかいも、とまってない, hl: [止まってない], e: shy, hayato: shy sit look:none face:-55, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, bgm: comedy, sfx: [magic@0.6], fx: [{holo: hayato, text: 'かわいい：ずっと継続中', color: '#ff6fa3', size: 58, at: 0.6, keep: true, id: k}, {particles: sparkle, who: hayato, area: 1.0, hgt: 2.0, n: 8, at: 0.6, dur: 1.4}], memo: 0回の意味がひっくり返る}
 - {s: riko, t: 止まってないから、0回…？, yomi: とまってないから、ぜろかい？, e: confused, riko: confused sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, sfx: [boing_up]}
+- {s: riko, t: …なにそれ。カウンターのバグじゃん, yomi: なにそれ。カウンターのバグじゃん, e: confused, riko: confused sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, sfx: [bonk]}
+- {s: hayato, t: 途切れたら1回って数えるんだろ。…一回も、途切れてない, yomi: とぎれたらいっかいって、かぞえるんだろ。いっかいも、とぎれてない, e: shy, hayato: shy sit look:none face:-55, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3}
+- {s: riko, t: …じゃあ、ニットの『あったかそう』は？, sub: じゃあ、ニットの「あったかそう」は？, yomi: じゃあ、ニットの、あったかそうは？, e: confused, riko: confused sittalk look:hayato, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3}
+- {s: hayato, t: …ぎゅってしたら、あったかそうって意味, yomi: ぎゅってしたら、あったかそうっていみ, e: shy, hayato: shy sit look:none face:-55, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, sfx: [kira]}
+- {s: riko, t: 言い方！, yomi: いいかた！, e: shy, riko: shy sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, sfx: [bonk]}
+- {s: hayato, t: …ほんとのことだし, yomi: ほんとのことだし, e: shy, hayato: shy sit look:none face:-55, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3}
+- {s: riko, t: ラテアートの『かわいい』は？, sub: ラテアートの「かわいい」は？, yomi: ラテアートの、かわいいは？, e: confused, riko: confused sittalk look:hayato, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3}
+- {s: hayato, t: あれは…莉子が、笑ってたから, yomi: あれは、りこが、わらってたから, e: shy, hayato: shy sit look:riko, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3}
 - {s: riko, t: じゃあ、なんで『ふつう』とか言うの, sub: じゃあ、なんで「ふつう」とか言うの, yomi: じゃあ、なんで、ふつうとか、いうの, e: angry, riko: angry sittalk look:hayato, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3}
 - {s: hayato, t: …口に出したら、顔がにやけるから, yomi: くちにだしたら、かおがにやけるから, e: shy, hayato: shy sit look:none face:-55, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, sfx: [laugh]}
+- {s: riko, t: 窓の外ばっか見てたのも？, yomi: まどのそとばっか、みてたのも？, e: confused, riko: confused sit look:hayato, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3}
+- {s: hayato, t: …にやけてる顔、見られたくなかった, yomi: にやけてるかお、みられたくなかった, e: shy, hayato: shy sit look:none face:-55, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3}
 - {s: hayato, t: 前髪も、気づいてた。…似合いすぎて、言えなかった, yomi: まえがみも、きづいてた。にあいすぎて、いえなかった, hl: [似合いすぎて], e: shy, hayato: shy sit look:none face:-55, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3}
 - {s: riko, t: …にやけていいよ。言って, yomi: にやけていいよ。いって, e: shy, riko: shy sit look:hayato, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, bgm: kyun}
 - {d: 0.7, hayato: shy sit look:riko, cam: at -0.7 1.38 0.45 0.7 1.12 -0.3, sfx: [heartbeat]}
@@ -22,5 +36,6 @@ beats:
 - {s: riko, t: …もう1回, yomi: もういっかい, e: shy, riko: shy sit, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3}
 - {s: hayato, t: …かわいい, yomi: かわいい, e: smile, hayato: smile sit, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, sfx: [pop@0.2], fx: [{holo: hayato, count: [1, 2], prefix: '口に出したかわいい：', suffix: '回', cdur: 0.3, at: 0.2, color: '#ff4d88', size: 58, keep: true, id: k}]}
 - {s: riko, t: …えへへ。もう1回！, yomi: えへへ。もういっかい！, e: smile, riko: smile sit, cam: at 0.9 1.35 0.55 -0.7 1.02 -0.3, sfx: [kira]}
-- {d: 1.8, hayato: shy sit look:none face:-55, cam: at -0.75 1.38 0.45 0.7 1.12 -0.3, sfx: [laugh, heartbeat@0.8], fx: [{holo: hayato, count: [2, 3], prefix: '口に出したかわいい：', suffix: '回', cdur: 0.3, at: 0.2, color: '#ff4d88', size: 58, keep: true, id: k}, {particles: hearts, area: 2.0, hgt: 2.4, n: 10, keep: true}], memo: キュンのまま終わる}
+- {s: hayato, t: …もう、カウンター壊れるって, yomi: もう、カウンターこわれるって, e: shy, hayato: shy sit look:none face:-55, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, sfx: [glitch@0.5], fx: [{holo: hayato, text: 'かわいい：計測不能', color: '#ff4d88', size: 58, at: 0.5, keep: true, id: k}]}
+- {d: 1.8, hayato: shy sit look:none face:-55, cam: at -0.75 1.38 0.45 0.7 1.12 -0.3, sfx: [laugh, heartbeat@0.8], fx: [{particles: hearts, area: 2.0, hgt: 2.4, n: 10, keep: true}, {caption: 「かわいいカウンター」完結, color: '#d81b60'}], memo: キュンのまま終わる}
 tail: 0.4
