@@ -1,0 +1,23 @@
+id: '55'
+title: [もしも彼の気持ちが冷めるほど, 私が透けていったら｜前編]
+genre: カップル × 切ない恋愛 × 非現実（シリーズ「透ける私」第1話・つづく）
+mood: sad
+set: campus
+yomi: {紗良: さら, 湊: みなと}
+hook: 0秒目、付き合って2年の彼の隣で、私の体が透けている
+chars:
+  sara: {name: 紗良, sex: F, age: 20, h: 1.58, build: slim, hair: long, hc: '#4a2c1c', skin: '#f6d8c6', top: {c: '#e8dccb', len: knee, open: true, in: '#b03a48'}, bottom: {t: longskirt, c: '#3d3a4a'}, shoes: '#5d4037', acc: ['earrings #ffd166'], eyes: big, persona: 明るいけど、不安になると「どうせ」が口ぐせ, rel: 湊と付き合って2年の大学2年, voice: {base: f, fm: 0.6, r: 1.1}, pos: [-0.45, 0.4]}
+  minato: {name: 湊, sex: M, age: 20, h: 1.76, build: slim, hair: center, hc: '#22180f', skin: '#eccaae', top: {c: '#2f3e4e', len: hip, hood: true}, bottom: {t: pants, c: '#2b2b2b'}, shoes: '#eeeeee', acc: [], eyes: tare, persona: 口下手で、大事なことほど言うのが遅い, rel: 紗良と付き合って2年。最近バイトばかり, voice: {base: m, fm: 0.4, r: 1.05}, pos: [0.45, 0.4]}
+beats:
+- {s: sara, t: …え。私、透けてる, yomi: え。わたし、すけてる, red: true, pre: 0.1, e: surprise, sara: surprise reach look:none face:20, minato: normal phone prop:phone look:none face:-20, cam: close sara headroom, bgm: sad, sfx: [glitch], fx: [{handfade: sara, op: 0.2, ramp: 0.3, keep: true}, {fade: sara, from: 1.0, op: 0.6, ramp: 0.5, keep: true}, {particles: sparkle, who: sara, area: 0.8, hgt: 1.8, n: 8, dur: 1.2}, {caption: 彼の気持ちが冷めると、私が透ける…？, at: 0.6}], memo: 0秒目に不思議。体が透けている}
+- {s: minato, t: ん？ごめん、今なんか言った？, yomi: ん？ごめん、いま、なんかいった？, e: normal, minato: normal phone look:none, cam: close minato headroom, sfx: [notify@0.2], fx: [{fade: sara, from: 0.6, op: 0.5, ramp: 1.0, keep: true}], memo: スマホから目を離さない}
+- {s: sara, t: …湊がスマホ見るたび、私が薄くなる, yomi: みなとがスマホみるたび、わたしがうすくなる, hl: [薄くなる], e: sad, sara: sad lookdown look:none, cam: close sara headroom}
+- {s: sara, t: ねえ、土曜日、空いてる？記念日だよ, yomi: ねえ、どようび、あいてる？きねんびだよ, hl: [記念日], e: smile, sara: smile tilt look:minato, cam: two sara minato}
+- {s: minato, t: あー…土曜は無理。バイト入れた, yomi: あー、どようはむり。バイトいれた, e: normal, minato: normal phone look:none, cam: close minato headroom, sfx: [glitch@1.0], fx: [{fade: sara, from: 0.5, op: 0.4, ramp: 0.6, at: 1.0, keep: true}]}
+- {s: sara, t: …最近、ずっとバイトだね, yomi: さいきん、ずっとバイトだね, e: sad, sara: sad lookdown look:none, cam: close sara headroom}
+- {s: minato, t: …まあ、いろいろあって, yomi: まあ、いろいろあって, e: shy, minato: shy lookaway prop:none look:none face:-60, cam: close minato headroom, fx: [{fade: sara, from: 0.4, op: 0.3, ramp: 0.6, keep: true}]}
+- {s: sara, t: どうせ、もう私のこと…, yomi: どうせ、もうわたしのこと, e: cry, sara: cry lookdown, cam: slow sara headroom, bgm: stop, sfx: [heartbeat]}
+- {s: minato, t: …なあ、紗良。ちょっと真面目な話していい？, yomi: なあ、さら。ちょっと、まじめな話、していい？, e: shy, minato: shy idle look:sara face:-30, cam: close minato headroom, bgm: tense, sfx: [heartbeat]}
+- {s: minato, t: 俺たち、そろそろ距離——, sub: 俺たち、そろそろ距離…, yomi: おれたち、そろそろきょり, red: true, e: shy, minato: shy reach look:sara, cam: close minato headroom, sfx: [whoosh@0.9], fx: [{fade: sara, from: 0.3, op: 0.1, ramp: 0.6, at: 0.9, keep: true}], memo: 「距離」で紗良がほとんど消える}
+- {d: 1.7, sara: fear idle look:minato, cam: close sara headroom shake, sfx: [glitch, heartbeat@0.6], fx: [{card: つづく, color: '#d81b60', at: 0.2, dur: 1.4}], memo: ほとんど見えない紗良の顔で切る}
+tail: 0.1
