@@ -1,0 +1,42 @@
+id: '60'
+title: [もしも私の「ごめん」が, あと1回しか言えなかったら｜後編]
+genre: カップル × 切ない恋愛 × 感動・胸キュン（シリーズ「最後のごめん」第2話・完結）
+mood: tense
+set: station
+length: [72, 86]
+yomi: {千紘: ちひろ, 朔: さく}
+hook: 前編ラスト「ご——」の続き。最後の「ごめん」を言ってしまう。0になった数字の本当の意味
+chars:
+  chihiro: {name: 千紘, sex: F, age: 21, h: 1.56, build: slim, hair: ponytail, hc: '#4a2c1c', skin: '#f7dccb', top: {c: '#f3e5d0', len: knee, open: true, in: '#6d4c41'}, bottom: {t: skirt, c: '#5d4037'}, shoes: '#4e342e', socks: '#5d4037', acc: ['scarf #e57373'], eyes: tare, persona: すぐ謝ってしまう。嫌われるのがこわい, rel: 朔の彼女。付き合って1年, voice: {base: f, fm: 0.8, r: 1.1}, pos: [-0.42, 0.6]}
+  saku: {name: 朔, sex: M, age: 22, h: 1.77, build: normal, hair: mush, hc: '#151010', skin: '#eccaae', top: {c: '#37474f', len: knee}, bottom: {t: pants, c: '#212121'}, shoes: '#1b1b1b', acc: ['scarf #fbc02d'], eyes: tsuri, persona: 口数が少なく、好きと言わない。でもよく見ている, rel: 千紘の彼氏, voice: {base: m, fm: -0.4, r: 1.02}, pos: [0.25, 0.6]}
+beats:
+- {s: chihiro, t: ——めん！…あ, sub: ——めん！…あ, yomi: めん！あ, red: true, pre: 0.1, e: cry, chihiro: cry reach look:saku face:20, saku: normal umbrella prop:umbrella look:chihiro face:-20, cam: close chihiro headroom, bgm: stop, sfx: [glitch@0.3, stinger@0.4, rain], fx: [{holo: chihiro, text: 'ごめん：残り1', color: '#ff1744', size: 64, keep: true, id: g}, {glitch: , at: 0.3, dur: 0.5}, {holo: chihiro, text: 'ごめん：残り0', color: '#9e9e9e', size: 64, at: 0.4, keep: true, id: g}, {caption: '前回：私の「ごめん」の残りが見える', at: 0}], memo: 前編ラスト「ご——」の直後。最後の1回を言ってしまう}
+- {s: chihiro, t: 言っちゃった…最後の1回…, yomi: いっちゃった。さいごの、いっかい, e: cry, chihiro: cry facepalm look:cam, cam: close chihiro headroom, bgm: sad}
+- {s: chihiro, t: 『ごめん』は100回だけ。ゼロで終わると思ってた, sub: 「ごめん」は100回。ゼロで終わると思ってた, yomi: ごめんは、ひゃっかいだけ。ゼロで、おわると、おもってた, e: sad, chihiro: sad lookdown look:cam, cam: at 0.55 1.5 3.4 -0.42 1.28 0.6, fx: [{tint: sepia, dur: 4.6}, {caption: 前回, dur: 4.6}, {holo: chihiro, text: 'ごめん：残り1', color: '#ff6b8a', size: 60, dur: 4.6}], memo: ここから前回のふり返り}
+- {s: saku, t: 今日、ちゃんと話したいことがあって, yomi: きょう、ちゃんと、はなしたいことが、あって, e: normal, saku: normal umbrella look:chihiro, cam: at -0.3 1.55 4.0 0.2 1.35 0.6, fx: [{tint: sepia, keep: true, id: rs}, {holo: chihiro, text: 'ごめん：残り1', color: '#ff6b8a', size: 60}], memo: 前編の朔の一言}
+- {d: 0.5, cam: close chihiro headroom, sfx: [whoosh], fx: [{stop: tint}, {flash: 1, dur: 0.3}, {holo: chihiro, text: 'ごめん：残り0', color: '#9e9e9e', size: 64, keep: true, id: g}], memo: ふり返りここまで。今にもどる}
+- {s: chihiro, t: …ゼロ。これで、終わりなんだ, yomi: ゼロ。これで、おわりなんだ, e: cry, chihiro: cry idle look:saku, cam: close chihiro headroom}
+- {s: saku, t: …やっと、0になった, yomi: やっと、ゼロになった, e: smile, saku: smile umbrella look:chihiro, cam: at -0.3 1.55 4.3 0.2 1.35 0.6, sfx: [heartbeat]}
+- {s: chihiro, t: …え？やっと？, yomi: え？やっと？, e: surprise, chihiro: surprise backstep look:saku, cam: at 0.55 1.5 3.4 -0.42 1.28 0.6, sfx: [boing_up]}
+- {s: saku, t: その頭の上の数字。俺もずっと、見えてた, yomi: その、あたまのうえの、すうじ。おれも、ずっと、みえてた, hl: [見えてた], e: normal, saku: normal umbrella look:chihiro, cam: at -0.3 1.55 4.3 0.2 1.35 0.6, sfx: [ping]}
+- {s: chihiro, t: 見えてたの！？いつから！？, yomi: みえてたの！？いつから！？, red: true, e: surprise, chihiro: surprise flail look:saku, cam: zoom chihiro headroom, bgm: comedy, sfx: [boing_up]}
+- {s: chihiro, t: …じゃあ、0になるの、待ってたってこと？, yomi: じゃあ、ゼロになるの、まってたってこと？, e: sad, chihiro: sad idle look:saku, cam: at 0.55 1.5 3.4 -0.42 1.28 0.6, bgm: sad}
+- {s: chihiro, t: …やっぱり、別れ話だ, yomi: やっぱり、わかればなしだ, e: cry, chihiro: cry lookdown look:cam, cam: close chihiro headroom}
+- {s: saku, t: ちがう。…千紘さ、謝りすぎなんだよ, yomi: ちがう。ちひろさ、あやまりすぎなんだよ, e: normal, saku: normal umbrella look:chihiro, cam: at -0.3 1.55 4.3 0.2 1.35 0.6}
+- {s: saku, t: 既読とか、くしゃみとか。それ、謝ること？, sub: 既読とか、くしゃみ。それ、謝ること？, yomi: きどくとか、くしゃみとか。それ、あやまること？, e: confused, saku: confused umbrella look:chihiro, cam: at -0.3 1.55 4.3 0.2 1.35 0.6, bgm: comedy}
+- {s: chihiro, t: …だって、嫌われたくなくて, yomi: だって、きらわれたくなくて, e: sad, chihiro: sad lookdown look:none, cam: at 0.55 1.5 3.4 -0.42 1.28 0.6, bgm: warm}
+- {s: saku, t: 嫌わないって。…それ、ずっと言いたかった, yomi: きらわないって。それ、ずっと、いいたかった, e: normal, saku: normal umbrella look:chihiro, cam: at -0.3 1.55 4.0 0.2 1.35 0.6}
+- {s: saku, t: 0になったら言おうって決めてた。もう、謝んなくていいって, sub: 0で言うって決めてた。もう謝んなくていい, yomi: ゼロになったら、いおうって、きめてた。もう、あやまんなくていいって, hl: [謝んなくていい], e: smile, saku: smile umbrella look:chihiro, cam: at -0.3 1.55 4.3 0.2 1.35 0.6, sfx: [kira]}
+- {d: 1.1, chihiro: surprise idle look:none, cam: close chihiro headroom, sfx: [glitch, magic@0.3], fx: [{glitch: , dur: 0.3}, {holo: chihiro, text: 'ごめん：卒業／わがまま：言いほうだい', color: '#ffb74d', size: 50, at: 0.3, keep: true, id: g}, {particles: sparkle, who: chihiro, area: 0.9, hgt: 2.3, n: 10, at: 0.3, dur: 1.2}], memo: 表示が書き換わる}
+- {s: chihiro, t: …わがまま、言いほうだい？, yomi: わがまま、いいほうだい？, e: confused, chihiro: confused tilt look:cam, cam: close chihiro headroom}
+- {s: saku, t: 1個目、なに？, yomi: いっこめ、なに？, e: smile, saku: smile umbrella look:chihiro, cam: at -0.3 1.55 4.3 0.2 1.35 0.6, bgm: kyun}
+- {s: chihiro, t: …じゃあ。『好き』って言って。言われたこと、ない, sub: 「好き」って言って。言われたこと、ない, yomi: じゃあ。すきって、いって。いわれたこと、ない, e: shy, chihiro: shy idle look:saku, cam: at 0.55 1.5 3.4 -0.42 1.28 0.6, sfx: [heartbeat]}
+- {s: saku, t: ……好き, pre: 0.6, gap: 0.5, yomi: すき, e: shy, saku: shy umbrella lookaway look:none face:-60, cam: at -0.3 1.55 4.0 0.2 1.35 0.6, sfx: [heartbeat, kira@0.6]}
+- {s: chihiro, t: …もう1回, yomi: もういっかい, e: shy, chihiro: shy smile look:saku, cam: at 0.55 1.5 3.4 -0.42 1.28 0.6}
+- {s: saku, t: 調子のんな, yomi: ちょうし、のんな, e: shy, saku: shy umbrella look:chihiro, cam: at -0.3 1.55 4.3 0.2 1.35 0.6, sfx: [bonk]}
+- {s: chihiro, t: …ねえ。朔の頭の上には、なにも出てないの？, yomi: ねえ。さくの、あたまのうえには、なにも、でてないの？, e: confused, chihiro: confused tilt look:saku, cam: at 0.55 1.5 3.4 -0.42 1.28 0.6, fx: [{stop: holo, who: chihiro}]}
+- {s: saku, t: 出てるよ。…ほら, yomi: でてるよ。ほら, e: normal, saku: normal umbrella look:chihiro, cam: at 0 1.45 4.7 0 1.2 0.6, sfx: [ping@0.6], fx: [{holo: saku, text: '千紘を許した回数：0', color: '#7fdcff', size: 56, at: 0.6, keep: true, id: s}]}
+- {s: chihiro, t: …許した回数、0？, yomi: ゆるしたかいすう、ゼロ？, e: surprise, chihiro: surprise idle look:saku, cam: at 0.55 1.5 3.4 -0.42 1.28 0.6}
+- {s: saku, t: 1回も怒ったことないから。許すことも、ない, yomi: いっかいも、おこったこと、ないから。ゆるすことも、ない, red: true, hl: [怒ったことない], e: smile, saku: smile umbrella look:chihiro, cam: at -0.3 1.55 4.3 0.2 1.35 0.6, sfx: [kira@0.8], memo: いちばんの答え。99回の「ごめん」は、ぜんぶ要らなかった}
+- {s: chihiro, t: …ありがと。朔, yomi: ありがと。さく, e: smilecry, chihiro: smilecry hug look:saku, saku: shy hug look:chihiro, pos: {chihiro: [-0.2, 0.6], saku: [0.2, 0.6]}, cam: at 0 1.45 4.0 0 1.25 0.6, sfx: [kira], fx: [{stop: holo, who: saku}, {holo: chihiro, text: 'ありがとう：残り∞', color: '#ff6b8a', size: 56, keep: true, id: g}, {particles: hearts, area: 1.6, hgt: 2.4, n: 10, keep: true}, {caption: 「最後のごめん」完結, color: '#d81b60', at: 0.8}], memo: キュンのまま終わる}
+tail: 1.0

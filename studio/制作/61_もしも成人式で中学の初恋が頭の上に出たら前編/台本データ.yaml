@@ -1,0 +1,42 @@
+id: '61'
+title: [もしも成人式で「中学の初恋」が, 頭の上に出たら｜前編]
+genre: 片想い・再会 × 非現実 × 恋愛コメディ（成人式。シリーズ「中学の初恋」第1話・つづく）
+mood: comedy
+set: city
+length: [72, 86]
+yomi: {芽衣: めい, 蒼真: そうま, 振袖: ふりそで}
+hook: 0秒目、成人式のあと。自分の頭の上に「中学の初恋：蒼真」——しかも本人が目の前に
+chars:
+  mei: {name: 芽衣, sex: F, age: 20, h: 1.57, build: slim, hair: bun, hc: '#2a1810', skin: '#f7dccb', top: {c: '#c2185b', len: knee, open: true, in: '#f8bbd0'}, bottom: {t: longskirt, c: '#ad1457'}, shoes: '#fafafa', socks: '#fafafa', acc: ['scarf #fafafa', 'ribbon #ffd54f'], eyes: big, persona: 思ったことがすぐ顔に出る。強がり, rel: 蒼真と同じ小学校・中学。中2で蒼真が転校, voice: {base: f, fm: 1.2, r: 1.12}, pos: [-0.45, 0.4]}
+  souma: {name: 蒼真, sex: M, age: 20, h: 1.76, build: slim, hair: center, hc: '#1a1310', skin: '#eccaae', top: {c: '#263238', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#263238'}, shoes: '#111111', acc: ['tie #5c6bc0'], eyes: tare, persona: おだやかで照れ屋。大事なことほど言えない, rel: 芽衣の幼なじみ。5年ぶりに成人式で再会, voice: {base: m, fm: 0.3, r: 1.05}, pos: [0.45, 0.4]}
+beats:
+- {s: mei, t: 待って！私の頭の上、蒼真の名前出てる！？, sub: 待って！私の頭に、蒼真の名前！？, yomi: まって！わたしの、あたまのうえ、そうまの、なまえ、でてる！？, red: true, pre: 0.1, e: fear, mei: fear flail look:cam face:20, souma: normal idle look:none face:-70, cam: at 0.55 1.5 3.2 -0.45 1.28 0.4, bgm: comedy, sfx: [boing_up], fx: [{holo: mei, text: '中学の初恋：蒼真', color: '#ff4d88', size: 60, keep: true, id: m}, {caption: 成人式の日だけ、頭の上に「中学の初恋」が出る, at: 0.6}], memo: 0秒目に不思議。本人が後ろ向きで近くにいる}
+- {s: mei, t: 成人式のあと、みんなの頭の上に出てるの。中学の初恋が, sub: 成人式のあと、みんなの頭に出てるの, yomi: せいじんしきの、あと、みんなの、あたまのうえに、でてるの。ちゅうがくの、はつこいが, e: confused, mei: confused talk look:cam, cam: at 0.55 1.5 3.2 -0.45 1.28 0.4}
+- {s: mei, t: 隠さなきゃ。蒼真、まだこっち見てない…！, yomi: かくさなきゃ。そうま、まだ、こっち、みてない, e: fear, mei: fear facepalm look:cam, cam: at 0 1.5 4.8 0 1.45 0.2, sfx: [heartbeat]}
+- {s: souma, t: …芽衣？うわ、久しぶり, yomi: めい？うわ、ひさしぶり, e: smile, souma: smile wave look:mei face:-20, cam: at -0.2 1.55 4.2 0.15 1.4 0.4, bgm: kyun}
+- {s: mei, t: ひ、久しぶり！あはは！, yomi: ひ、ひさしぶり！あはは！, e: smile, mei: smile wave look:souma, cam: at 0.55 1.5 3.2 -0.45 1.28 0.4, sfx: [boing_up]}
+- {d: 0.5, cam: at 0 1.5 4.8 0 1.45 0.2, sfx: [whoosh@0.1], fx: [{tint: mono, keep: true, id: r}], memo: 思い出す（モノクロ）}
+- {s: mei, t: 中2の冬、蒼真は転校した。好きって、言えないまま, sub: 中2の冬、蒼真は転校した。言えないまま, yomi: ちゅうにの、ふゆ、そうまは、てんこうした。すきって、いえないまま, hl: [言えないまま], e: sad, mei: sad lookdown look:cam, cam: at 0.55 1.5 3.2 -0.45 1.28 0.4, bgm: sad}
+- {s: souma, t: …振袖、似合ってんじゃん, yomi: ふりそで、にあってんじゃん, e: shy, souma: shy lookaway look:none face:-40, cam: at -0.2 1.55 4.2 0.15 1.4 0.4, bgm: kyun, sfx: [kira], fx: [{stop: tint}]}
+- {s: mei, t: …5年ぶりの第一声が、それはずるい, yomi: ごねんぶりの、だいいっせいが、それは、ずるい, e: shy, mei: shy idle look:cam, cam: at 0.55 1.5 3.2 -0.45 1.28 0.4, sfx: [heartbeat]}
+- {s: souma, t: …てか、芽衣の頭の上。なんか出てる, sub: 芽衣の頭、なんか出てる, yomi: てか、めいの、あたまのうえ。なんか、でてる, e: confused, souma: confused point look:mei, cam: at -0.2 1.55 4.2 0.15 1.4 0.4}
+- {s: mei, t: 見ないで！これはその、バグ！, yomi: みないで！これは、その、バグ！, red: true, e: fear, mei: fear flail look:souma, cam: zoom mei headroom, bgm: comedy, sfx: [boing_up]}
+- {s: souma, t: 『中学の初恋、蒼真』。…俺じゃん, sub: 「中学の初恋：蒼真」…俺じゃん, yomi: ちゅうがくの、はつこい、そうま。おれじゃん, e: shy, souma: shy facepalm look:none, cam: at -0.2 1.55 4.2 0.15 1.4 0.4, sfx: [heartbeat]}
+- {s: mei, t: …5年越しに、バレた, yomi: ごねんごしに、バレた, e: cry, mei: cry facepalm look:cam, cam: at 0.55 1.5 3.2 -0.45 1.28 0.4, sfx: [bonk]}
+- {s: mei, t: ちゅ、中学のときだけ！今は、なんとも思ってないから！, sub: 中学のときだけ！今はなんとも思ってない！, yomi: ちゅ、ちゅうがくの、ときだけ！いまは、なんとも、おもってないから！, e: angry, mei: angry arms look:souma, cam: at 0.55 1.5 3.2 -0.45 1.28 0.4}
+- {s: mei, t: …ウソ。今も好き, yomi: うそ。いまも、すき, hl: [今も好き], e: shy, mei: shy lookdown look:cam, cam: slow mei headroom, sfx: [heartbeat]}
+- {s: mei, t: てか、蒼真の頭の上は？, yomi: てか、そうまの、あたまのうえは？, e: confused, mei: confused tilt look:souma, cam: at -0.55 1.6 3.35 0.45 1.4 0.4, sfx: [ping@0.8], fx: [{stop: holo, who: mei}, {holo: souma, text: '中学の初恋：読み込み中…', color: '#7fdcff', size: 52, at: 0.8, keep: true, id: s}]}
+- {s: mei, t: 読み込み中ってなに！？, yomi: よみこみちゅうって、なに！？, e: surprise, mei: surprise point look:souma, cam: at 0.2 1.5 4.2 -0.15 1.35 0.4, sfx: [boing_up]}
+- {s: souma, t: え、俺の上にも出てんの？…見んなよ, sub: 俺にも出てんの？見んなよ, yomi: え、おれの、うえにも、でてんの？みんなよ, e: fear, souma: fear backstep look:mei, cam: at -0.55 1.6 3.35 0.45 1.4 0.4}
+- {s: mei, t: 見る！私だけバレてるの、不公平じゃん！, sub: 見る！不公平じゃん！, yomi: みる！わたしだけ、バレてるの、フコウヘイじゃん！, e: angry, mei: angry point look:souma, cam: at 0.2 1.5 4.2 -0.15 1.35 0.4, sfx: [bonk]}
+- {s: mei, t: …でも、見るのこわい。ほかの子だったら, yomi: でも、みるの、こわい。ほかのこ、だったら, e: sad, mei: sad lookdown look:cam, cam: at 0.2 1.5 4.2 -0.15 1.35 0.4, bgm: sad}
+- {s: mei, t: …ねえ。中学のとき、好きな子いた？, sub: …ねえ。中学のとき、好きな子いた？, yomi: ねえ。ちゅうがくのとき、すきなこ、いた？, e: sad, mei: sad idle look:souma, cam: at 0 1.5 4.8 0 1.45 0.2}
+- {s: souma, t: …いたよ, yomi: いたよ, e: shy, souma: shy lookaway look:none face:-50, cam: at -0.55 1.6 3.35 0.45 1.4 0.4, sfx: [heartbeat]}
+- {s: mei, t: …いたんだ, yomi: いたんだ, e: cry, mei: cry idle look:cam, cam: at 0.2 1.5 4.2 -0.15 1.35 0.4}
+- {d: 1.1, cam: at -0.55 1.6 3.35 0.45 1.4 0.4, bgm: stop, sfx: [glitch, stinger@0.4], fx: [{glitch: , dur: 0.4}, {holo: souma, text: '中学の初恋：なし', color: '#ff1744', size: 60, at: 0.4, keep: true, id: s}], memo: 読み込み完了}
+- {s: mei, t: …なし！？, yomi: なし！？, red: true, e: surprise, mei: surprise backstep look:souma, cam: zoom mei headroom, sfx: [boing_down]}
+- {s: mei, t: 好きな子いたのに、初恋は『なし』って、どういうこと！？, sub: 好きな子いたのに、初恋は「なし」！？, yomi: すきなこ、いたのに、はつこいは、なしって、どういうこと！？, e: confused, mei: confused flail look:souma, cam: at 0.2 1.5 4.2 -0.15 1.35 0.4, bgm: tense}
+- {s: souma, t: …それには、理由がある, yomi: それには、りゆうが、ある, e: normal, souma: normal idle look:mei face:-20, cam: slow souma headroom, sfx: [heartbeat]}
+- {s: souma, t: 芽衣には、ちゃんと言う。…その理由, sub: 芽衣には言う。…その理由, yomi: めいには、ちゃんという。そのりゆう, hl: [理由], e: shy, souma: shy idle look:mei, cam: at -0.55 1.6 3.35 0.45 1.4 0.4, sfx: [heartbeat]}
+- {d: 1.6, mei: surprise idle look:souma, cam: at 0.2 1.5 4.2 -0.15 1.35 0.4 shake, sfx: [stinger@0.1], fx: [{stop: holo}, {card: つづく, color: '#d81b60', at: 0.2, dur: 1.4}], memo: 芽衣の顔で切る}
+tail: 0.1

@@ -1,0 +1,39 @@
+id: '62'
+title: [もしも成人式で「中学の初恋」が, 頭の上に出たら｜後編]
+genre: 片想い・再会 × 恋愛コメディ × 大逆転・胸キュン（成人式。シリーズ「中学の初恋」第2話・完結）
+mood: comedy
+set: city
+length: [72, 86]
+yomi: {芽衣: めい, 蒼真: そうま, 小6: しょうろく}
+hook: 「中学の初恋：なし」の理由。初恋は、中学より前だった
+chars:
+  mei: {name: 芽衣, sex: F, age: 20, h: 1.57, build: slim, hair: bun, hc: '#2a1810', skin: '#f7dccb', top: {c: '#c2185b', len: knee, open: true, in: '#f8bbd0'}, bottom: {t: longskirt, c: '#ad1457'}, shoes: '#fafafa', socks: '#fafafa', acc: ['scarf #fafafa', 'ribbon #ffd54f'], eyes: big, persona: 思ったことがすぐ顔に出る。強がり, rel: 蒼真と同じ小学校・中学。中2で蒼真が転校, voice: {base: f, fm: 1.2, r: 1.12}, pos: [-0.45, 0.4]}
+  souma: {name: 蒼真, sex: M, age: 20, h: 1.76, build: slim, hair: center, hc: '#1a1310', skin: '#eccaae', top: {c: '#263238', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#263238'}, shoes: '#111111', acc: ['tie #5c6bc0'], eyes: tare, persona: おだやかで照れ屋。大事なことほど言えない, rel: 芽衣の幼なじみ。5年ぶりに成人式で再会, voice: {base: m, fm: 0.3, r: 1.05}, pos: [0.45, 0.4]}
+beats:
+- {s: souma, t: …俺の初恋、中学より前なんだよ, yomi: おれの、はつこい、ちゅうがくより、まえなんだよ, pre: 0.2, e: shy, souma: shy idle look:mei face:-20, mei: surprise idle look:souma face:20, cam: at -0.55 1.6 3.35 0.45 1.4 0.4, bgm: kyun, sfx: [heartbeat], fx: [{holo: souma, text: '中学の初恋：なし', color: '#ff1744', size: 60, keep: true, id: s}, {caption: '前回：成人式の日だけ「中学の初恋」が見える', at: 0}], memo: 前編ラスト「その理由」の直後}
+- {s: mei, t: …前！？中学より前って、小学校！？, sub: …前！？小学校！？, yomi: まえ！？ちゅうがくより、まえって、しょうがっこう！？, red: true, e: surprise, mei: surprise backstep look:souma, cam: at 0.2 1.5 4.2 -0.15 1.35 0.4, bgm: comedy, sfx: [boing_up]}
+- {s: mei, t: 成人式の日だけ、頭の上に出る。中学の初恋, sub: 成人式の日だけ見える初恋, yomi: せいじんしきの、ひだけ、あたまのうえに、でる。ちゅうがくの、はつこい, e: sad, mei: sad idle look:cam, cam: at -0.2 1.55 4.2 0.15 1.4 0.4, fx: [{stop: holo, who: souma}, {tint: sepia, dur: 3.6}, {caption: 前回, dur: 3.6}, {holo: mei, text: '中学の初恋：蒼真', color: '#ff4d88', size: 60, dur: 3.6}], memo: ここから前回のふり返り}
+- {s: souma, t: …いたよ, yomi: いたよ, e: shy, souma: shy lookaway look:none face:-50, cam: at -0.55 1.6 3.35 0.45 1.4 0.4, fx: [{tint: sepia, dur: 2.0}]}
+- {d: 1.0, cam: at -0.55 1.6 3.35 0.45 1.4 0.4, sfx: [glitch, stinger@0.2], fx: [{tint: sepia, dur: 1.0}, {glitch: , dur: 0.3}, {holo: souma, text: '中学の初恋：なし', color: '#ff1744', size: 60, at: 0.2, keep: true, id: s}], memo: 好きな子はいたのに、初恋はなし}
+- {d: 0.5, souma: shy idle look:mei, cam: at 0.2 1.5 4.2 -0.15 1.35 0.4, sfx: [whoosh], fx: [{flash: 1, dur: 0.3}], memo: ふり返りここまで。今にもどる}
+- {s: mei, t: じゃあ中学で好きだった子は、初恋じゃないってこと？, sub: 中学で好きだった子は、初恋じゃない？, yomi: じゃあ、ちゅうがくで、すきだったこは、はつこいじゃないってこと？, e: confused, mei: confused tilt look:souma, cam: at 0.2 1.5 4.2 -0.15 1.35 0.4}
+- {s: souma, t: …まあ、そういうこと, yomi: まあ、そういうこと, e: shy, souma: shy idle look:mei face:-25, cam: at -0.55 1.6 3.35 0.45 1.4 0.4}
+- {s: mei, t: 同じ小学校だもん。ぜったい知ってる子だ, yomi: おなじ、しょうがっこうだもん。ぜったい、しってるこだ, e: jealous, mei: jealous arms look:cam, cam: at 0.2 1.5 4.2 -0.15 1.35 0.4}
+- {s: mei, t: りこちゃん？ゆなちゃん？さきちゃん！？, yomi: りこちゃん？ゆなちゃん？さきちゃん！？, e: jealous, mei: jealous point look:souma, cam: at 0.2 1.5 4.2 -0.15 1.35 0.4, sfx: [pop, pop@0.8, pop@1.6]}
+- {s: souma, t: なんで全員、覚えてんだよ, yomi: なんで、ぜんいん、おぼえてんだよ, e: confused, souma: confused facepalm look:none, cam: at -0.55 1.6 3.35 0.45 1.4 0.4, sfx: [bonk]}
+- {s: mei, t: 6年間、同じクラスだったもん！, yomi: ろくねんかん、おなじクラスだったもん！, e: angry, mei: angry flail look:souma, cam: at 0.2 1.5 4.2 -0.15 1.35 0.4}
+- {s: souma, t: …小6の卒業式の日, yomi: しょうろくの、そつぎょうしきの、ひ, e: normal, souma: normal idle look:none face:-30, cam: at -0.55 1.6 3.35 0.45 1.4 0.4, bgm: warm}
+- {s: souma, t: 体育館のうらで、ひとりで泣いてたやつ, yomi: たいいくかんの、うらで、ひとりで、ないてたやつ, e: smile, souma: smile idle look:none, cam: at -0.55 1.6 3.35 0.45 1.4 0.4}
+- {s: mei, t: 卒業式で泣いてた子なんて、いっぱいいたし, sub: 泣いてた子なんて、いっぱいいたし, yomi: そつぎょうしきで、ないてたこなんて、いっぱい、いたし, e: confused, mei: confused shrug look:souma, cam: at 0.2 1.5 4.2 -0.15 1.35 0.4}
+- {s: souma, t: 俺のハンカチ、鼻水でぐちゃぐちゃにしたやつ, sub: 俺のハンカチを、鼻水でぐちゃぐちゃにした, yomi: おれの、ハンカチ、はなみずで、ぐちゃぐちゃにしたやつ, e: smug, souma: smug arms look:mei, cam: at -0.55 1.6 3.35 0.45 1.4 0.4, bgm: comedy}
+- {s: mei, t: うわ、最悪じゃん。その子, yomi: うわ、さいあくじゃん。そのこ, e: smug, mei: smug shrug look:souma, cam: at 0.2 1.5 4.2 -0.15 1.35 0.4, sfx: [boing_down]}
+- {s: souma, t: …ほんと最悪。まだ返ってきてないし, yomi: ほんと、さいあく。まだ、かえってきてないし, e: smug, souma: smug idle look:mei, cam: at -0.55 1.6 3.35 0.45 1.4 0.4}
+- {s: mei, t: …ん？ハンカチ？, yomi: ん？ハンカチ？, e: confused, mei: confused tilt look:none, cam: at 0.2 1.5 4.2 -0.15 1.35 0.4, bgm: stop}
+- {d: 0.5, cam: at 0 1.5 4.8 0 1.45 0.2, sfx: [whoosh@0.1], fx: [{tint: mono, keep: true, id: r}], memo: 思い出す（モノクロ）}
+- {s: mei, t: …青いハンカチ。私の机の引き出しに、まだある, sub: 青いハンカチ。私の机に、まだある, yomi: あおい、ハンカチ。わたしの、つくえの、ひきだしに、まだある, e: surprise, mei: surprise idle look:cam, cam: at 0.2 1.5 4.2 -0.15 1.35 0.4, sfx: [ping@0.4]}
+- {s: mei, t: …え。待って。泣いてたの、私？, yomi: え。まって。ないてたの、わたし？, red: true, e: surprise, mei: surprise point look:souma, cam: at 0.2 1.5 4.2 -0.15 1.35 0.4, bgm: kyun, sfx: [heartbeat], fx: [{stop: tint}]}
+- {s: souma, t: 中学で好きになったんじゃない。小6から、ずっと, sub: 中学からじゃない。小6から、ずっと, yomi: ちゅうがくで、すきになったんじゃない。しょうろくから、ずっと, red: true, hl: [小6から], e: shy, souma: shy idle look:mei face:-20, cam: at -0.55 1.6 3.35 0.45 1.4 0.4, sfx: [glitch@1.4, magic@1.6, kira@1.8], fx: [{holo: souma, text: '初恋：芽衣（小6から・継続中）', color: '#ff4d88', size: 52, at: 1.6, keep: true, id: s}, {particles: sparkle, who: souma, area: 1.0, hgt: 2.4, n: 10, at: 1.6, dur: 1.6}], memo: いちばん知りたい答え。初恋なしの理由＝中学より前から芽衣}
+- {s: mei, t: …私のほうが、あとだったんだ, yomi: わたしのほうが、あとだったんだ, e: smilecry, mei: smilecry idle look:souma, cam: at 0.55 1.5 3.2 -0.45 1.28 0.4, sfx: [kira@0.6], fx: [{stop: holo, who: souma}, {holo: mei, text: '中学の初恋：蒼真（今も継続中）', color: '#ff4d88', size: 50, at: 0.6, keep: true, id: m}]}
+- {s: souma, t: …で、ハンカチ。そろそろ返せよ, yomi: で、ハンカチ。そろそろ、かえせよ, e: smile, souma: smile reach look:mei, cam: at -0.2 1.55 4.2 0.15 1.4 0.4}
+- {s: mei, t: …やだ。初恋の記念だもん, yomi: やだ。はつこいの、きねんだもん, red: true, e: smile, mei: shy hug look:souma, souma: shy hug look:mei, pos: {mei: [-0.2, 0.4], souma: [0.2, 0.4]}, cam: at 0 1.45 4.0 0 1.3 0.4, sfx: [kira], fx: [{particles: hearts, area: 1.6, hgt: 2.4, n: 10, keep: true}, {caption: 「中学の初恋」完結, color: '#d81b60', at: 0.8}], memo: キュンのまま終わる}
+tail: 1.0
