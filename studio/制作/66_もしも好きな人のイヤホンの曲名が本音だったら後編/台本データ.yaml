@@ -1,0 +1,41 @@
+id: '66'
+title: [もしも好きな人のイヤホンの, 曲名が本音だったら｜後編]
+genre: 学校・青春 × 恋愛コメディ × 大逆転（「好きなのやめる」には続きがあった）・胸キュン（シリーズ「イヤホンの曲名」第2話・完結）
+mood: kyun
+set: street
+length: [72, 86]
+yomi: {七海: ななみ, 樹: いつき, 千夏: ちなつ, 片想い: かたおもい}
+hook: 最後の曲「好きなのやめる」。曲が終わるまでに、彼の好きな人を聞く
+chars:
+  nanami: {name: 七海, sex: F, age: 18, h: 1.56, build: petite, hair: ponytail, hc: '#2a1b14', tie: '#c62835', skin: '#f7dccb', top: {c: '#2b3550', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#4a4f63'}, shoes: '#3e2723', socks: '#1f1f2e', acc: ['scarf #e57373'], eyes: big, persona: 素直で顔に出やすい。ひとりで考えこむ, rel: 樹と同じクラスの高校3年。ずっと片想い, voice: {base: f, fm: 1.3, r: 1.12}, pos: [-0.3, 0.2]}
+  itsuki: {name: 樹, sex: M, age: 18, h: 1.75, build: slim, hair: short, hc: '#1a1310', skin: '#eccaae', top: {c: '#2b3550', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#4a4f63'}, shoes: '#222222', acc: ['scarf #546e7a'], eyes: tsuri, persona: ぶっきらぼうで照れ屋。顔に出ないぶん曲名に出る, rel: 七海のクラスメイト。帰り道が同じ, voice: {base: m, fm: 1.0, r: 1.06}, pos: [0.3, 0.2]}
+beats:
+- {s: nanami, t: …ねえ、樹。好きな人、いる？, yomi: ねえ、いつき。すきなひと、いる？, pre: 0.2, e: fear, nanami: fear idle look:itsuki face:20, itsuki: normal idle prop:phone look:nanami face:-20, cam: at 0 1.5 4.2 0 1.45 0.2, bgm: tense, sfx: [heartbeat], fx: [{holo: itsuki, text: '♪『好きなのやめる』', color: '#ff8a80', size: 60, keep: true, id: i}, {caption: 前回：樹のイヤホンの曲名は、樹の本音, at: 0}], memo: 前編ラスト「樹の好きな人、聞かなきゃ」の直後}
+- {s: itsuki, t: …いる, yomi: いる, gap: 0.9, e: shy, itsuki: shy lookaway look:none face:-40, cam: close itsuki headroom, sfx: [kira@0.4], fx: [{holo: itsuki, text: '♪『ずっと前から』', color: '#7fdcff', size: 56, at: 0.2, keep: true, id: i}]}
+- {s: nanami, t: 樹のイヤホンを借りると、曲名が本音になる, sub: 借りると、曲名が本音になる, yomi: いつきの、イヤホンを、かりると、きょくめいが、ほんねに、なる, e: shy, nanami: shy idle look:cam, cam: close nanami headroom, fx: [{stop: holo}, {tint: sepia, dur: 3.2}, {caption: 前回, dur: 3.2}, {holo: itsuki, text: '♪『七海、髪切った？』', color: '#7fdcff', size: 54, dur: 3.2, id: r}], memo: ここから前回のふり返り}
+- {d: 1.4, cam: at 0 1.5 4.2 0 1.45 0.2, sfx: [notify@0.1], fx: [{tint: sepia, dur: 1.4}, {notify: {text: '千夏：例のこと、もう言った？'}, at: 0.1, dur: 1.3}, {holo: itsuki, text: '♪『行くなよ』', color: '#7fdcff', size: 60, dur: 1.4, id: r}]}
+- {d: 1.2, cam: at 0 1.5 4.2 0 1.45 0.2, sfx: [glitch], fx: [{tint: sepia, dur: 1.2}, {holo: itsuki, text: '♪『好きなのやめる』', color: '#ff8a80', size: 60, dur: 1.2, id: r}]}
+- {d: 0.5, cam: at 0 1.5 4.2 0 1.45 0.2, sfx: [whoosh], fx: [{flash: 1, dur: 0.3}], memo: ふり返りここまで。今にもどる}
+- {s: nanami, t: …千夏、でしょ, yomi: ちなつ、でしょ, e: sad, nanami: sad lookdown look:none, cam: close nanami headroom, bgm: sad, fx: [{holo: itsuki, text: '♪『ずっと前から』', color: '#7fdcff', size: 56, keep: true, id: i}]}
+- {s: itsuki, t: は？なんで千夏？, yomi: は？なんで、ちなつ？, e: confused, itsuki: confused tilt look:nanami, cam: close itsuki headroom, bgm: comedy, sfx: [boing_up@0.3], fx: [{holo: itsuki, text: '♪『全然ちがう』', color: '#7fdcff', size: 60, at: 0.3, keep: true, id: i}]}
+- {s: nanami, t: だって、千夏に相談したんでしょ。曲名に出てたもん, sub: 千夏に相談したって、曲名に出てたもん, yomi: だって、ちなつに、そうだんしたんでしょ。きょくめいに、でてたもん, e: jealous, nanami: jealous arms look:itsuki, cam: close nanami headroom}
+- {s: itsuki, t: …曲名？, yomi: きょくめい？, e: confused, itsuki: confused phone look:none, cam: close itsuki headroom}
+- {d: 1.0, cam: zoom itsuki headroom, sfx: [stinger@0.2], itsuki: surprise phone look:none, memo: 自分のスマホを見る}
+- {s: itsuki, t: …は！？曲名、ぜんぶ俺の頭ん中じゃん！, sub: 曲名、ぜんぶ俺の頭ん中じゃん！, yomi: は！？きょくめい、ぜんぶ、おれの、あたまんなかじゃん！, red: true, e: surprise, itsuki: surprise flail look:nanami, cam: at 0 1.5 4.2 0 1.45 0.2, sfx: [boing_up]}
+- {s: itsuki, t: 待って。『髪切った？』も、見えてた？, sub: 待って。「髪切った？」も見えてた？, yomi: まって。かみきった？も、みえてた？, e: fear, itsuki: fear facepalm look:none, cam: close itsuki headroom}
+- {s: nanami, t: 『気づいたの、俺だけ』も, sub: 「気づいたの、俺だけ」も, yomi: きづいたの、おれだけ、も, e: smug, nanami: smug idle look:itsuki, cam: close nanami headroom, sfx: [pop]}
+- {s: itsuki, t: …最悪。テスト終わってから、ちゃんと言うつもりだったのに, sub: テスト終わってから言うつもりだったのに, yomi: さいあく。テスト、おわってから、ちゃんと、いうつもりだったのに, e: shy, itsuki: shy facepalm look:none, cam: close itsuki headroom, sfx: [bonk], fx: [{holo: itsuki, text: '♪『もう言うしかない』', color: '#7fdcff', size: 56, at: 1.5, keep: true, id: i}]}
+- {s: nanami, t: …じゃあ、『好きなのやめる』って？, sub: じゃあ「好きなのやめる」って？, yomi: じゃあ、すきなの、やめるって？, e: sad, nanami: sad idle look:itsuki, cam: close nanami headroom, bgm: sad}
+- {s: itsuki, t: 七海、春から東京だろ。だから、もう…やめようって, sub: 春から東京だろ。だから…, yomi: ななみ、はるから、とうきょうだろ。だから、もう、やめようって, e: sad, itsuki: sad lookdown look:none, cam: close itsuki headroom, fx: [{holo: itsuki, text: '♪『でも、やめられない』', color: '#7fdcff', size: 54, at: 2.2, keep: true, id: i}]}
+- {s: nanami, t: …私が、遠くに行くから？, yomi: わたしが、とおくに、いくから？, e: cry, nanami: cry idle look:itsuki, cam: close nanami headroom}
+- {d: 1.2, itsuki: sad idle look:nanami, cam: at 0 1.5 4.2 0 1.45 0.2, sfx: [tick, tick@0.5, tick@1.0], fx: [{caption: 曲の残り、あと30秒}], memo: 曲が終わりそう}
+- {s: nanami, t: 曲、終わっちゃう。…樹、私、先に言っていい？, sub: 曲、終わっちゃう。私、先に言っていい？, yomi: きょく、おわっちゃう。いつき、わたし、さきに、いっていい？, e: fear, nanami: fear idle look:itsuki, cam: close nanami headroom, bgm: tense}
+- {s: itsuki, t: だめ。この曲のタイトル、ほんとは続きがあるんだ, sub: だめ。この曲名、ほんとは続きがある, yomi: だめ。このきょくの、タイトル、ほんとは、つづきが、あるんだ, e: normal, itsuki: normal phoneshow look:nanami, cam: close itsuki headroom, sfx: [heartbeat]}
+- {d: 1.4, cam: at 0 1.5 4.2 0 1.45 0.2, bgm: stop, sfx: [glitch, kira@0.4], fx: [{glitch: , dur: 0.3}, {holo: itsuki, text: '♪『好きなのやめる。片想いの方』', color: '#ff4d88', size: 50, at: 0.3, keep: true, id: i}], memo: 曲名が長くて途中までしか見えていなかった}
+- {s: nanami, t: …片想いの方を、やめる？, yomi: かたおもいのほうを、やめる？, red: true, e: surprise, nanami: surprise idle look:itsuki, cam: zoom nanami headroom, sfx: [heartbeat]}
+- {s: itsuki, t: 片想いは、もうやめる。…七海、好きだ, yomi: かたおもいは、もうやめる。ななみ、すきだ, red: true, sub: 片想いはやめる。好きだ, hl: [好きだ], e: shy, itsuki: shy idle look:nanami, cam: slow itsuki headroom, bgm: kyun, sfx: [heartbeat]}
+- {s: itsuki, t: 東京でも、どこでも。会いに行くから, yomi: とうきょうでも、どこでも。あいにいくから, e: shy, itsuki: shy idle look:nanami, cam: close itsuki headroom}
+- {s: nanami, t: …ずるい。私も、ずっと好きだった, yomi: ずるい。わたしも、ずっと、すきだった, e: smilecry, nanami: smilecry wipe look:itsuki, cam: close nanami headroom, sfx: [kira]}
+- {s: itsuki, t: …あ。次の曲、始まった, yomi: あ。つぎのきょく、はじまった, e: smile, itsuki: smile idle look:none, cam: at 0 1.5 4.2 0 1.45 0.2, sfx: [chime@0.6], fx: [{holo: itsuki, text: '♪『両想い』', color: '#ff4d88', size: 64, at: 0.6, keep: true, id: i}]}
+- {s: nanami, t: …知ってる。もう、曲名見なくても, yomi: しってる。もう、きょくめい、みなくても, e: smile, nanami: shy holdhandL look:itsuki, itsuki: shy holdhand look:nanami, pos: {nanami: [-0.22, 0.2], itsuki: [0.22, 0.2]}, cam: at 0 1.55 4.5 0 1.5 0.2, sfx: [kira], fx: [{particles: hearts, area: 1.8, hgt: 2.6, n: 12, keep: true}, {caption: 「イヤホンの曲名」完結, color: '#d81b60', at: 0.8}], memo: キュンのまま終わる}
+tail: 1.0

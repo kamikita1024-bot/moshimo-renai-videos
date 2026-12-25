@@ -1,0 +1,40 @@
+id: '64'
+title: [もしも5年後の私から, 年賀状が届いたら｜後編]
+genre: カップル × 大逆転（佐伯＝4月からの彼の名字）・感動・胸キュン（シリーズ「5年後の年賀状」第2話・完結）
+mood: sad
+set: bedroom:time=night
+length: [72, 86]
+yomi: {小春: こはる, 陽太: ようた, 佐伯: さえき, 瀬戸: せと, 宮下: みやした, 年賀状: ねんがじょう, 追伸: ついしん}
+hook: 「毎日会ってる」佐伯の正体。5年後の私は、もう答えを書いていた
+chars:
+  koharu: {name: 小春, sex: F, age: 21, h: 1.56, build: slim, hair: long, hc: '#3a2418', skin: '#f7dccb', top: {c: '#f3e3c8', len: hip}, bottom: {t: longskirt, c: '#7b5e57'}, shoes: '#ffffff', socks: '#ffffff', acc: ['earrings #ffd54f'], eyes: big, persona: 明るくて早とちり。不安になると早口, rel: 陽太と付き合って2年の大学生, voice: {base: f, fm: 1.0, r: 1.12}, pos: [-0.42, -0.1]}
+  youta: {name: 陽太, sex: M, age: 21, h: 1.75, build: slim, hair: mush, hc: '#241a14', skin: '#eccaae', top: {c: '#4a6b8a', len: hip, hood: true}, bottom: {t: pants, c: '#2f3640'}, shoes: '#eeeeee', acc: [], eyes: tare, persona: やさしくてマイペース。大事なことをひとりで抱えがち, rel: 小春の彼氏。大学の同級生, voice: {base: m, fm: 0.8, r: 1.06}, pos: [0.42, -0.1]}
+beats:
+- {s: koharu, t: 4月って…あと3か月で、私たち終わるの？, sub: 4月って…私たち、終わるの？, yomi: しがつって、あと、さんかげつで、わたしたち、おわるの？, pre: 0.2, e: cry, koharu: cry idle prop:ticket look:youta face:20, youta: sad idle look:koharu face:-20, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1, bgm: sad, sfx: [heartbeat], fx: [{caption: '前回：5年後の年賀状の名字が「佐伯」', at: 0}], memo: 前編ラスト「4月になったら、言うつもりだった」の直後}
+- {s: youta, t: 終わらない。…変わるのは、俺のほう, yomi: おわらない。かわるのは、おれのほう, hl: [俺のほう], e: sad, youta: sad lookdown look:none, cam: at -0.5 1.58 2.4 0.42 1.45 -0.1, sfx: [heartbeat]}
+- {s: koharu, t: 5年後の私から届いた、年賀状。『結婚しました』, sub: 5年後の私から「結婚しました」, yomi: ごねんごの、わたしから、とどいた、ねんがじょう。けっこん、しました, e: smile, koharu: smile idle look:cam, cam: at 0 1.45 2.7 0 1.25 -0.1, fx: [{tint: sepia, dur: 3.4}, {caption: 前回, dur: 3.4}, {phone: {kind: screen, header: 年賀状（うら）, headbg: '#c62828', big: 結婚しました, bigColor: '#e91e63', lines: ['新しい家族で、がんばります']}, at: 1.2, dur: 2.0}], memo: ここから前回のふり返り}
+- {d: 1.5, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1, sfx: [stinger@0.2], fx: [{tint: sepia, dur: 1.5}, {phone: {kind: screen, header: 差出人, headbg: '#c62828', big: 佐伯 小春, bigColor: '#212121', lines: ['（旧姓 宮下）']}}], memo: 瀬戸じゃない}
+- {s: youta, t: 毎日、会ってる, yomi: まいにち、あってる, e: sad, youta: sad lookdown look:none, cam: at -0.5 1.58 2.4 0.42 1.45 -0.1, fx: [{tint: sepia, dur: 1.8}]}
+- {d: 0.5, cam: at 0 1.45 2.7 0 1.25 -0.1, sfx: [whoosh], fx: [{flash: 1, dur: 0.3}], memo: ふり返りここまで。今にもどる}
+- {s: koharu, t: 毎日会ってる佐伯って、浮気相手！？, sub: 佐伯って、浮気相手！？, yomi: まいにち、あってる、さえきって、うわきあいて！？, red: true, e: jealous, koharu: jealous point look:youta, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1, bgm: tense, sfx: [boing_up]}
+- {s: youta, t: 浮気じゃない。…毎朝、鏡の前で会ってる, sub: 浮気じゃない。毎朝、鏡の前で会ってる, yomi: うわきじゃない。まいあさ、かがみの、まえで、あってる, e: shy, youta: shy lookaway look:none face:-40, cam: at -0.5 1.58 2.4 0.42 1.45 -0.1, sfx: [ping]}
+- {s: koharu, t: 鏡！？…え、陽太、ナルシスト？, yomi: かがみ！？え、ようた、ナルシスト？, e: confused, koharu: confused tilt look:youta, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1, bgm: comedy, sfx: [boing_down]}
+- {s: koharu, t: じゃあ、ちゃんと言って。…こわいよ, yomi: じゃあ、ちゃんといって。こわいよ, e: sad, koharu: sad lookdown look:none, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1, bgm: sad}
+- {d: 0.6, cam: at -0.35 1.6 1.95 0.42 1.5 -0.1, sfx: [heartbeat], youta: sad idle look:koharu, memo: 言うか迷う間}
+- {s: youta, t: …母さん、4月に再婚するんだ, yomi: かあさん、しがつに、さいこんするんだ, hl: [再婚], e: sad, youta: sad idle look:koharu, cam: at -0.5 1.58 2.4 0.42 1.45 -0.1, bgm: warm}
+- {s: youta, t: うん。いい人なんだ。俺もうれしい, yomi: うん。いいひと、なんだ。おれも、うれしい, e: smile, youta: smile idle look:koharu, cam: at -0.5 1.58 2.4 0.42 1.45 -0.1}
+- {s: youta, t: …でも、名字が変わるんだ。俺の, yomi: でも、みょうじが、かわるんだ。おれの, red: true, hl: [名字], e: sad, youta: sad lookdown look:none, cam: at -0.35 1.6 1.95 0.42 1.5 -0.1, sfx: [heartbeat]}
+- {s: koharu, t: 陽太の名字が…変わる？, yomi: ようたの、みょうじが、かわる？, e: confused, koharu: confused tilt look:youta, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1}
+- {s: youta, t: ずっと瀬戸陽太だったのに。自分じゃなくなるみたいで, sub: ずっと瀬戸陽太だったのに, yomi: ずっと、せとようた、だったのに。じぶんじゃ、なくなるみたいで, e: sad, youta: sad idle look:none face:-30, cam: at -0.5 1.58 2.4 0.42 1.45 -0.1}
+- {s: youta, t: 小春に、どう言えばいいか分かんなかった, sub: 小春に、どう言えばいいか分かんなくて, yomi: こはるに、どういえば、いいか、わかんなかった, e: sad, youta: sad lookdown look:none, cam: at -0.5 1.58 2.4 0.42 1.45 -0.1}
+- {s: koharu, t: …待って。年賀状、まだ続きがある, sub: 待って。年賀状、まだ続きがある, yomi: まって。ねんがじょう、まだ、つづきが、ある, e: surprise, koharu: surprise lookdown look:none, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1, sfx: [paper]}
+- {d: 1.8, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1, sfx: [paper, kira@0.6], fx: [{phone: {kind: screen, header: 追伸, headbg: '#c62828', big: 追伸, bigColor: '#c62828', lines: ['名字が変わっても', '陽太は、陽太だよ']}}], memo: 5年後の私は、もう答えを書いていた}
+- {s: koharu, t: 『名字が変わっても、陽太は陽太だよ』, sub: 「名字が変わっても、陽太は陽太だよ」, yomi: みょうじが、かわっても、ようたは、ようただよ, hl: [陽太は陽太], e: smilecry, koharu: smilecry idle look:youta, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1, bgm: kyun}
+- {s: youta, t: …5年後の小春に、先に言われた, yomi: ごねんごの、こはるに、さきに、いわれた, e: smilecry, youta: smilecry wipe look:koharu, cam: at -0.5 1.58 2.4 0.42 1.45 -0.1}
+- {s: koharu, t: 今の私も言う。陽太は、陽太だよ, yomi: いまの、わたしも、いう。ようたは、ようただよ, e: smile, koharu: smile idle look:youta, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1, sfx: [kira]}
+- {s: koharu, t: …ん？じゃあ、新しい名字って, yomi: ん？じゃあ、あたらしい、みょうじって, e: confused, koharu: confused tilt look:youta, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1, bgm: stop}
+- {s: youta, t: 4月から、俺は…佐伯陽太, yomi: しがつから、おれは、さえき、ようた, red: true, hl: [佐伯陽太], e: shy, youta: shy idle look:koharu, cam: at -0.35 1.6 1.95 0.42 1.5 -0.1, sfx: [heartbeat]}
+- {s: koharu, t: …佐伯、小春。それって, sub: 「佐伯小春」…それって, yomi: さえき、こはる。それって, e: surprise, koharu: surprise idle look:youta, cam: at 0.35 1.52 1.95 -0.42 1.4 -0.1, sfx: [heartbeat, heartbeat@0.6]}
+- {s: koharu, t: 5年後の私、陽太と結婚してるんじゃん！, sub: 5年後の私、陽太と結婚してる！, yomi: ごねんごの、わたし、ようたと、けっこんしてるんじゃん！, red: true, e: smilecry, koharu: smilecry jump look:youta, cam: at 0 1.45 2.7 0 1.25 -0.1, bgm: kyun, sfx: [boing_up, kira@0.4], fx: [{phone: {kind: screen, header: 写真, headbg: '#c62828', big: 佐伯 陽太・小春, bigColor: '#e91e63', lines: ['指のうしろは、やっぱり陽太']}, at: 1.0, dur: 2.2}, {particles: hearts, area: 1.6, hgt: 2.4, n: 10, at: 1.0, dur: 2.0}], memo: いちばん知りたい答え。最後の数秒}
+- {s: youta, t: …プロポーズは、俺から先に言うから, yomi: プロポーズは、おれから、さきに、いうから, e: shy, youta: shy holdhand look:koharu, koharu: shy holdhandL look:youta, pos: {koharu: [-0.25, -0.2], youta: [0.25, -0.2]}, cam: at 0 1.55 2.75 0 1.5 -0.2, sfx: [kira], fx: [{particles: hearts, area: 1.6, hgt: 2.4, n: 10, keep: true}, {caption: 「5年後の年賀状」完結, color: '#c62828', at: 1.0}], memo: キュンのまま終わる}
+tail: 0.8
