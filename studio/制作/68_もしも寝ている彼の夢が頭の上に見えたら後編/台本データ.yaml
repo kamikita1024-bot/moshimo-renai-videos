@@ -1,0 +1,41 @@
+id: '68'
+title: [もしも寝ている彼の夢が, 頭の上に見えたら｜後編]
+genre: カップル（同棲）× 大逆転（「出て——」は「出ていかないで」。「むり」は「紗奈がいないのは、むり」）・笑い・胸キュン（シリーズ「彼の夢」第2話・完結）
+mood: kyun
+set: apartment:variant=couple
+length: [72, 86]
+yomi: {紗奈: さな, 涼: りょう, 内見: ないけん}
+hook: 「私たち、終わるの？」に、寝ている彼が「…終わりたく、ない」。夢には「紗奈が、いなくなる」
+chars:
+  sana: {name: 紗奈, sex: F, age: 23, h: 1.58, build: slim, hair: halfup, hc: '#3b2a20', skin: '#f7dccb', top: {c: '#c97b84', len: hip}, bottom: {t: longskirt, c: '#8d6e63'}, shoes: '#ffffff', socks: '#ffffff', acc: ['ring #e0e0e0'], eyes: big, persona: さみしがりで、こわいことほど確かめたくなる, rel: 涼と同棲して、もうすぐ1年の社会人, voice: {base: f, fm: 0.8, r: 1.1}, pos: [-0.45, -1.45, 0.08]}
+  ryo: {name: 涼, sex: M, age: 24, h: 1.76, build: normal, hair: center, hc: '#1c1510', skin: '#eccaae', top: {c: '#3f5f7a', len: hip, hood: true}, bottom: {t: pants, c: '#2f3640'}, shoes: '#eeeeee', acc: ['ring #e0e0e0'], eyes: tare, persona: やさしくて心配性。大事なことほど口に出せない, rel: 紗奈の彼氏。最近、仕事帰りにすぐ寝てしまう, voice: {base: m, fm: 0.6, r: 1.04}, pos: [0.45, -1.45, 0.08]}
+beats:
+- {s: ryo, t: …終わり…たく、ない…, yomi: おわり。たく、ない, v: {r: 0.85}, pre: 0.2, e: sad, ryo: closed sit look:none face:-10, sana: fear sit look:ryo face:15, cam: close ryo headroom, bgm: tense, sfx: [heartbeat, kira@0.5], fx: [{holo: ryo, text: '💤 紗奈が、いなくなる', color: '#ff8a80', size: 56, at: 0.5, keep: true, id: d}, {caption: 前回：寝ている彼の夢が、頭の上に見える, at: 0}], memo: 前編ラスト「私たち、終わるの？」に寝言で返す}
+- {s: sana, t: …え。いなくなるのは、私なの？, sub: え。いなくなるのは、私なの？, yomi: え。いなくなるのは、わたしなの？, red: true, e: surprise, sana: surprise sit look:ryo, cam: close sana headroom, sfx: [boing_up]}
+- {s: sana, t: 涼の夢で、私はさよならされてた, sub: 夢で、私はさよならされてた, yomi: りょうのゆめで、わたしは、さよならされてた, e: sad, sana: sad sit look:cam, cam: close sana headroom, fx: [{stop: holo}, {tint: sepia, dur: 2.6}, {caption: 前回, dur: 2.6}, {holo: ryo, text: '💤 紗奈に、さよならを言う', color: '#c5b3ff', size: 54, dur: 2.6, id: r}], memo: ここから前回のふり返り}
+- {d: 1.5, cam: at 0 1.3 2.65 0 1.1 -1.45, sfx: [notify@0.1], fx: [{tint: sepia, dur: 1.5}, {notify: {text: '不動産：1人暮らしの部屋、土曜に内見OK'}, at: 0.1, dur: 1.4}]}
+- {d: 1.4, cam: close ryo headroom, sfx: [glitch@0.1], fx: [{tint: sepia, dur: 1.4}, {holo: ryo, text: '💤 「紗奈、出て——」', color: '#ff8a80', size: 58, dur: 1.4, id: r}]}
+- {d: 0.5, cam: at 0 1.3 2.65 0 1.1 -1.45, sfx: [whoosh], fx: [{flash: 1, dur: 0.3}], memo: ふり返りここまで。今にもどる}
+- {d: 1.1, cam: close ryo headroom, sfx: [kira@0.2], fx: [{holo: ryo, text: '💤 紗奈を、引き止めたい', color: '#c5b3ff', size: 54, at: 0.2, keep: true, id: d}], memo: 新しい手がかり1}
+- {s: sana, t: 引き止めたい…？私、どこにも行かないよ？, sub: 引き止めたい…？どこにも行かないよ？, yomi: ひきとめたい？わたし、どこにも、いかないよ？, e: confused, sana: confused sit look:ryo, cam: close sana headroom, bgm: sad}
+- {s: ryo, t: …三日前の…寝言…, yomi: みっかまえの。ねごと, v: {r: 0.85}, e: sad, ryo: closed sit look:none, cam: close ryo headroom, sfx: [kira@0.9], fx: [{holo: ryo, text: '💤 3日前。紗奈の寝言', color: '#c5b3ff', size: 54, at: 0.9, keep: true, id: d}], memo: 新しい手がかり2}
+- {s: sana, t: 寝言？…私の？, yomi: ねごと？わたしの？, e: confused, sana: confused tilt look:ryo, cam: close sana headroom}
+- {d: 1.3, cam: close ryo headroom, bgm: stop, sfx: [stinger@0.2], fx: [{holo: ryo, text: '💤 「涼とは、もう無理」', color: '#ff8a80', size: 58, at: 0.2, keep: true, id: d}], memo: 新しい手がかり3：原因は紗奈の寝言}
+- {s: sana, t: …私、そんなこと言ったの！？, yomi: わたし、そんなこと、いったの！？, red: true, e: surprise, sana: surprise flail look:cam, cam: zoom sana headroom, bgm: comedy, sfx: [boing_up]}
+- {s: sana, t: 言ってない！…いや、寝てたから知らないけど！, sub: 言ってない！…寝てたから知らないけど！, yomi: いってない！いや、ねてたから、しらないけど！, e: angry, sana: angry flail look:ryo, cam: at 0 1.3 2.65 0 1.1 -1.45, sfx: [bonk]}
+- {d: 1.1, cam: close ryo headroom, bgm: sad, sfx: [kira@0.2], fx: [{holo: ryo, text: '💤 だから、俺が出ていく', color: '#c5b3ff', size: 54, at: 0.2, keep: true, id: d}], memo: 新しい手がかり4}
+- {s: sana, t: ひとり暮らしの部屋って…涼が、出ていくための？, sub: ひとり暮らしの部屋…涼が出ていくため？, yomi: ひとりぐらしの、へやって。りょうが、でていくための？, e: cry, sana: cry sit look:ryo, cam: close sana headroom, sfx: [heartbeat]}
+- {s: sana, t: …涼、起きて。お願い、起きて, yomi: りょう、おきて。おねがい、おきて, e: cry, sana: cry sit look:ryo, cam: at 0 1.3 2.65 0 1.1 -1.45}
+- {d: 1.0, ryo: surprise sit look:sana, cam: close ryo headroom, sfx: [boing_up@0.2], fx: [{stop: holo}], memo: 涼が起きる。夢の表示が消える}
+- {s: ryo, t: …ん。紗奈？…なんで泣いてんの, sub: 紗奈？…なんで泣いてんの, yomi: ん。さな？なんで、ないてんの, e: confused, ryo: confused sit look:sana, cam: close ryo headroom}
+- {s: sana, t: 涼の夢、ぜんぶ見えてた。三日前の、私の寝言まで, sub: 夢、ぜんぶ見えてた。私の寝言まで, yomi: りょうのゆめ、ぜんぶ、みえてた。みっかまえの、わたしの、ねごとまで, e: sad, sana: sad sit look:ryo, cam: close sana headroom}
+- {s: ryo, t: …そっか。見えちゃったか, yomi: そっか。みえちゃったか, e: sad, ryo: sad lookdown look:none, cam: close ryo headroom, sfx: [heartbeat]}
+- {s: ryo, t: 紗奈に無理させてるなら、ちゃんと聞こうと思ってた。明日の朝, sub: 無理させてるなら、明日の朝、聞こうと思ってた, yomi: さなに、むりさせてるなら、ちゃんと、きこうと、おもってた。あしたのあさ, e: sad, ryo: sad sit look:sana, cam: close ryo headroom}
+- {s: sana, t: …明日、なんて言うつもりだったの, sub: 明日、なんて言うつもりだったの, yomi: あした、なんて、いうつもりだったの, e: fear, sana: fear sit look:ryo, cam: slow sana headroom, bgm: tense, sfx: [tick, tick@0.5, tick@1.0]}
+- {s: ryo, t: …紗奈、出て——, yomi: さな、でて, gap: 0.7, e: sad, ryo: sad sit look:sana, cam: close ryo headroom, bgm: stop, sfx: [stinger@0.4], memo: 前編と同じ言葉で止まる}
+- {s: sana, t: …やっぱり、出ていけって…？, yomi: やっぱり、でていけって？, e: cry, sana: cry sit look:ryo, cam: zoom sana headroom, sfx: [heartbeat]}
+- {s: ryo, t: ちがう。…出ていかないで。俺、紗奈がいないのは、むり, sub: 出ていかないで。紗奈がいないのは、むり, yomi: ちがう。でていかないで。おれ、さながいないのは、むり, hl: [出ていかないで], red: true, e: cry, ryo: cry sit look:sana, sana: surprise sit look:ryo, cam: at 0 1.3 2.4 0 1.1 -1.45, bgm: kyun, sfx: [kira], memo: 答えは最後の数秒。前編の「むり」の意味がひっくり返る}
+- {s: sana, t: …さっきの『むり』って、そっちの『むり』！？, sub: さっきの「むり」って、そっちの！？, yomi: さっきの、むりって、そっちの、むり！？, e: smilecry, sana: smilecry sit look:ryo, cam: close sana headroom, sfx: [heartbeat]}
+- {d: 1.3, sana: closed sit look:none, ryo: smile sit look:sana, cam: at 0 1.3 2.65 0 1.1 -1.45, sfx: [kira@0.5], fx: [{holo: sana, text: '💤 涼のカレー、もう無理（5杯目）', color: '#ffe082', size: 48, at: 0.4, keep: true, id: s}], memo: 安心して寝落ちした紗奈の夢。「もう無理」の正体}
+- {s: ryo, t: …カレーかよ。…内見、キャンセルしとこ, sub: …カレーかよ。内見、キャンセルしとこ, yomi: カレーかよ。ないけん、キャンセルしとこ, e: smile, ryo: smile sit look:sana, cam: at 0 1.3 2.65 0 1.1 -1.45, sfx: [pop], fx: [{particles: hearts, area: 1.8, hgt: 2.4, n: 12, keep: true}, {caption: 「彼の夢」完結, color: '#7e57c2', at: 1.2}], memo: 当てられない一言で、笑ってキュンのまま終わる}
+tail: 1.0

@@ -1,0 +1,38 @@
+id: '70'
+title: [もしも好きな人の本当の注文が, 頭の上に出たら｜後編]
+genre: バイト先・片想い × 恋愛コメディ × 大逆転（莉奈は妹。手紙の宛名は「柚葉さんへ」）・胸キュン（シリーズ「本当の注文」第2話・完結）
+mood: kyun
+set: cafe:time=day
+length: [72, 86]
+yomi: {柚葉: ゆずは, 湊: みなと, 莉奈: りな, 承りました: うけたまわりました}
+hook: 「…なにを、ください？」の直後、彼が「やっぱ、いいです」。本当の注文は「まだ、こわい」
+chars:
+  yuzuha: {name: 柚葉, sex: F, age: 20, h: 1.57, build: slim, hair: ponytail, hc: '#4a2c1d', tie: '#ffffff', skin: '#f7dccb', top: {c: '#ffffff', len: hip}, bottom: {t: pants, c: '#3e2723'}, shoes: '#3e2723', acc: ['apron #6d4c41'], eyes: big, persona: 明るくて、思ったことが顔に出る。心の中でよくひとりごと, rel: カフェでバイトする大学生。3か月前から毎日来る湊に片想い, voice: {base: f, fm: 1.4, r: 1.12}, pos: [0.15, 0.2]}
+  minato: {name: 湊, sex: M, age: 21, h: 1.77, build: slim, hair: mush, hc: '#201812', skin: '#eccaae', top: {c: '#7a8b6f', len: hip}, bottom: {t: pants, c: '#2d3436'}, shoes: '#dddddd', acc: ['glasses #333333'], eyes: tare, persona: 物静かで照れ屋。口数は少ないが顔は正直, rel: 毎日来る常連の大学生, voice: {base: m, fm: 0.9, r: 1.04}, pos: [0.75, 0.3]}
+beats:
+- {s: minato, t: …やっぱ、いいです。忘れてください, yomi: やっぱ、いいです。わすれてください, pre: 0.2, e: shy, minato: shy idle face:-50 look:yuzuha, yuzuha: fear idle face:60 look:minato, cam: at 0.05 1.55 2.4 0.75 1.45 0.3, bgm: tense, sfx: [kira@1.4], fx: [{caption: '前回：好きな人が注文すると、頭の上に“本当の注文”が出る', at: 0}, {holo: minato, text: '本当の注文：■■■を、ください', color: '#ff8a80', size: 58, keep: true, id: o}, {holo: minato, text: '本当の注文：まだ、こわい', color: '#ffd180', size: 56, at: 1.4, keep: true, id: o}], memo: 前編ラスト「なにを、ください？」の直後}
+- {s: yuzuha, t: いや、いちばん気になるところ！, yomi: いや、いちばん、きになるところ！, e: angry, yuzuha: angry flail look:cam, cam: at 0.3 1.45 3.1 0.42 1.42 0.25, bgm: comedy, sfx: [boing_up]}
+- {s: yuzuha, t: 彼が注文すると、頭の上に本当の注文が出る, sub: 頭の上に、本当の注文が出る, yomi: かれが、ちゅうもんすると、あたまのうえに、ほんとうの、ちゅうもんが、でる, e: sad, yuzuha: sad idle look:cam, cam: at 0.42 1.5 3.9 0.45 1.4 0.25, fx: [{stop: holo}, {tint: sepia, dur: 3.4}, {caption: 前回, dur: 3.4}, {holo: minato, text: '本当の注文：莉奈に、会いたい', color: '#ff8a80', size: 56, dur: 3.4, id: r}], memo: ここから前回のふり返り}
+- {d: 1.4, cam: at 0.05 1.55 2.4 0.75 1.45 0.3, sfx: [paper@0.1], minato: shy offer prop:ticket, fx: [{tint: sepia, dur: 1.4}, {holo: minato, text: '本当の注文：ちゃんと、届いてほしい', color: '#ffd180', size: 52, dur: 1.4, id: r}]}
+- {d: 0.5, minato: shy idle prop:none, yuzuha: sad idle prop:ticket, cam: at 0.42 1.5 3.9 0.45 1.4 0.25, sfx: [whoosh], fx: [{flash: 1, dur: 0.3}, {holo: minato, text: '本当の注文：まだ、こわい', color: '#ffd180', size: 56, keep: true, id: o}], memo: ふり返りここまで。今にもどる}
+- {s: yuzuha, t: …あの。湊さんって、莉奈と、どういう関係なんですか, sub: 湊さんって、莉奈とどういう関係なんですか, yomi: あの。みなとさんって、りなと、どういう、かんけいなんですか, e: normal, yuzuha: normal idle look:minato, cam: at 0.3 1.45 3.1 0.42 1.42 0.25, bgm: tense, sfx: [heartbeat]}
+- {s: minato, t: え。…昔から、一緒っていうか, yomi: え。むかしから、いっしょっていうか, e: confused, minato: confused lookaway look:none, cam: at 0.05 1.55 2.4 0.75 1.45 0.3, sfx: [kira@1.4], fx: [{holo: minato, text: '本当の注文：バレたくない', color: '#ff8a80', size: 56, at: 1.4, keep: true, id: o}], memo: 新しい手がかり1}
+- {s: yuzuha, t: 昔から一緒…幼なじみ？, yomi: むかしから、いっしょ。おさななじみ？, e: sad, yuzuha: sad idle look:cam, cam: at 0.3 1.45 2.7 0.4 1.42 0.25}
+- {s: minato, t: …家も、一緒なんで, yomi: いえも、いっしょなんで, e: shy, minato: shy idle look:yuzuha, cam: at 0.05 1.55 2.4 0.75 1.45 0.3, sfx: [kira@0.9], fx: [{holo: minato, text: '本当の注文：毎日、顔合わせてる', color: '#ff8a80', size: 54, at: 0.9, keep: true, id: o}], memo: 新しい手がかり2}
+- {s: yuzuha, t: 一緒に住んでるの！？, yomi: いっしょに、すんでるの！？, red: true, e: surprise, yuzuha: surprise backstep look:minato, cam: at 0.3 1.45 2.7 0.4 1.42 0.25, bgm: stop, sfx: [stinger]}
+- {s: yuzuha, t: 莉奈、彼氏いないって言ってたのに…, sub: 莉奈、彼氏いないって言ってたのに…, yomi: りな、かれし、いないって、いってたのに, e: cry, yuzuha: cry idle look:cam, cam: at 0.3 1.45 3.1 0.42 1.42 0.25, bgm: sad}
+- {s: minato, t: 莉奈、うるさいんですよ。早く言えって, sub: 莉奈、うるさいんですよ。早く言えって, yomi: りな、うるさいんですよ。はやく、いえって, e: shy, minato: shy idle look:none, cam: at 0.05 1.55 2.4 0.75 1.45 0.3, sfx: [kira@1.8], fx: [{holo: minato, text: '本当の注文：背中、押された', color: '#ffd180', size: 56, at: 1.8, keep: true, id: o}], memo: 新しい手がかり3}
+- {s: yuzuha, t: 早く言えって…なにを？, yomi: はやく、いえって、なにを？, e: confused, yuzuha: confused tilt look:minato, cam: at 0.3 1.45 3.1 0.42 1.42 0.25}
+- {s: minato, t: …それは、手紙に, yomi: それは、てがみに, e: shy, minato: shy lookaway look:none, cam: at 0.05 1.55 2.4 0.75 1.45 0.3, bgm: comedy, sfx: [boing_down@0.9], fx: [{holo: minato, text: '本当の注文：今読まれたら、むり', color: '#ffd180', size: 54, at: 0.9, keep: true, id: o}]}
+- {d: 1.5, cam: at 0.42 1.5 3.9 0.45 1.4 0.25, sfx: [paper], fx: [{phone: {kind: screen, header: 手紙（おもて）, headbg: '#6d4c41', big: 莉奈へ, bigColor: '#212121', lines: ['これ、ちゃんと渡して']}}], memo: 柚葉が封筒のおもてを見る}
+- {s: yuzuha, t: …莉奈への手紙を、私が渡すんだ, sub: 莉奈への手紙を、私が渡すんだ, yomi: りなへの、てがみを、わたしが、わたすんだ, e: sad, yuzuha: sad idle look:none, cam: at 0.3 1.45 2.7 0.4 1.42 0.25, bgm: sad}
+- {s: yuzuha, t: …わかりました。莉奈に、ちゃんと渡しておきますね, sub: 莉奈に、ちゃんと渡しておきますね, yomi: わかりました。りなに、ちゃんと、わたしておきますね, e: smilecry, yuzuha: smilecry idle look:minato, cam: at 0.3 1.45 3.1 0.42 1.42 0.25}
+- {s: minato, t: 待って。…最後の注文、まだです, sub: 待って。最後の注文、まだです, yomi: まって。さいごの、ちゅうもん、まだです, e: normal, minato: normal reach look:yuzuha, cam: at 0.05 1.55 2.4 0.75 1.45 0.3, bgm: tense, sfx: [glitch@0.8], fx: [{glitch: , at: 0.8, dur: 0.3}, {holo: minato, text: '本当の注文：■■■を、ください', color: '#ff8a80', size: 58, at: 0.8, keep: true, id: o}]}
+- {s: yuzuha, t: 莉奈の連絡先なら、もう持ってますよね, sub: 莉奈の連絡先なら、持ってますよね, yomi: りなの、れんらくさきなら、もう、もってますよね, e: sad, yuzuha: sad idle look:minato, cam: at 0.3 1.45 3.1 0.42 1.42 0.25}
+- {s: minato, t: ちがう。…その封筒、うらを見てください, sub: ちがう。封筒の、うらを見て, yomi: ちがう。そのふうとう、うらを、みてください, e: shy, minato: shy idle look:yuzuha, cam: at 0.05 1.55 2.4 0.75 1.45 0.3, bgm: stop, sfx: [heartbeat]}
+- {d: 1.8, cam: at 0.42 1.5 3.9 0.45 1.4 0.25, sfx: [paper, stinger@0.4], fx: [{phone: {kind: screen, header: 手紙（うら）, headbg: '#d81b60', big: 柚葉さんへ, bigColor: '#d81b60', lines: ['妹の莉奈に、渡してもらう予定でした']}}], memo: 答え1：宛名は柚葉。莉奈は妹}
+- {s: yuzuha, t: …いもうと！？, yomi: いもうと！？, red: true, e: surprise, yuzuha: surprise backstep look:minato, cam: at 0.3 1.45 2.7 0.4 1.42 0.25, bgm: comedy, sfx: [boing_up]}
+- {s: minato, t: 最後の注文。…柚葉さんの、次の休みを、ください, sub: 柚葉さんの、次の休みをください, yomi: さいごの、ちゅうもん。ユズハさんの、つぎの、やすみを、ください, hl: [次の休み], red: true, e: shy, minato: shy offer look:yuzuha, cam: at 0.42 1.5 3.9 0.45 1.4 0.25, bgm: kyun, sfx: [kira@0.3], fx: [{holo: minato, text: '本当の注文：柚葉さんの、次の休み', color: '#ff4d88', size: 52, at: 0.3, keep: true, id: o}], memo: 答え2。隠れていたのは「次の休み」}
+- {s: yuzuha, t: …ご注文、承りました, yomi: ごちゅうもん、うけたまわりました, e: smilecry, yuzuha: smilecry idle look:minato, cam: at 0.3 1.45 3.1 0.42 1.42 0.25, sfx: [kira], fx: [{particles: hearts, area: 1.8, hgt: 2.6, n: 12, keep: true}]}
+- {s: minato, t: …あと、来週から俺も、ここでバイトです, sub: …あと、来週から俺もここでバイトです, yomi: あと、らいしゅうから、おれも、ここで、バイトです, e: smile, minato: smile idle look:yuzuha, yuzuha: surprise idle look:minato, cam: at 0.42 1.5 3.9 0.45 1.4 0.25, sfx: [pop@0.5], fx: [{holo: minato, text: '本当の注文：毎日、となりにいたい', color: '#ff4d88', size: 52, at: 0.4, keep: true, id: o}, {caption: 「本当の注文」完結, color: '#d81b60', at: 1.4}], memo: 「来られなくなる」の本当の意味。当てられない一言で終わる}
+tail: 1.0

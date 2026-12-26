@@ -1,0 +1,40 @@
+id: '67'
+title: [もしも寝ている彼の夢が, 頭の上に見えたら｜前編]
+genre: カップル（同棲）× 恋愛ミステリー × 切ない（うたた寝する彼の夢で、私がさよならされている。シリーズ「彼の夢」第1話・つづく）
+mood: tense
+set: apartment:variant=couple
+length: [72, 86]
+yomi: {紗奈: さな, 涼: りょう, 内見: ないけん}
+hook: 0秒目、ソファで寝落ちした彼の頭の上に「紗奈に、さよならを言う」
+chars:
+  sana: {name: 紗奈, sex: F, age: 23, h: 1.58, build: slim, hair: halfup, hc: '#3b2a20', skin: '#f7dccb', top: {c: '#c97b84', len: hip}, bottom: {t: longskirt, c: '#8d6e63'}, shoes: '#ffffff', socks: '#ffffff', acc: ['ring #e0e0e0'], eyes: big, persona: さみしがりで、こわいことほど確かめたくなる, rel: 涼と同棲して、もうすぐ1年の社会人, voice: {base: f, fm: 0.8, r: 1.1}, pos: [-0.45, -1.45, 0.08]}
+  ryo: {name: 涼, sex: M, age: 24, h: 1.76, build: normal, hair: center, hc: '#1c1510', skin: '#eccaae', top: {c: '#3f5f7a', len: hip, hood: true}, bottom: {t: pants, c: '#2f3640'}, shoes: '#eeeeee', acc: ['ring #e0e0e0'], eyes: tare, persona: やさしくて心配性。大事なことほど口に出せない, rel: 紗奈の彼氏。最近、仕事帰りにすぐ寝てしまう, voice: {base: m, fm: 0.6, r: 1.04}, pos: [0.45, -1.45, 0.08]}
+beats:
+- {s: sana, t: …待って。涼の夢で、私、さよならされてる…？, sub: 待って。涼の夢で、私、さよならされてる？, yomi: まって。りょうのゆめで、わたし、さよならされてる？, red: true, pre: 0.1, e: surprise, sana: surprise sit look:ryo face:15, ryo: closed sit look:none face:-10, cam: at 0 1.3 2.65 0 1.1 -1.45, bgm: tense, sfx: [boing_up], fx: [{holo: ryo, text: '💤 紗奈に、さよならを言う', color: '#c5b3ff', size: 54, keep: true, id: d}, {caption: 寝ている彼の夢が、頭の上に見える, at: 2.4}], memo: 0秒目に不思議。ルールは字幕で}
+- {s: sana, t: いつもは、どうでもいい夢しか出ないのに…, yomi: いつもは、どうでもいい、ゆめしか、でないのに, e: confused, sana: confused sit look:cam, cam: close sana headroom, fx: [{caption: 寝ている彼の夢が、頭の上に見える}]}
+- {s: ryo, t: …ん…紗奈…ごめん…, yomi: ん。さな。ごめん, v: {r: 0.85}, e: sad, ryo: closed sit look:none, cam: close ryo headroom, sfx: [kira@0.8], fx: [{holo: ryo, text: '💤 駅。紗奈が、泣いてる', color: '#c5b3ff', size: 54, at: 0.8, keep: true, id: d}], memo: 新しい手がかり1}
+- {s: sana, t: 泣いてるの、私！？なんで涼があやまるの, sub: 泣いてるの私！？なんで涼があやまるの, yomi: ないてるの、わたし！？なんで、りょうが、あやまるの, e: fear, sana: fear sit look:ryo, cam: close sana headroom, sfx: [heartbeat]}
+- {d: 1.1, cam: close ryo headroom, bgm: comedy, sfx: [pop@0.3], fx: [{holo: ryo, text: '💤 から揚げ、うまい', color: '#ffe082', size: 56, at: 0.3, keep: true, id: d}], memo: 一度ゆるめる}
+- {s: sana, t: …から揚げ？なんだ、夢が変わっただけか, sub: から揚げ？…なんだ、夢が変わっただけか, yomi: からあげ？なんだ、ゆめが、かわっただけか, e: relief, sana: relief sit look:cam, cam: close sana headroom, sfx: [boing_down]}
+- {s: ryo, t: …もう…限界…, yomi: もう。げんかい, v: {r: 0.85}, e: sad, ryo: closed sit look:none, cam: close ryo headroom, bgm: tense, sfx: [stinger@0.7], fx: [{holo: ryo, text: '💤 言わなきゃ。もう限界って', color: '#c5b3ff', size: 52, at: 0.7, keep: true, id: d}], memo: 新しい手がかり2}
+- {s: sana, t: 限界…？昨日だって、ふつうに笑ってたじゃん, sub: 限界…？昨日もふつうに笑ってたじゃん, yomi: げんかい？きのうだって、ふつうに、わらってたじゃん, e: sad, sana: sad sit look:ryo, cam: close sana headroom, bgm: sad}
+- {s: sana, t: 最近、帰ってきたらすぐ寝ちゃうし。話しかけても、上の空だし, sub: 最近、帰ったらすぐ寝ちゃうし…, yomi: さいきん、かえってきたら、すぐねちゃうし。はなしかけても、うわのそらだし, e: sad, sana: sad sit look:none, cam: at 0 1.3 2.65 0 1.1 -1.45}
+- {d: 1.2, cam: close ryo headroom, sfx: [kira@0.3], fx: [{holo: ryo, text: '💤 ペアのマグを、箱にしまう', color: '#c5b3ff', size: 52, at: 0.3, keep: true, id: d}], memo: 新しい手がかり3}
+- {s: sana, t: ペアのマグ…去年、ふたりで選んだやつ, sub: ペアのマグ…ふたりで選んだやつ, yomi: ペアのマグ。きょねん、ふたりで、えらんだやつ, e: cry, sana: cry sit look:cam, cam: slow sana headroom, sfx: [heartbeat]}
+- {d: 1.0, ryo: closed sitphone prop:phone look:none, cam: at 0 1.3 2.65 0 1.1 -1.45, sfx: [notify@0.2], fx: [{notify: {text: '不動産：1人暮らしの部屋、土曜に内見OK'}, at: 0.2, dur: 2.6}], memo: 新しい手がかり4：涼のスマホに通知}
+- {s: sana, t: ひとり暮らしの、部屋…？, yomi: ひとりぐらしの、へや？, red: true, e: blank, sana: blank sit look:ryo, cam: zoom sana headroom, bgm: stop, sfx: [stinger]}
+- {s: sana, t: 涼、ここを出ていく準備、してるってこと…？, sub: ここを出ていく準備、してるの…？, yomi: りょう、ここを、でていく、じゅんび、してるってこと？, e: cry, sana: cry sit look:ryo, cam: close sana headroom, bgm: sad}
+- {d: 1.0, cam: close ryo headroom, sfx: [kira@0.2], fx: [{holo: ryo, text: '💤 紗奈は、まだ気づいてない', color: '#c5b3ff', size: 52, at: 0.2, keep: true, id: d}], memo: 新しい手がかり5}
+- {s: sana, t: 気づいてないって…なにに？, yomi: きづいてないって、なにに？, e: confused, sana: confused sit look:ryo, cam: close sana headroom}
+- {s: sana, t: …起こして、ちゃんと聞く。…やっぱ、こわくて起こせない, sub: 起こして聞く。…やっぱ、こわい, yomi: おこして、ちゃんときく。やっぱ、こわくて、おこせない, e: fear, sana: fear sit look:cam, cam: close sana headroom, sfx: [heartbeat]}
+- {s: sana, t: ねえ、涼。…私のこと、まだ好き？, yomi: ねえ、りょう。わたしのこと、まだ、すき？, e: sad, sana: sad sit look:ryo, v: {r: 0.92}, cam: slow sana headroom, bgm: stop}
+- {s: ryo, t: …むり…, yomi: むり, v: {r: 0.85}, gap: 0.8, red: true, e: sad, ryo: closed sit look:none, cam: close ryo headroom, sfx: [stinger@0.3], fx: [{holo: ryo, text: '💤 もう、むり', color: '#ff8a80', size: 60, at: 0.3, keep: true, id: d}], memo: 新しい手がかり6。寝言と夢が同時}
+- {s: sana, t: むり！？いま、むりって言った！？, sub: むり！？いま「むり」って言った！？, yomi: むり！？いま、むりって、いった！？, e: angry, sana: angry flail look:ryo, cam: at 0 1.3 2.65 0 1.1 -1.45, bgm: comedy, sfx: [boing_up]}
+- {s: sana, t: 寝言でフラれるとか、聞いてないんだけど…！, sub: 寝言でフラれるとか、聞いてない…！, yomi: ねごとで、フラれるとか、きいてないんだけど, e: cry, sana: cry sit look:cam, cam: close sana headroom, bgm: sad}
+- {s: ryo, t: …あした…ちゃんと、言う…, yomi: あした。ちゃんと、いう, v: {r: 0.85}, e: sad, ryo: closed sit look:none, cam: close ryo headroom, bgm: tense, sfx: [kira@0.9], fx: [{holo: ryo, text: '💤 明日の朝、紗奈に言う', color: '#c5b3ff', size: 54, at: 0.9, keep: true, id: d}], memo: 新しい手がかり7}
+- {s: sana, t: 明日の朝…私、なにを言われるの, sub: 明日の朝…なにを言われるの, yomi: あしたのあさ。わたし、なにを、いわれるの, e: fear, sana: fear sit look:ryo, cam: close sana headroom, sfx: [tick, tick@0.5, tick@1.0]}
+- {s: ryo, t: …紗奈…出て…, yomi: さな。でて, v: {r: 0.8}, e: sad, ryo: closed sit look:none, cam: close ryo headroom, bgm: stop, sfx: [glitch@0.6, stinger@0.7], fx: [{glitch: , at: 0.6, dur: 0.4}, {holo: ryo, text: '💤 「紗奈、出て——」', color: '#ff8a80', size: 58, at: 0.7, keep: true, id: d}], memo: 最後の手がかり。途中で切れる}
+- {s: sana, t: 『出ていく』？…それとも『出ていって』？, sub: 「出ていく」？「出ていって」？, yomi: でていく？それとも、でていって？, red: true, e: cry, sana: cry sit look:cam, cam: zoom sana headroom, sfx: [heartbeat]}
+- {s: sana, t: …どっちにしても、私たち、終わるの？, sub: どっちでも、私たち終わるの？, yomi: どっちにしても、わたしたち、おわるの？, e: fear, sana: fear sit look:ryo, cam: slow sana headroom, bgm: tense, sfx: [heartbeat]}
+- {d: 1.6, sana: fear sit look:ryo, cam: close sana headroom shake, sfx: [stinger@0.1], fx: [{card: つづく, color: '#7e57c2', at: 0.2, dur: 1.4}], memo: 紗奈の顔で切る}
+tail: 0.1
