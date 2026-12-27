@@ -1,0 +1,38 @@
+id: '72'
+title: [もしも彼の結婚したくない理由が, 頭の上に見えたら｜後編]
+genre: カップル × 大逆転（「結婚したくない理由」＝今日、結婚の話をしたくない理由。明日プロポーズするつもりだった）・感動・胸キュン（シリーズ「結婚したくない理由」第2話・完結）
+mood: tense
+set: wedding
+length: [72, 86]
+yomi: {美月: みづき, 陽斗: はると, 千夏: ちなつ}
+hook: 「…私、だから？」の直後、美月が「頭の上に出てるの」と言ってしまい、彼の表示が「⑨：え、見えてんの？」
+chars:
+  mizuki: {name: 美月, sex: F, age: 25, h: 1.58, build: slim, hair: halfup, hc: '#3a2618', skin: '#f7dccb', top: {c: '#9fb8d6', t: dress}, bottom: {t: longskirt, c: '#9fb8d6'}, shoes: '#e8e0d5', acc: ['necklace #f5f5f5', 'earrings #f5f5f5'], eyes: big, persona: しっかり者だけど、彼のことになると不安になりやすい, rel: 陽斗と付き合って3年。親友の千夏の結婚式に2人で来た, voice: {base: f, fm: 0.8, r: 1.1}, pos: [-0.45, -3.0]}
+  haruto: {name: 陽斗, sex: M, age: 27, h: 1.78, build: slim, hair: center, hc: '#1e1510', skin: '#eccaae', top: {c: '#2b3445', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#2b3445'}, shoes: '#1a1a1a', acc: ['tie #9fb8d6'], eyes: tare, persona: やさしいけど不器用。大事なことほど言えない, rel: 美月の彼氏, voice: {base: m, fm: 0.4, r: 1.05}, pos: [0.45, -3.0]}
+beats:
+- {s: haruto, t: …え？美月、なんで泣きそうなの, yomi: え？みづき、なんで、なきそうなの, pre: 0.2, e: confused, haruto: confused idle look:mizuki face:-20, mizuki: fear idle look:haruto face:20, cam: close haruto headroom, bgm: tense, fx: [{caption: '前回：彼の頭に「結婚したくない理由」', at: 0}, {holo: haruto, text: '結婚したくない理由⑧：相手が、美月だから', color: '#ff5c7a', size: 48, keep: true, id: r}], memo: 前編ラスト「…私、だから？」の直後}
+- {s: mizuki, t: 泣くよ！頭の上に、そう出てるんだもん！, sub: 泣くよ！頭の上に、そう出てるんだもん！, yomi: なくよ！あたまのうえに、そう、でてるんだもん！, red: true, e: cry, mizuki: cry flail look:haruto, cam: close mizuki headroom, sfx: [bonk]}
+- {d: 1.0, cam: close haruto headroom, haruto: surprise backstep look:mizuki, bgm: comedy, sfx: [boing_up@0.2], fx: [{holo: haruto, text: '⑨：え、見えてんの？', color: '#ffd166', size: 54, at: 0.2, keep: true, id: r}], memo: 一度笑わせる}
+- {s: mizuki, t: 彼の頭の上に『結婚したくない理由』が増えていった, sub: 頭の上の理由が、どんどん増えていった, yomi: かれの、あたまのうえに、けっこんしたくないりゆうが、ふえていった, e: sad, mizuki: sad idle look:cam, cam: at 0 1.5 0.6 0 1.3 -3.0, bgm: sad, fx: [{stop: holo}, {tint: sepia, dur: 4.6}, {caption: 前回, dur: 4.6}, {holo: haruto, text: '結婚したくない理由②：人前で誓うのはむり', color: '#7fdcff', size: 46, dur: 2.2, id: s}, {holo: haruto, text: '結婚したくない理由⑤：合わせる顔がない', color: '#ff8a80', size: 48, at: 2.2, dur: 2.4, id: s}], memo: ここから前回のふり返り（5秒ほど）}
+- {d: 0.5, cam: close haruto headroom, sfx: [whoosh], fx: [{flash: 1, dur: 0.3}, {holo: haruto, text: '⑨：え、見えてんの？', color: '#ffd166', size: 54, keep: true, id: r}], memo: ふり返りここまで。今にもどる}
+- {s: haruto, t: …見えてるって、どこまで？, yomi: みえてるって、どこまで？, e: fear, haruto: fear idle look:mizuki, cam: close haruto headroom, bgm: comedy, sfx: [pop@0.9], fx: [{holo: haruto, text: '⑩：やばい、ぜんぶバレる', color: '#ffd166', size: 54, at: 0.9, keep: true, id: r}]}
+- {s: mizuki, t: ぜんぶ。…『まだ、こわい』って、なに？, sub: ぜんぶ。…「まだ、こわい」って、なに？, yomi: ぜんぶ。まだ、こわいって、なに？, e: sad, mizuki: sad idle look:haruto, cam: close mizuki headroom, bgm: sad}
+- {s: haruto, t: …美月を幸せにできるか、こわいって意味, sub: 美月を幸せにできるか、こわいって意味, yomi: みづきを、しあわせにできるか、こわいって、いみ, e: shy, haruto: shy lookaway, cam: close haruto headroom, sfx: [kira@1.6], fx: [{holo: haruto, text: '①：幸せにできるか、こわい', color: '#ffd166', size: 54, at: 1.6, keep: true, id: r}], memo: 小さな答え1}
+- {s: mizuki, t: …じゃあ、『人前で誓うのはむり』は？, sub: …じゃあ「人前で誓うのはむり」は？, yomi: じゃあ、ひとまえで、ちかうのはむりは？, e: confused, mizuki: confused tilt look:haruto, cam: close mizuki headroom, memo: 次の問い}
+- {s: haruto, t: 俺、人前だと絶対泣くから。さっきも号泣したし, sub: 俺、人前だと絶対泣くから。さっきも号泣したし, yomi: おれ、ひとまえだと、ぜったいなくから。さっきも、ごうきゅうしたし, e: shy, haruto: shy facepalm, cam: close haruto headroom, bgm: comedy, sfx: [boing_down@1.8], fx: [{holo: haruto, text: '②：泣き顔、見られたくない', color: '#ffd166', size: 54, at: 1.8, keep: true, id: r}], memo: 小さな答え2（笑い）}
+- {s: mizuki, t: じゃあ、お父さんは？先月、何しに来たの？, sub: じゃあ、お父さんは？先月、何しに来たの？, yomi: じゃあ、おとうさんは？せんげつ、なにしに、きたの？, e: normal, mizuki: normal talk look:haruto, cam: at 0 1.5 0.6 0 1.3 -3.0, bgm: tense, memo: 次の問い}
+- {s: haruto, t: 大事な話をしに行ったのに、お茶5杯飲んで帰ってきた, sub: 大事な話をしに行ったのに、お茶5杯飲んで帰ってきた, yomi: だいじな、はなしを、しにいったのに、おちゃ、ごはい、のんで、かえってきた, e: shy, haruto: shy lookdown, cam: close haruto headroom, bgm: comedy, sfx: [boing_down@2.4], fx: [{holo: haruto, text: '⑤：お茶しか、飲めなかった', color: '#ffd166', size: 54, at: 2.4, keep: true, id: r}], memo: 小さな答え3}
+- {s: mizuki, t: 何しに行ったの！？, yomi: なにしに、いったの！？, red: true, e: surprise, mizuki: surprise backstep look:haruto, cam: close mizuki headroom, sfx: [bonk]}
+- {s: mizuki, t: 大事な話って…お父さんに、なにを？, sub: 大事な話って…お父さんに、なにを？, yomi: だいじな、はなしって、おとうさんに、なにを？, e: confused, mizuki: confused idle look:haruto, cam: close mizuki headroom, bgm: stop, sfx: [heartbeat], memo: いちばん知りたい答えに近づく}
+- {s: haruto, t: …それは、明日まで言えない, yomi: それは、あしたまで、いえない, e: normal, haruto: normal lookaway, cam: close haruto headroom, bgm: tense, sfx: [pop@1.0], fx: [{holo: haruto, text: '⑦：明日まで、ブーケは待って', color: '#7fdcff', size: 50, at: 1.0, keep: true, id: r}]}
+- {s: mizuki, t: 明日？…じゃあ、『相手が美月だから』は？, sub: 明日？…じゃあ「相手が美月だから」は？, yomi: あした？じゃあ、あいてが、みづきだからは？, hl: [相手が、美月だから], e: sad, mizuki: sad talk look:haruto, cam: close mizuki headroom, sfx: [heartbeat], fx: [{holo: haruto, text: '結婚したくない理由⑧：相手が、美月だから', color: '#ff5c7a', size: 48, keep: true, id: r}]}
+- {s: haruto, t: …相手が美月だから。なんとなくで、言いたくなかった, sub: なんとなくで、言いたくなかった, yomi: あいてが、みづきだから。なんとなくで、いいたくなかった, e: normal, haruto: normal idle look:mizuki, cam: slow haruto headroom, bgm: warm}
+- {s: haruto, t: 人の式のついでとか、美月、一生根に持つだろ, sub: 人の式のついでとか、一生根に持つだろ, yomi: ひとのしきの、ついでとか、みづき、いっしょう、ねにもつだろ, e: shy, haruto: shy idle look:mizuki, cam: close haruto headroom}
+- {d: 1.6, cam: zoom haruto headroom, haruto: shy idle look:mizuki, bgm: stop, sfx: [glitch@0.1, kira@0.5], fx: [{glitch: {i: 0.5}, dur: 0.3}, {holo: haruto, text: '本当の理由：明日、プロポーズするから', color: '#ff4d88', size: 50, at: 0.5, keep: true, id: r}], memo: 本当の答え。表示の題そのものが変わる}
+- {s: mizuki, t: …明日、プロポーズ？, yomi: あした、プロポーズ？, red: true, e: surprise, mizuki: surprise idle look:haruto, cam: close mizuki headroom, sfx: [heartbeat]}
+- {s: haruto, t: レストランも花束も、予約してたのに, sub: レストランも花束も、予約してたのに, yomi: レストランも、はなたばも、よやくしてたのに, e: shy, haruto: shy facepalm, cam: close haruto headroom, bgm: comedy}
+- {s: haruto, t: でも、泣かせたまま、明日まで待てない, sub: でも、泣かせたまま、明日まで待てない, yomi: でも、なかせたまま、あしたまで、まてない, e: normal, haruto: normal kneel prop:ringbox look:mizuki, cam: at 0 1.4 0.4 0 1.0 -3.0, bgm: kyun, sfx: [chime@0.4]}
+- {s: haruto, t: 美月。…俺と、結婚してください, yomi: みづき。おれと、けっこんしてください, hl: [結婚してください], red: true, e: shy, haruto: shy kneel look:mizuki, mizuki: surprise idle look:haruto, cam: at 0 1.4 0.4 0 1.0 -3.0, sfx: [kira@0.8], fx: [{holo: haruto, text: '結婚したくない理由：もう、ひとつもない', color: '#ff4d88', size: 48, at: 0.8, keep: true, id: r}], memo: 最後の表示}
+- {s: mizuki, t: …はい。…って、もう泣いてるじゃん, yomi: はい。って、もう、ないてるじゃん, e: smilecry, mizuki: smilecry idle look:haruto, haruto: cry kneel look:mizuki, cam: at 0 1.4 0.4 0 1.0 -3.0, sfx: [kira], fx: [{particles: petals, keep: true}, {particles: hearts, area: 1.8, hgt: 2.6, n: 12, keep: true}]}
+- {s: haruto, t: …だから人前はむりって、言ったろ, yomi: だから、ひとまえは、むりって、いったろ, e: smilecry, haruto: smilecry kneel look:mizuki, cam: at 0 1.5 0.6 0 1.3 -3.0, sfx: [pop@0.6], fx: [{caption: 「結婚したくない理由」完結, color: '#d81b60', at: 1.0}], memo: 笑いのあるキュンで終わる}
+tail: 1.0

@@ -1,0 +1,40 @@
+id: '71'
+title: [もしも彼の結婚したくない理由が, 頭の上に見えたら｜前編]
+genre: カップル × 非現実 × 別れの予感（親友の結婚式で、彼の頭の上に「結婚したくない理由」が増えていく。最後は「相手が、美月だから」。シリーズ「結婚したくない理由」第1話・つづく）
+mood: tense
+set: wedding
+length: [72, 86]
+yomi: {美月: みづき, 陽斗: はると, 千夏: ちなつ}
+hook: 0秒目、親友の結婚式のチャペルで、彼の頭の上に「結婚したくない理由①：まだ、こわい」
+chars:
+  mizuki: {name: 美月, sex: F, age: 25, h: 1.58, build: slim, hair: halfup, hc: '#3a2618', skin: '#f7dccb', top: {c: '#9fb8d6', t: dress}, bottom: {t: longskirt, c: '#9fb8d6'}, shoes: '#e8e0d5', acc: ['necklace #f5f5f5', 'earrings #f5f5f5'], eyes: big, persona: しっかり者だけど、彼のことになると不安になりやすい, rel: 陽斗と付き合って3年。親友の千夏の結婚式に2人で来た, voice: {base: f, fm: 0.8, r: 1.1}, pos: [-0.45, -3.0]}
+  haruto: {name: 陽斗, sex: M, age: 27, h: 1.78, build: slim, hair: center, hc: '#1e1510', skin: '#eccaae', top: {c: '#2b3445', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#2b3445'}, shoes: '#1a1a1a', acc: ['tie #9fb8d6'], eyes: tare, persona: やさしいけど不器用。大事なことほど言えない, rel: 美月の彼氏, voice: {base: m, fm: 0.4, r: 1.05}, pos: [0.45, -3.0]}
+beats:
+- {s: mizuki, t: …『結婚したくない理由、いち。まだ、こわい』？, sub: 結婚したくない理由…「まだ、こわい」？, yomi: けっこんしたくないりゆう、いち。まだ、こわい？, red: true, pre: 0.2, e: surprise, mizuki: surprise idle look:haruto face:20, haruto: normal idle look:none face:-20, cam: close haruto headroom, bgm: tense, sfx: [thump], fx: [{holo: haruto, text: '結婚したくない理由①：まだ、こわい', color: '#7fdcff', size: 50, keep: true, id: r}], memo: 0秒目。チャペルで彼の頭の上に}
+- {s: haruto, t: ん？どした、美月, yomi: ん？どした、みづき, e: normal, haruto: normal talk look:mizuki, cam: close haruto headroom, fx: [{caption: 彼の頭に「結婚したくない理由」が出る}]}
+- {s: mizuki, t: …ううん。なんでもない, yomi: ううん。なんでもない, e: sad, mizuki: sad lookdown, cam: close mizuki headroom}
+- {s: mizuki, t: 今日は、親友の千夏の結婚式, yomi: きょうは、しんゆうの、ちなつの、けっこんしき, e: sad, mizuki: sad idle look:cam, cam: at 0 1.5 0.6 0 1.3 -3.0, bgm: sad, fx: [{stop: holo}, {particles: petals, dur: 3.0}], memo: 視聴者に状況を話す}
+- {s: mizuki, t: 付き合って3年。次は私たちかなって、ちょっと思ってたのに, sub: 付き合って3年。次は私たちかなって…, yomi: つきあって、さんねん。つぎは、わたしたちかなって、ちょっと、おもってたのに, e: sad, mizuki: sad idle look:cam, cam: close mizuki headroom, fx: [{tint: warm, dur: 3.2}]}
+- {s: mizuki, t: …ねえ。私たちも、いつか、ああいうのする？, sub: 私たちも、いつか、ああいうのする？, yomi: ねえ。わたしたちも、いつか、ああいうの、する？, e: shy, mizuki: shy talk look:haruto, cam: close mizuki headroom}
+- {s: haruto, t: え。あー…いつか、な, yomi: え。あー、いつか、な, e: shy, haruto: shy lookaway, cam: close haruto headroom, bgm: tense, sfx: [boing_down@0.6], fx: [{holo: haruto, text: '結婚したくない理由②：人前で誓うのはむり', color: '#7fdcff', size: 46, at: 0.6, keep: true, id: r}], memo: 新しい手がかり2}
+- {s: mizuki, t: 人前で誓うのがむりって…そこ、いちばん大事なとこじゃん, sub: 誓うのがむりって…いちばん大事なとこじゃん, yomi: ひとまえで、ちかうのがむりって、そこ、いちばん、だいじなとこじゃん, hl: [誓うのがむり], e: fear, mizuki: fear idle look:cam, cam: close mizuki headroom, sfx: [heartbeat]}
+- {s: haruto, t: …美月、今日のドレス、似合ってる, yomi: みづき、きょうの、ドレス、にあってる, e: smile, haruto: smile idle look:mizuki, cam: close haruto headroom, bgm: warm, sfx: [pop@1.2], fx: [{holo: haruto, text: '結婚したくない理由③：花嫁姿を見たら泣く', color: '#ffd166', size: 46, at: 1.2, keep: true, id: r}], memo: 一度安心させる}
+- {s: mizuki, t: …え、泣くの？かわいいとこ、あるじゃん, yomi: え、なくの？かわいいとこ、あるじゃん, e: shy, mizuki: shy idle look:cam, cam: close mizuki headroom, sfx: [kira]}
+- {s: mizuki, t: …って、それも『したくない理由』に入ってるのは、なんで？, sub: …って、それも「したくない理由」なの？, yomi: って、それも、したくないりゆうに、はいってるのは、なんで？, e: confused, mizuki: confused tilt look:cam, cam: at 0 1.5 0.6 0 1.3 -3.0}
+- {d: 1.2, haruto: normal phone prop:phone look:none, cam: close haruto headroom, bgm: tense, sfx: [notify@0.1, pop@0.5], fx: [{holo: haruto, text: '結婚したくない理由④：美月のお父さん', color: '#7fdcff', size: 48, at: 0.5, keep: true, id: r}], memo: 新しい手がかり4}
+- {s: mizuki, t: …うちのお父さん？, yomi: うちの、おとうさん？, red: true, e: surprise, mizuki: surprise idle look:haruto, cam: close mizuki headroom, sfx: [stinger]}
+- {s: mizuki, t: お父さん、陽斗に、何か言ったの？, yomi: おとうさん、はるとに、なにか、いったの？, e: fear, mizuki: fear talk look:haruto, cam: at 0 1.5 0.6 0 1.3 -3.0}
+- {s: haruto, t: …なんでもない。気にすんな, yomi: なんでもない。きにすんな, e: normal, haruto: normal prop:none lookaway, cam: close haruto headroom, sfx: [drop@0.7], fx: [{holo: haruto, text: '結婚したくない理由⑤：合わせる顔がない', color: '#ff8a80', size: 48, at: 0.7, keep: true, id: r}]}
+- {s: mizuki, t: 合わせる顔がないって…ケンカでもした？, yomi: あわせるかおがないって、ケンカでも、した？, hl: [合わせる顔がない], e: fear, mizuki: fear idle look:cam, cam: close mizuki headroom, bgm: sad}
+- {s: mizuki, t: そういえば先月、陽斗がひとりで実家に来たって、お母さんが…, sub: 先月、陽斗がひとりで実家に来たって…, yomi: そういえば、せんげつ、はるとが、ひとりで、じっかにきたって、おかあさんが, e: sad, mizuki: sad idle look:cam, cam: close mizuki headroom, fx: [{tint: sepia, dur: 3.6}], memo: 新しい事実}
+- {s: haruto, t: …それ、聞いたの？, yomi: それ、きいたの？, e: surprise, haruto: surprise idle look:mizuki, cam: close haruto headroom, bgm: tense, sfx: [glitch@0.7], fx: [{holo: haruto, text: '結婚したくない理由⑥：バレたら、終わり', color: '#ff8a80', size: 48, at: 0.7, keep: true, id: r}]}
+- {s: mizuki, t: バレたら終わりって…なにが？, yomi: バレたら、おわりって、なにが？, e: cry, mizuki: cry idle look:haruto, cam: close mizuki headroom, sfx: [heartbeat]}
+- {s: haruto, t: …あ、ほら。外でブーケトス、始まるって, yomi: あ、ほら。そとで、ブーケトス、はじまるって, e: normal, haruto: normal point look:none, cam: at 0 1.5 0.6 0 1.3 -3.0, sfx: [chime@0.4, pop@1.6], fx: [{holo: haruto, text: '結婚したくない理由⑦：ブーケは取らないで', color: '#ff8a80', size: 46, at: 1.6, keep: true, id: r}], memo: 新しい手がかり7}
+- {s: mizuki, t: 取らないでって…私と結婚したくないから？, yomi: とらないでって、わたしと、けっこんしたくないから？, red: true, e: cry, mizuki: cry idle look:haruto, cam: close mizuki headroom, bgm: sad}
+- {s: haruto, t: ちがう、そうじゃなくて…, yomi: ちがう、そうじゃなくて, e: confused, haruto: confused reach look:mizuki, cam: close haruto headroom}
+- {s: mizuki, t: …いいよ。3年も一緒にいたら、わかるもん, sub: …いいよ。3年いたら、わかるもん, yomi: いいよ。さんねんも、いっしょにいたら、わかるもん, e: smilecry, mizuki: smilecry idle look:haruto, cam: close mizuki headroom, memo: 強がる}
+- {s: haruto, t: …美月。今夜、ちゃんと話したいことがある, yomi: みづき。こんや、ちゃんと、はなしたいことがある, hl: [話したいこと], e: normal, haruto: normal talk look:mizuki, cam: slow haruto headroom, bgm: stop}
+- {d: 1.5, cam: zoom haruto headroom, haruto: normal idle look:mizuki, sfx: [glitch, stinger@0.3], fx: [{glitch: {i: 0.8}, dur: 0.4}, {holo: haruto, text: '結婚したくない理由⑧：相手が、美月だから', color: '#ff5c7a', size: 48, keep: true, id: r}], memo: 最悪に見える理由}
+- {s: mizuki, t: …私、だから？, yomi: わたし、だから？, red: true, e: fear, mizuki: fear backstep look:haruto, cam: close mizuki headroom, sfx: [heartbeat]}
+- {d: 1.4, cam: close mizuki headroom shake, mizuki: fear idle look:haruto, sfx: [stinger@0.1], fx: [{card: つづく, color: '#d81b60', y: 520, at: 0.1, dur: 1.3}], memo: 美月の顔で切る}
+tail: 0.1

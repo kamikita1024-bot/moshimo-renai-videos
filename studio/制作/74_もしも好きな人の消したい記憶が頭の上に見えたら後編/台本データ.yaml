@@ -1,0 +1,40 @@
+id: '74'
+title: [もしも好きな人の消したい記憶が, 頭の上に見えたら｜後編]
+genre: 学校・青春 × 大逆転（消したかったのは「結衣の中の、泣き虫の俺」。結衣はその日に好きになっていた）・両想い・胸キュン（シリーズ「消したい記憶」第2話・完結）
+mood: kyun
+set: rooftop
+length: [72, 86]
+yomi: {結衣: ゆい, 律: りつ}
+hook: 「…出会った日、ごと？」の直後、律が「…うん。その日を、消したい」
+chars:
+  yui: {name: 結衣, sex: F, age: 17, h: 1.56, build: petite, hair: bob, hc: '#2e1f17', skin: '#f7dccb', top: {c: '#3b3f5c', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#4a4f63'}, shoes: '#3e2723', socks: '#1f2633', acc: ['ribbon #b71c3a', 'scarf #e8c9a8'], eyes: big, persona: 明るいけど、照れるとすぐ笑ってごまかす, rel: 律のクラスメイト。入学式の日から片想い, voice: {base: f, fm: 1.2, r: 1.1}, pos: [-0.45, -1.5]}
+  ritsu: {name: 律, sex: M, age: 17, h: 1.76, build: slim, hair: messy, hc: '#1c140f', skin: '#eccaae', top: {c: '#2a2f45', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#2f3542'}, shoes: '#222222', acc: ['tie #b71c3a', 'scarf #5d6d7e'], eyes: tsuri, persona: クールに見えて、じつは泣き虫で照れ屋, rel: 結衣のクラスメイト, voice: {base: m, fm: 1.0, r: 1.06}, pos: [0.45, -1.5]}
+beats:
+- {s: ritsu, t: …うん。その日を、消したい, sub: うん。その日を、消したい, yomi: うん。そのひを、けしたい, pre: 0.2, e: sad, ritsu: sad idle look:yui face:-20, yui: fear idle look:ritsu face:20, cam: close ritsu headroom, bgm: tense, fx: [{caption: '前回：彼の「消したい記憶」が見える', at: 0}, {holo: ritsu, text: '消したい記憶：結衣と、出会った日', color: '#ff5c7a', size: 54, keep: true, id: m}], memo: 前編ラスト「…出会った日、ごと？」の直後}
+- {s: yui, t: …私と、会わなきゃよかったってこと？, sub: 私と会わなきゃ、よかった？, yomi: わたしと、あわなきゃ、よかったってこと？, red: true, e: cry, yui: cry idle look:ritsu, cam: close yui headroom, sfx: [heartbeat]}
+- {s: yui, t: 律の頭の上に『消したい記憶』が増えていった, sub: 消したい記憶が、どんどん増えた, yomi: りつの、あたまのうえに、けしたいきおくが、ふえていった, e: sad, yui: sad idle look:cam, cam: at 0 1.5 2.5 0 1.3 -1.5, bgm: sad, fx: [{stop: holo}, {tint: sepia, dur: 4.8}, {caption: 前回, dur: 4.8}, {holo: ritsu, text: '消したい記憶：結衣に、言いかけたこと', color: '#b39ddb', size: 50, dur: 2.4, id: s}, {holo: ritsu, text: '消したい記憶：結衣と、毎日しゃべったこと', color: '#ff8a80', size: 48, at: 2.4, dur: 2.4, id: s}], memo: 前回のふり返り（5秒ほど）}
+- {d: 0.5, cam: close ritsu headroom, sfx: [whoosh], fx: [{flash: 1, dur: 0.3}, {holo: ritsu, text: '消したい記憶：結衣と、出会った日', color: '#ff5c7a', size: 54, keep: true, id: m}], memo: 今にもどる}
+- {s: ritsu, t: …ちがう。てか今、『ごと』って言った？, sub: ちがう。…てか今「ごと」って言った？, yomi: ちがう。てか、いま、ごとって、いった？, e: confused, ritsu: confused tilt look:yui, cam: close ritsu headroom, bgm: comedy}
+- {s: yui, t: …見えてるの。律の頭の上に、消したい記憶が, sub: 見えてるの。ぜんぶ, yomi: みえてるの。りつの、あたまのうえに、けしたいきおくが, e: sad, yui: sad idle look:ritsu, cam: close yui headroom}
+- {d: 1.0, cam: close ritsu headroom, ritsu: surprise backstep look:yui, sfx: [boing_up@0.2], fx: [{holo: ritsu, text: '消したい記憶：今、この瞬間', color: '#ffd166', size: 54, at: 0.2, keep: true, id: m}], memo: 笑い}
+- {s: ritsu, t: …こけたのも？, yomi: こけたのも？, e: fear, ritsu: fear facepalm look:yui, cam: close ritsu headroom}
+- {s: yui, t: こけたのも, yomi: こけたのも, e: smile, yui: smile idle look:ritsu, cam: close yui headroom, sfx: [boing_down]}
+- {s: yui, t: …じゃあ、ひとつずつ教えて。文化祭の放課後は？, sub: ひとつずつ教えて。文化祭の放課後は？, yomi: じゃあ、ひとつずつ、おしえて。ぶんかさいの、ほうかごは？, e: normal, yui: normal talk look:ritsu, cam: at 0 1.5 2.5 0 1.3 -1.5, bgm: tense, memo: 次の問い}
+- {s: ritsu, t: 人生でいちばんの告白を、『冗談でしょ』で返されたから, sub: 人生いちばんの告白を「冗談でしょ」で返されたから, yomi: じんせいで、いちばんの、こくはくを、じょうだんでしょで、かえされたから, e: shy, ritsu: shy lookaway, cam: close ritsu headroom, sfx: [drop@2.0]}
+- {s: yui, t: …ごめん。あれ、テンパっただけで, sub: …ごめん。あれ、テンパっただけで, yomi: ごめん。あれ、テンパっただけで, e: sad, yui: sad lookdown, cam: close yui headroom}
+- {s: yui, t: じゃあ、『毎日しゃべったこと』は？, sub: じゃあ、毎日のことは？, yomi: じゃあ、まいにち、しゃべったことは？, e: confused, yui: confused tilt look:ritsu, cam: close yui headroom, memo: 次の問い}
+- {s: ritsu, t: しゃべるたびに、好きって言いそうになって、毎晩、まくらに叫んでた, sub: しゃべるたび好きって言いそうで、毎晩まくらに叫んでた, yomi: しゃべるたびに、すきって、いいそうになって、まいばん、まくらに、さけんでた, e: shy, ritsu: shy facepalm, cam: close ritsu headroom, bgm: comedy, sfx: [boing_down@2.2], fx: [{holo: ritsu, text: '消したい記憶：毎晩、まくらに叫んだ', color: '#ffd166', size: 54, at: 2.2, keep: true, id: m}]}
+- {s: yui, t: 叫んでたの！？, yomi: さけんでたの！？, red: true, e: surprise, yui: surprise backstep look:ritsu, cam: close yui headroom, sfx: [bonk]}
+- {s: yui, t: …じゃあ、出会った日は？, sub: …じゃあ、出会った日は？, yomi: じゃあ、であったひは？, hl: [出会った日], e: normal, yui: normal idle look:ritsu, cam: close yui headroom, bgm: stop, sfx: [heartbeat], fx: [{holo: ritsu, text: '消したい記憶：結衣と、出会った日', color: '#ff5c7a', size: 54, keep: true, id: m}]}
+- {s: ritsu, t: 入学式の日、ばあちゃんの手術の日でさ。俺、ずっと泣いてて, sub: 入学式の日、ばあちゃんの手術で、ずっと泣いてて, yomi: にゅうがくしきのひ、ばあちゃんの、しゅじゅつの、ひでさ。おれ、ずっと、ないてて, e: sad, ritsu: sad lookdown, cam: close ritsu headroom, bgm: sad, fx: [{tint: sepia, dur: 4.0}, {particles: petals, dur: 4.0}]}
+- {s: ritsu, t: 好きな子の中の最初の俺が、泣き顔とか、むりじゃん, sub: 好きな子の中の最初の俺が、泣き顔とか、むり, yomi: すきなこの、なかの、さいしょのおれが、なきがおとか、むりじゃん, e: shy, ritsu: shy idle look:yui, cam: close ritsu headroom, bgm: warm, sfx: [kira@2.4], fx: [{holo: ritsu, text: '消したい記憶：結衣の中の、泣き虫の俺', color: '#ffd166', size: 50, at: 2.4, keep: true, id: m}], memo: 消したいのは結衣の中の記憶だった}
+- {s: yui, t: …好きな子って、言った？, yomi: すきなこって、いった？, red: true, e: surprise, yui: surprise idle look:ritsu, cam: close yui headroom, sfx: [heartbeat]}
+- {s: ritsu, t: …消せるなら、かっこよく出会い直したかった, sub: かっこよく、出会い直したかった, yomi: けせるなら、かっこよく、であいなおしたかった, e: shy, ritsu: shy lookaway, cam: close ritsu headroom}
+- {s: yui, t: …消さないで, yomi: けさないで, e: cry, yui: cry reach look:ritsu, cam: slow yui headroom, bgm: stop}
+- {s: yui, t: 私、その日に律のこと、好きになったんだよ, sub: 私、その日に、律のこと好きになったんだよ, yomi: わたし、そのひに、りつのこと、すきになったんだよ, hl: [好きになった], red: true, e: smilecry, yui: smilecry idle look:ritsu, cam: close yui headroom, bgm: kyun, sfx: [kira], memo: 本当の答え（結衣の側）}
+- {s: yui, t: ハンカチ貸したら、泣きながら『ありがとう』って笑った。あの顔, sub: 泣き笑いした、あの顔, yomi: ハンカチかしたら、なきながら、ありがとうって、わらった。あのかお, e: smile, yui: smile idle look:ritsu, cam: close yui headroom, fx: [{tint: warm, dur: 3.6}]}
+- {d: 1.2, cam: zoom ritsu headroom, ritsu: surprise idle look:yui, sfx: [sparkle@0.2], fx: [{holo: ritsu, text: '消したい記憶：…ぜんぶ、取り消し', color: '#ff4d88', size: 54, at: 0.2, keep: true, id: m}]}
+- {s: ritsu, t: 結衣。…冗談じゃなくて、好きです, sub: 冗談じゃなくて、好きです, yomi: ゆい。じょうだんじゃなくて、すきです, hl: [好きです], red: true, e: shy, ritsu: shy idle look:yui, cam: at 0 1.5 2.5 0 1.3 -1.5, sfx: [kira@0.6], fx: [{holo: ritsu, text: '消したくない記憶：今日', color: '#ff4d88', size: 56, at: 1.6, keep: true, id: m}]}
+- {s: yui, t: …うん。今度は、笑わないで聞いた, yomi: うん。こんどは、わらわないで、きいた, e: smilecry, yui: smilecry holdhand look:ritsu, ritsu: smile holdhand look:yui, cam: at 0 1.5 2.5 0 1.3 -1.5, sfx: [kira], fx: [{particles: hearts, area: 1.8, hgt: 2.6, n: 12, keep: true}]}
+- {s: ritsu, t: …やば。泣きそう, yomi: やば。なきそう, e: smilecry, ritsu: smilecry holdhand look:yui, cam: close ritsu headroom, sfx: [pop@0.4], fx: [{caption: 「消したい記憶」完結, color: '#5e35b1', at: 0.6}], memo: 泣き虫の律のまま、キュンと笑いで終わる}
+tail: 1.0
