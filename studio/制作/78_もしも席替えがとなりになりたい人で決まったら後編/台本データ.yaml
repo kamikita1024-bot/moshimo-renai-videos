@@ -1,0 +1,40 @@
+id: '78'
+title: [もしも席替えが「となりに, なりたい人」で決まったら｜後編]
+genre: 学校・青春・片想い × 恋愛コメディ × 両想い（「小春、以外」の理由は「となりだと横顔ばっかり見て授業にならない」。小春が「颯太って書いた」と言うと、彼の希望が「小春」に書き換わる）・笑い・胸キュン（シリーズ「となり希望」第2話・完結）
+mood: comedy
+set: classroom:time=day
+length: [72, 86]
+yomi: {小春: こはる, 颯太: そうた}
+hook: 「…私、以外？」の直後。小春「私のとなり、そんなにいやだった…？」頭の上は「となり希望：小春、以外」
+chars:
+  koharu: {name: 小春, sex: F, age: 16, h: 1.55, build: petite, hair: halfup, hc: '#3b2418', skin: '#f7dccb', top: {c: '#2f3a56', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#6b5a72'}, shoes: '#3e2723', socks: '#2f3a56', acc: ['ribbon #e57373', 'scarf #f3e0c8'], eyes: big, persona: 顔に出やすくて、ごまかすのがへた, rel: 颯太に片想い中の高1。同じクラス, voice: {base: f, fm: 1.1, r: 1.12}, pos: [-0.45, -1.0]}
+  sota: {name: 颯太, sex: M, age: 16, h: 1.75, build: slim, hair: mush, hc: '#1a1411', skin: '#eccaae', top: {c: '#2f3a56', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#353846'}, shoes: '#222222', acc: ['tie #e57373'], eyes: tare, persona: のんびりして見えて、じつはよく人を見ている照れ屋, rel: 小春のクラスメイト, voice: {base: m, fm: 0.5, r: 1.06}, pos: [0.45, -1.0]}
+beats:
+- {s: koharu, t: 私のとなり、そんなに、いやだった…？, sub: 私のとなり、いやだった…？, yomi: わたしの、となり、そんなに、いやだった？, red: true, pre: 0.2, e: cry, koharu: cry idle look:sota face:30, sota: sad idle look:none face:-20, cam: close koharu headroom, bgm: sad, sfx: [heartbeat], fx: [{holo: sota, text: 'となり希望：小春、以外', color: '#ff5c7a', size: 58, keep: true, id: s}, {holo: {x: 540, y: 690}, text: 'この席の希望者：1名', color: '#ffd166', size: 52, id: b}, {caption: '前回：席替えは、本音の希望で決まる', at: 0}], memo: 前編ラスト「…私、以外？」の直後}
+- {s: koharu, t: 私は『颯太』って書いた。颯太は『小春、以外』, sub: 私は「颯太」。颯太は「小春、以外」, yomi: わたしは、そうたって、かいた。そうたは、こはる、いがい, e: sad, koharu: sad lookdown look:cam, cam: close koharu headroom, fx: [{tint: sepia, dur: 3.8}, {caption: 前回, dur: 3.8}], memo: ふり返り（4秒）}
+- {s: sota, t: …え。小春、それ、見えてんの？, yomi: え。こはる、それ、みえてんの？, e: surprise, sota: surprise backstep look:koharu, cam: close sota headroom, bgm: comedy, sfx: [boing_up]}
+- {s: koharu, t: 見えてる。頭の上に、ぜんぶ, yomi: みえてる。あたまのうえに、ぜんぶ, e: sad, koharu: sad idle look:cam, cam: close koharu headroom}
+- {s: sota, t: うわ、最悪。いちばん見られたくないやつ, yomi: うわ、さいあく。いちばん、みられたくないやつ, e: fear, sota: fear facepalm look:koharu, cam: close sota headroom, sfx: [boing_down]}
+- {s: koharu, t: …やっぱり、いやなんだ, yomi: やっぱり、いやなんだ, e: cry, koharu: cry wipe look:sota, cam: close koharu headroom, bgm: sad}
+- {s: sota, t: ちがう！いやじゃなくて、となりは、むりなの, sub: ちがう！いやじゃなくて、となりはむりなの, yomi: ちがう！いやじゃなくて、となりは、むりなの, e: fear, sota: fear flail look:koharu, cam: close sota headroom, bgm: comedy, sfx: [pop@2.6], fx: [{holo: sota, text: 'となり希望：小春、以外（むり）', color: '#ff8a80', size: 52, at: 2.6, keep: true, id: s}]}
+- {s: koharu, t: むりって言った！, yomi: むりって、いった！, red: true, e: angry, koharu: angry point look:sota, cam: zoom koharu headroom, sfx: [bonk]}
+- {s: sota, t: となりだと、横顔ばっか見て、授業にならないんだよ, sub: となりだと横顔ばっか見て、授業にならない, yomi: となりだと、よこがおばっか、みて、じゅぎょうに、ならないんだよ, hl: [横顔], e: shy, sota: shy lookaway look:none, cam: close sota headroom, bgm: kyun, sfx: [kira@2.8], fx: [{holo: sota, text: 'となり希望：小春、以外（横顔を見ちゃうから）', color: '#ffd166', size: 46, at: 2.8, keep: true, id: s}], memo: とちゅうの答え}
+- {s: koharu, t: …よ、横顔？, yomi: よ、よこがお？, e: shy, koharu: shy idle look:sota, cam: close koharu headroom, sfx: [heartbeat]}
+- {s: sota, t: だから紙には、『小春以外。できれば、小春の後ろ』って書いた, sub: 紙には「小春以外。できれば、小春の後ろ」, yomi: だから、かみには、こはるいがい。できれば、こはるの、うしろって、かいた, e: shy, sota: shy idle look:koharu, cam: close sota headroom, sfx: [pop@3.2], fx: [{holo: sota, text: 'となり希望：小春以外。できれば小春の後ろ', color: '#9fd3ff', size: 46, at: 3.2, keep: true, id: s}]}
+- {s: koharu, t: 後ろ…？なんで後ろ？, yomi: うしろ？なんで、うしろ？, e: confused, koharu: confused tilt look:sota, cam: close koharu headroom, bgm: comedy}
+- {s: sota, t: 後ろなら、ずっと見てても、バレないじゃん, sub: 後ろからなら、バレないじゃん, yomi: うしろなら、ずっと、みてても、バレないじゃん, e: smug, sota: smug arms look:koharu, cam: close sota headroom, sfx: [boing_up]}
+- {s: koharu, t: こわいこわい！ずっと見ないで！, yomi: こわいこわい！ずっと、みないで！, e: smile, koharu: smile flail look:sota, cam: close koharu headroom, sfx: [bonk]}
+- {s: sota, t: …てか、待って。希望者1名って、俺じゃないなら、だれ？, sub: てか待って。希望者1名って、だれ？, yomi: てか、まって。きぼうしゃ、いちめいって、おれじゃないなら、だれ？, e: normal, sota: normal idle look:koharu, cam: close sota headroom, bgm: tense, sfx: [heartbeat], fx: [{stop: holo}, {holo: {x: 540, y: 650}, text: 'この席の希望者：1名', color: '#ff5c7a', size: 56, id: b}], memo: 次の問い。小春がピンチ}
+- {s: koharu, t: …せ、先生、とか？, yomi: せ、せんせい、とか？, e: fear, koharu: fear shrug look:sota, cam: close koharu headroom, sfx: [boing_down], fx: [{holo: sota, text: 'となり希望：小春以外。できれば小春の後ろ', color: '#9fd3ff', size: 46, keep: true, id: s}]}
+- {s: sota, t: だから、先生はなしだって, yomi: だから、せんせいは、なしだって, e: smug, sota: smug idle look:koharu, cam: close sota headroom}
+- {s: sota, t: 小春。だれって書いたの, yomi: こはる。だれって、かいたの, e: normal, sota: normal idle look:koharu, cam: slow sota headroom, bgm: stop, sfx: [heartbeat]}
+- {s: koharu, t: バレたら、終わると思ってた。…でも、もう、いいや, sub: バレたら終わる。…でも、もういいや, yomi: バレたら、おわると、おもってた。でも、もう、いいや, e: sad, koharu: sad idle look:cam, cam: close koharu headroom, bgm: kyun}
+- {s: koharu, t: …颯太。私、颯太って書いた, yomi: そうた。わたし、そうたって、かいた, red: true, e: shy, koharu: shy idle look:sota, cam: close koharu headroom, sfx: [heartbeat]}
+- {d: 1.6, cam: close sota headroom, sota: surprise idle look:koharu, sfx: [kira@0.3, sparkle@0.5], fx: [{flash: 1, at: 0.3, dur: 0.3}, {holo: sota, text: 'となり希望：小春', color: '#ff8fb1', size: 62, at: 0.3, keep: true, id: s}, {particles: hearts, at: 0.5, dur: 3.0}], memo: いちばん知りたい答え。彼の希望が書き換わる}
+- {s: koharu, t: …今、書き換わった, yomi: いま、かきかわった, e: smilecry, koharu: smilecry idle look:cam, cam: close koharu headroom}
+- {s: sota, t: …なにが？, yomi: なにが？, e: shy, sota: shy idle look:koharu, cam: close sota headroom}
+- {s: koharu, t: なんでもない, yomi: なんでもない, e: smile, koharu: smile idle look:sota, cam: close koharu headroom}
+- {s: sota, t: …次の席替えは、ちゃんと『小春』って書く, sub: 次の席替えは、ちゃんと「小春」って書く, yomi: つぎの、せきがえは、ちゃんと、こはるって、かく, e: shy, sota: shy lookaway look:none, cam: close sota headroom, sfx: [kira]}
+- {s: koharu, t: 横顔、見すぎないでよ, yomi: よこがお、みすぎないでよ, e: smug, koharu: smug point look:sota, cam: close koharu headroom, bgm: comedy}
+- {s: sota, t: …それは、むり, yomi: それは、むり, e: smile, sota: smile idle look:koharu, cam: at 0 1.5 2.5 0 1.3 -1.0, bgm: kyun, sfx: [kira@0.6]}
+tail: 1.2

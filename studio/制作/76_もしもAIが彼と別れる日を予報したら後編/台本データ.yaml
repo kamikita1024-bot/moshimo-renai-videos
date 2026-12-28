@@ -32,7 +32,7 @@ beats:
 - {s: ai, t: 補足。『別れ』とは、ホームで手をふることです, sub: 補足：「別れ」とは、ホームで手をふること, yomi: ほそく。わかれとは、ホームで、てを、ふることです, hl: [手をふる], e: normal, cam: close ayaka headroom, bgm: comedy, sfx: [beep, chime@2.2], fx: [{flash: 1, at: 2.2, dur: 0.3}, {holo: {x: 540, y: 600}, text: '別れ ＝ 見送り', color: '#ffd166', size: 66, at: 2.2, keep: true, id: p}], memo: いちばん知りたい答え}
 - {s: ayaka, t: …見送りのこと！？, yomi: みおくりのこと！？, red: true, e: surprise, ayaka: surprise flail look:cam, cam: zoom ayaka headroom, sfx: [bonk]}
 - {s: ai, t: これから1年で、ふたりは52回、別れます, sub: これから1年で、52回別れます, yomi: これから、いちねんで、ふたりは、ごじゅうにかい、わかれます, hl: [52回], e: normal, cam: at -0.5 1.45 3.6 -0.5 1.2 -0.1, bgm: warm, sfx: [beep, sparkle@2.0], fx: [{holo: {x: 540, y: 600}, text: '見送り：これから1年で52回', color: '#ffd166', size: 58, at: 2.0, keep: true, id: p}]}
-- {s: ayaka, t: …それ、52回会えるってことじゃん, yomi: それ、ごじゅうにかい、あえるってことじゃん, e: smilecry, ayaka: smilecry wipe look:ren, cam: close ayaka headroom}
+- {s: ayaka, t: …それ、52回会えるってことじゃん, sub: 52回、会えるじゃん, yomi: それ、ごじゅうにかい、あえるってことじゃん, e: smilecry, ayaka: smilecry wipe look:ren, cam: close ayaka headroom}
 - {s: ren, t: 毎週別れて、毎週また会お, yomi: まいしゅう、わかれて、まいしゅう、また、あお, e: smile, ren: smile holdhand look:ayaka, ayaka: shy holdhandL look:ren, pos: {ayaka: [-0.6, -0.1]}, cam: at -0.4 1.45 3.2 -0.4 1.2 -0.1, bgm: kyun, sfx: [kira]}
 - {s: ai, t: 本当に別れる確率、0％, yomi: ほんとうに、わかれるかくりつ、ゼロパーセント, hl: [0％], e: normal, cam: at -0.4 1.45 3.2 -0.4 1.2 -0.1, sfx: [beep, sparkle@1.6], fx: [{holo: {x: 540, y: 600}, count: [99, 0], prefix: '本当に別れる確率 ', suffix: '％', cdur: 1.2, at: 0.6, color: '#ff8fb1', size: 62, keep: true, id: p}, {particles: hearts, at: 1.8, keep: true}]}
 - {s: ayaka, t: …遅刻したら、ゆるさないからね, yomi: ちこくしたら、ゆるさないからね, e: smug, ayaka: smug point look:ren, cam: close ayaka headroom, bgm: comedy}
