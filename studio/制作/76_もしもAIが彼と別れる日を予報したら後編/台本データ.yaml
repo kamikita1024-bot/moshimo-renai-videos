@@ -1,0 +1,40 @@
+id: '76'
+title: [もしもAIが、彼と, 別れる日を予報したら｜後編]
+genre: AI・未来 × カップル × 感動（AIの「今日ふたりは別れる」は、ホームでの見送りのこと。遠距離でも毎週会う＝年52回の「別れ」）・笑い・胸キュン（シリーズ「別れの予報」第2話・完結）
+mood: sf
+set: platform
+length: [72, 86]
+yomi: {彩花: あやか, 蓮: れん}
+hook: 「俺、4月から大阪に住む」の直後。彩花「…だから、別れようってこと？」頭の上は「別れる確率 99％」
+chars:
+  ayaka: {name: 彩花, sex: F, age: 23, h: 1.58, build: slim, hair: long, hc: '#3e2a1e', skin: '#f7dccb', top: {c: '#efe3d3', len: knee, open: true, in: '#8d6e63'}, bottom: {t: longskirt, c: '#5d4037'}, shoes: '#4e342e', acc: ['scarf #c2185b', 'earrings #e0e0e0'], eyes: big, persona: 心配性で、AIの予報をつい信じてしまう, rel: 蓮と付き合って2年の社会人, voice: {base: f, fm: 0.6, r: 1.1}, pos: [-0.95, -0.1]}
+  ren: {name: 蓮, sex: M, age: 24, h: 1.78, build: normal, hair: center, hc: '#1c1410', skin: '#eccaae', top: {c: '#37474f', len: knee}, bottom: {t: pants, c: '#263238'}, shoes: '#1b1b1b', acc: ['scarf #9e9e9e'], eyes: tare, persona: まじめで不器用。大事なことほど言うのが遅い, rel: 彩花の彼氏, voice: {base: m, fm: 0.0, r: 1.04}, pos: [-0.05, -0.1]}
+  ai: {name: 恋愛予報AI, sex: F, age: 0, h: 1.0, build: normal, hair: bald, hc: '#ccc', skin: '#eceff1', top: {c: '#eceff1'}, bottom: {t: pants, c: '#eceff1'}, shoes: '#eceff1', persona: ていねいで事務的, rel: 彩花のスマホの恋愛予報AI。彩花にだけ聞こえる, voice: {base: f, fm: 3.0, r: 0.98, a: 0.6}, pos: [0, -30]}
+beats:
+- {s: ayaka, t: …だから、別れようってこと？, yomi: だから、わかれようってこと？, red: true, pre: 0.2, e: cry, ai: hide, ayaka: cry idle look:ren face:20, ren: normal idle look:ayaka face:-20, cam: close ayaka headroom, bgm: tense, sfx: [heartbeat], fx: [{holo: {x: 540, y: 600}, text: '別れる確率 99％', color: '#ff1744', size: 64, keep: true, id: p}, {caption: '前回：AIが「今日、別れる」と予報', at: 0}], memo: 前編ラスト「俺、4月から大阪に住む」の直後}
+- {s: ren, t: …は？なんで、そうなんの, yomi: はあ？なんで、そうなんの, e: confused, ren: confused tilt look:ayaka, cam: close ren headroom, bgm: comedy, sfx: [boing_up]}
+- {s: ayaka, t: AIが言ったの。返信、引っ越し、片道の切符, sub: 返信、引っ越し、片道の切符…, yomi: エーアイが、いったの。へんしん、ひっこし、かたみちの、きっぷ, e: sad, ayaka: sad idle look:cam, cam: at -0.5 1.45 3.6 -0.5 1.2 -0.1, bgm: sad, fx: [{tint: sepia, dur: 4.0}, {caption: 前回, dur: 4.0}], memo: 前回のふり返り（5秒以内）}
+- {s: ren, t: …あー。ぜんぶ合ってる。けど, yomi: あー。ぜんぶ、あってる。けど, e: shy, ren: shy facepalm look:ayaka, cam: close ren headroom, bgm: comedy}
+- {s: ayaka, t: 合ってるんじゃん！, yomi: あってるんじゃん！, red: true, e: angry, ayaka: angry point look:ren, cam: close ayaka headroom, sfx: [bonk]}
+- {s: ren, t: 返信おそかったのは、これ, yomi: へんしん、おそかったのは、これ, e: normal, ren: normal phoneshow prop:phone look:ayaka, cam: close ren headroom, sfx: [pop], fx: [{phone: {kind: screen, header: 新幹線　時刻表, big: '日曜 21:24', bigSize: 100, bigColor: '#1565c0', lines: [東京 → 新大阪, 最終の1本前]}, dur: 3.6}], memo: 次の答え}
+- {s: ai, t: 新幹線の時刻表です。毎晩、2時間, sub: 新幹線の時刻表。毎晩2時間, yomi: しんかんせんの、じこくひょうです。まいばん、にじかん, e: normal, cam: close ren headroom, sfx: [beep], fx: [{holo: {x: 540, y: 600}, count: [99, 90], prefix: '別れる確率 ', suffix: '％', cdur: 1.0, at: 2.0, color: '#ff8a80', size: 62, keep: true, id: p}]}
+- {s: ren, t: 日曜、何時まで一緒にいられるか、調べてた, yomi: にちよう、なんじまで、いっしょに、いられるか、しらべてた, ayaka: confused tilt look:ren, e: shy, ren: shy lookaway look:none, cam: close ren headroom, bgm: kyun, sfx: [kira]}
+- {s: ayaka, t: でも片道でしょ。帰ってこないんでしょ, yomi: でも、かたみちでしょ。かえってこないんでしょ, e: sad, ayaka: sad lookdown look:ren, cam: close ayaka headroom, bgm: sad}
+- {s: ren, t: …帰りの切符は、こっち, yomi: かえりの、きっぷは、こっち, e: normal, ren: normal offer prop:ticket look:ayaka, cam: close ren headroom, sfx: [paper], memo: 次の答え}
+- {s: ai, t: 東京行き。…52枚あります, yomi: とうきょうゆき。ごじゅうにまい、あります, hl: [52枚], e: normal, cam: close ren headroom, bgm: comedy, sfx: [beep, coin@1.4], fx: []}
+- {s: ayaka, t: ご、52枚！？, yomi: ご、ごじゅうにまい！？, red: true, e: surprise, ayaka: surprise backstep look:ren, cam: zoom ayaka headroom, sfx: [boing_up]}
+- {s: ren, t: 毎週日曜、帰ってくる, yomi: まいしゅう、にちよう、かえってくる, e: shy, ren: shy idle look:ayaka, cam: close ren headroom, bgm: kyun, sfx: [pop@1.6], fx: [{holo: {x: 540, y: 600}, count: [90, 99], prefix: '別れる確率 ', suffix: '％', cdur: 0.8, at: 1.6, color: '#ff1744', size: 64, keep: true, id: p}]}
+- {s: ayaka, t: …え、なんでまだ99なの！？, sub: …え、なんでまだ99！？, yomi: え、なんで、まだ、きゅうじゅうきゅうなの！？, red: true, e: surprise, ayaka: surprise flail look:cam, cam: close ayaka headroom, bgm: tense, sfx: [stinger@0.6], memo: 次の問い}
+- {s: ai, t: 今日、ふたりは、このホームで別れます, yomi: きょう、ふたりは、このホームで、わかれます, hl: [このホーム], e: normal, cam: close ayaka headroom, sfx: [beep]}
+- {s: ren, t: …あ、それは合ってる, yomi: あ、それは、あってる, e: normal, ren: normal idle look:ayaka, cam: close ren headroom, sfx: [heartbeat]}
+- {s: ayaka, t: …え？, yomi: え？, e: fear, ayaka: fear backstep look:ren, cam: zoom ayaka headroom, bgm: stop}
+- {s: ren, t: 今日はこのまま大阪に行く。ここでバイバイ, yomi: きょうは、このまま、おおさかに、いく。ここで、バイバイ, e: smile, ren: smile wave look:ayaka, cam: close ren headroom, sfx: [train@1.6], fx: [{train: , at: 1.6, dur: 2.6, keep: true}]}
+- {s: ai, t: 補足。『別れ』とは、ホームで手をふることです, sub: 補足：「別れ」とは、ホームで手をふること, yomi: ほそく。わかれとは、ホームで、てを、ふることです, hl: [手をふる], e: normal, cam: close ayaka headroom, bgm: comedy, sfx: [beep, chime@2.2], fx: [{flash: 1, at: 2.2, dur: 0.3}, {holo: {x: 540, y: 600}, text: '別れ ＝ 見送り', color: '#ffd166', size: 66, at: 2.2, keep: true, id: p}], memo: いちばん知りたい答え}
+- {s: ayaka, t: …見送りのこと！？, yomi: みおくりのこと！？, red: true, e: surprise, ayaka: surprise flail look:cam, cam: zoom ayaka headroom, sfx: [bonk]}
+- {s: ai, t: これから1年で、ふたりは52回、別れます, sub: これから1年で、52回別れます, yomi: これから、いちねんで、ふたりは、ごじゅうにかい、わかれます, hl: [52回], e: normal, cam: at -0.5 1.45 3.6 -0.5 1.2 -0.1, bgm: warm, sfx: [beep, sparkle@2.0], fx: [{holo: {x: 540, y: 600}, text: '見送り：これから1年で52回', color: '#ffd166', size: 58, at: 2.0, keep: true, id: p}]}
+- {s: ayaka, t: …それ、52回会えるってことじゃん, yomi: それ、ごじゅうにかい、あえるってことじゃん, e: smilecry, ayaka: smilecry wipe look:ren, cam: close ayaka headroom}
+- {s: ren, t: 毎週別れて、毎週また会お, yomi: まいしゅう、わかれて、まいしゅう、また、あお, e: smile, ren: smile holdhand look:ayaka, ayaka: shy holdhandL look:ren, pos: {ayaka: [-0.6, -0.1]}, cam: at -0.4 1.45 3.2 -0.4 1.2 -0.1, bgm: kyun, sfx: [kira]}
+- {s: ai, t: 本当に別れる確率、0％, yomi: ほんとうに、わかれるかくりつ、ゼロパーセント, hl: [0％], e: normal, cam: at -0.4 1.45 3.2 -0.4 1.2 -0.1, sfx: [beep, sparkle@1.6], fx: [{holo: {x: 540, y: 600}, count: [99, 0], prefix: '本当に別れる確率 ', suffix: '％', cdur: 1.2, at: 0.6, color: '#ff8fb1', size: 62, keep: true, id: p}, {particles: hearts, at: 1.8, keep: true}]}
+- {s: ayaka, t: …遅刻したら、ゆるさないからね, yomi: ちこくしたら、ゆるさないからね, e: smug, ayaka: smug point look:ren, cam: close ayaka headroom, bgm: comedy}
+- {s: ren, t: …それ、AIに予報してもらお, yomi: それ、エーアイに、よほうして、もらお, e: smile, ren: smile idle look:ayaka, cam: at -0.4 1.45 3.2 -0.4 1.2 -0.1, bgm: kyun, sfx: [kira@1.0]}
+tail: 1.2
