@@ -67,7 +67,8 @@ PARTICLE = 'はがをにでともへてねよなのや'
 
 
 def clean_sub(s):
-    return s.replace('「', '').replace('」', '').strip()
+    # 2026-12-29: 「」は消さずに残す（分析ノート学び7：かぎかっこが消えると言葉がつながって読みにくい）
+    return s.strip()
 
 
 def best_break(s, maxlen=12):
@@ -76,7 +77,8 @@ def best_break(s, maxlen=12):
         l, r = s[:i], s[i:]
         if len(l.rstrip(PUNCT)) > maxlen or len(r.rstrip(PUNCT)) > maxlen: continue
         if len(l) < 2 or len(r) < 2: continue
-        if r[0] in PUNCT or r[0] in 'ーっゃゅょぁぃぅぇぉッャュョァィゥェォ': continue
+        if r[0] in PUNCT or r[0] in 'ーっゃゅょぁぃぅぇぉッャュョァィゥェォ」』': continue
+        if l[-1] in '「『': continue
         score = abs(len(l) - len(r))
         if l[-1] in PUNCT: score -= 6
         elif l[-1] in PARTICLE: score -= 3

@@ -1,0 +1,38 @@
+id: '80'
+title: [もしも彼氏の「隠しごと」が, 頭の上に数で見えたら｜後編]
+genre: 浮気・嫉妬（疑い） × 大逆転・感動・胸キュン（土曜の女の人＝誕生日ケーキのための料理教室の先生、写真200枚＝彩花の笑顔、降りる駅のうそ＝家は反対方向。初デートの「同じ方向だね」がうれしそうで、半年間ずっと遠回りしていた。シリーズ「隠しごと」第2話・完結）
+mood: tense
+set: train
+length: [72, 86]
+yomi: {彩花: あやか, 律: りつ, 星ヶ丘: ほしがおか}
+hook: 「降りる駅がうそ？じゃあ毎週、どこに…？」の直後。律「ちゃんと言う。でも、順番に言わせて」頭の上は「隠しごと：3」
+chars:
+  ayaka: {name: 彩花, sex: F, age: 21, h: 1.57, build: petite, hair: long, hc: '#4a2c20', skin: '#f7dccb', top: {c: '#e8d5c0', len: knee}, bottom: {t: skirt, c: '#5d4a66'}, shoes: '#5d4037', socks: '#3a3040', acc: ['earrings #ffd166', 'scarf #b0485f'], eyes: big, persona: 不安になると顔に出る。でも聞かずにいられない, rel: 律と付き合って半年の大学3年, voice: {base: f, fm: 0.9, r: 1.12}, pos: [-0.38, -0.6]}
+  ritsu: {name: 律, sex: M, age: 22, h: 1.77, build: slim, hair: center, hc: '#2a1d14', skin: '#eccaae', top: {c: '#3b4a3f', len: knee}, bottom: {t: pants, c: '#2b2f38'}, shoes: '#222222', acc: ['scarf #c9b79c'], eyes: tare, persona: やさしいけど、うそがとにかく下手, rel: 彩花の彼氏。同じ大学の4年, voice: {base: m, fm: 0.6, r: 1.06}, pos: [0.38, -0.6]}
+beats:
+- {s: ritsu, t: …ちゃんと言う。でも、順番に言わせて, yomi: ちゃんという。でも、じゅんばんに、いわせて, red: true, pre: 0.1, e: sad, ritsu: sad idle look:ayaka face:-25, ayaka: cry idle look:ritsu face:25, cam: close ritsu headroom, bgm: tense, sfx: [heartbeat], fx: [{holo: ritsu, text: '隠しごと：3', color: '#ff8a5c', size: 60, keep: true, id: r}, {caption: '前回：彼の隠しごとが、頭の上に見える', at: 0}], memo: 前編ラスト「じゃあ毎週、どこに…？」の直後}
+- {s: ayaka, t: 土曜の女の人。写真200枚。うその駅, yomi: どようのおんなのひと。しゃしんにひゃくまい。うそのえき, e: sad, ayaka: sad lookdown look:cam, cam: close ayaka headroom, fx: [{tint: sepia, dur: 3.4}, {caption: 前回, dur: 3.4}], memo: ふり返り（約4秒）}
+- {s: ritsu, t: まず土曜。会ってたのは、料理教室の先生, sub: 会ってたのは、料理教室の先生, yomi: まずどよう。あってたのは、りょうりきょうしつの、せんせい, e: normal, ritsu: normal talk look:ayaka, cam: close ritsu headroom, bgm: comedy, sfx: [pop@2.0], fx: [{holo: ritsu, text: '①：料理教室の先生（67歳）', color: '#ffd166', size: 52, at: 2.0, keep: true, id: r}], memo: 小さな答え1}
+- {s: ayaka, t: …料理教室？律、料理しないじゃん, yomi: りょうりきょうしつ？りつ、りょうりしないじゃん, e: confused, ayaka: confused tilt look:ritsu, cam: close ayaka headroom, sfx: [boing_up]}
+- {s: ritsu, t: 来月、彩花の誕生日だろ。ケーキ、作ってみたくて, sub: 来月、誕生日だろ。ケーキ作ってみたくて, yomi: らいげつ、あやかの、たんじょうびだろ。ケーキ、つくってみたくて, hl: [ケーキ], e: shy, ritsu: shy lookaway look:none, cam: close ritsu headroom, sfx: [kira@2.6], fx: [{holo: ritsu, text: '隠しごと：2', color: '#ff8a5c', size: 60, at: 2.6, keep: true, id: r}]}
+- {s: ritsu, t: めちゃくちゃ厳しい。毎回、泡立てで怒られてる, sub: めちゃくちゃ厳しい。毎回怒られてる, yomi: めちゃくちゃきびしい。まいかい、あわだてで、おこられてる, e: fear, ritsu: fear facepalm look:none, cam: close ritsu headroom, sfx: [bonk]}
+- {s: ayaka, t: ふふっ。…じゃあ、写真200枚は？, yomi: ふふっ。じゃあ、しゃしん、にひゃくまいは？, e: normal, ayaka: normal idle look:ritsu, cam: close ayaka headroom, bgm: tense, sfx: [heartbeat]}
+- {s: ritsu, t: …これ。笑わないでよ, yomi: これ。わらわないでよ, e: shy, ritsu: shy phoneshow prop:phone look:ayaka, cam: close ritsu headroom, sfx: [pop@0.5], fx: [{phone: {kind: photos, header: 鍵つきフォルダ, items: [{date: 7/12, label: 彩花, people: 1, c1: '#ff8a65', c2: '#f48fb1'}, {date: 8/3, label: 彩花, people: 1, c1: '#4fc3f7', c2: '#0288d1'}, {date: 10/21, label: 彩花, people: 1, c1: '#ffb74d', c2: '#e65100'}, {date: 12/24, label: 彩花, people: 1, c1: '#1a237e', c2: '#880e4f', at: 0.6}]}, at: 0.3, dur: 2.6}]}
+- {s: ayaka, t: …ぜんぶ、私？, yomi: ぜんぶ、わたし？, red: true, e: surprise, ayaka: surprise backstep look:ritsu, cam: zoom ayaka headroom, bgm: kyun, sfx: [kira], fx: [{holo: ritsu, text: '②：彩花が笑ってる写真、200枚', color: '#ffd166', size: 50, keep: true, id: r}], memo: 小さな答え2}
+- {s: ritsu, t: 彩花、笑うとすぐ顔かくすから。…残しときたくて, sub: 笑うと、すぐ顔かくすから, yomi: あやか、わらうと、すぐ、かおかくすから。のこしときたくて, e: shy, ritsu: shy idle prop:none look:ayaka, cam: close ritsu headroom, sfx: [kira@2.8], fx: [{holo: ritsu, text: '隠しごと：1', color: '#ff8a5c', size: 60, at: 2.8, keep: true, id: r}]}
+- {s: ayaka, t: …ばか。それ、鍵かけるほど？, yomi: ばか。それ、かぎかけるほど？, e: shy, ayaka: shy lookaway look:none, cam: close ayaka headroom}
+- {s: ritsu, t: 見られたら、恥ずかしくて死ぬ, yomi: みられたら、はずかしくて、しぬ, e: shy, ritsu: shy facepalm look:none, cam: close ritsu headroom, bgm: comedy, sfx: [boing_down]}
+- {d: 1.0, cam: at 0 1.45 3.0 0 1.3 -0.6, ritsu: normal idle look:ayaka, ayaka: normal idle look:ritsu, sfx: [train, beep@0.5], memo: 星ヶ丘が近づく}
+- {s: ayaka, t: …で、最後。駅のうそって、なに？, sub: 駅のうそって、なに？, yomi: で、さいご。えきのうそって、なに？, e: fear, ayaka: fear idle look:ritsu, cam: close ayaka headroom, bgm: tense, sfx: [heartbeat], fx: [{holo: ritsu, text: '隠しごと③：降りる駅が、うそ', color: '#ff5c7a', size: 56, keep: true, id: r}], memo: いちばん知りたい問い}
+- {s: ritsu, t: 星ヶ丘、俺の駅じゃない。…俺んち、反対方向, sub: 星ヶ丘じゃない。俺んち、反対方向, yomi: ほしがおか、おれのえきじゃない。おれんち、はんたいほうこう, hl: [反対方向], e: sad, ritsu: sad lookaway look:none, cam: close ritsu headroom, sfx: [drop@2.6]}
+- {s: ayaka, t: 反対！？だって毎週、いっしょにこの電車…, sub: 反対！？毎週、この電車で…, yomi: はんたい！？だって、まいしゅう、いっしょに、このでんしゃ, red: true, e: surprise, ayaka: surprise backstep look:ritsu, cam: zoom ayaka headroom, sfx: [boing_up]}
+- {s: ritsu, t: 星ヶ丘で降りて、反対の電車で、1時間かけて戻ってた, sub: 星ヶ丘で降りて、1時間かけて戻ってた, yomi: ほしがおかでおりて、はんたいのでんしゃで、いちじかんかけて、もどってた, e: shy, ritsu: shy idle look:ayaka, cam: close ritsu headroom, sfx: [pop@2.8], fx: [{holo: ritsu, text: '③：毎週、1時間かけて遠回り', color: '#ffd166', size: 54, at: 2.8, keep: true, id: r}]}
+- {s: ayaka, t: 1時間も…！？なんで、そんなこと, yomi: いちじかんも！？なんで、そんなこと, e: confused, ayaka: confused tilt look:ritsu, cam: close ayaka headroom}
+- {s: ritsu, t: 初デートの帰り、『同じ方向だね』って、彩花がうれしそうだったから, sub: 「同じ方向だね」って、うれしそうだったから, yomi: はつデートのかえり、おなじほうこうだねって、あやかが、うれしそうだったから, hl: [同じ方向だね], e: shy, ritsu: shy idle look:ayaka, cam: slow ritsu headroom, bgm: warm, fx: [{tint: sepia, dur: 2.0}]}
+- {s: ritsu, t: 言い出せないまま、半年, yomi: いいだせないまま、はんとし, e: fear, ritsu: fear facepalm look:none, cam: close ritsu headroom, bgm: comedy, sfx: [boing_down]}
+- {s: ayaka, t: …半年も、毎週？, yomi: はんとしも、まいしゅう？, e: smilecry, ayaka: smilecry wipe look:ritsu, cam: close ayaka headroom, bgm: warm}
+- {s: ritsu, t: この電車の30分が、いちばん長く一緒にいられる時間だったんだよ, sub: この30分が、一緒にいられた時間, yomi: このでんしゃの、さんじゅっぷんが、いちばんながく、いっしょにいられる、じかんだったんだよ, hl: [30分], e: smile, ritsu: smile idle look:ayaka, cam: close ritsu headroom, bgm: kyun, sfx: [kira@3.2], fx: [{holo: ritsu, text: '隠しごと：0', color: '#7ee0a8', size: 62, at: 3.2, keep: true, id: r}, {particles: sparkle, at: 3.2, dur: 1.6}]}
+- {s: ayaka, t: …じゃあ今日は、私が反対の電車に乗る, sub: じゃあ今日は、私が反対の電車に乗る, yomi: じゃあきょうは、わたしが、はんたいのでんしゃに、のる, e: smile, ayaka: smile talk look:ritsu, cam: close ayaka headroom}
+- {s: ayaka, t: 遠くなってもいいの。今度は私が、1時間ぶん一緒にいる, sub: 今度は私が、1時間ぶん一緒にいる, yomi: とおくなっても、いいの。こんどはわたしが、いちじかんぶん、いっしょにいる, hl: [1時間ぶん], e: shy, ayaka: shy holdhand look:ritsu, ritsu: shy holdhandL look:ayaka, pos: {ayaka: [-0.26, -0.6], ritsu: [0.26, -0.6]}, cam: at 0 1.45 2.7 0 1.25 -0.6, sfx: [kiss@2.4], fx: [{particles: hearts, at: 1.2, dur: 2.5}]}
+- {d: 2.0, cam: at 0 1.45 2.7 0 1.25 -0.6, ayaka: smile holdhand look:ritsu, ritsu: smile holdhandL look:ayaka, sfx: [train, chime@0.4], fx: [{holo: ritsu, text: '隠しごと：0', color: '#7ee0a8', size: 62, keep: true, id: r}, {particles: hearts, dur: 2.0}], memo: 手をつないだまま。キュンで終わる}
+tail: 0.3

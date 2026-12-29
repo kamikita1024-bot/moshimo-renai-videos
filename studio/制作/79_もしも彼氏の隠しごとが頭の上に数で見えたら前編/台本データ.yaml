@@ -1,0 +1,38 @@
+id: '79'
+title: [もしも彼氏の「隠しごと」が, 頭の上に数で見えたら｜前編]
+genre: 浮気・嫉妬（疑い） × 非現実 × ミステリー（デート帰りの電車。彼の頭の上の「隠しごと：3」が1つずつ見えていく。土曜に女の人と2人、鍵つきフォルダの写真200枚、最後は「降りる駅が、うそ」。シリーズ「隠しごと」第1話・つづく）
+mood: tense
+set: train
+length: [72, 86]
+yomi: {彩花: あやか, 律: りつ, 星ヶ丘: ほしがおか}
+hook: 0秒目、デート帰りの電車。彼の頭の上に「隠しごと：3」。0.5秒目にルールのテロップ
+chars:
+  ayaka: {name: 彩花, sex: F, age: 21, h: 1.57, build: petite, hair: long, hc: '#4a2c20', skin: '#f7dccb', top: {c: '#e8d5c0', len: knee}, bottom: {t: skirt, c: '#5d4a66'}, shoes: '#5d4037', socks: '#3a3040', acc: ['earrings #ffd166', 'scarf #b0485f'], eyes: big, persona: 不安になると顔に出る。でも聞かずにいられない, rel: 律と付き合って半年の大学3年, voice: {base: f, fm: 0.9, r: 1.12}, pos: [-0.38, -0.6]}
+  ritsu: {name: 律, sex: M, age: 22, h: 1.77, build: slim, hair: center, hc: '#2a1d14', skin: '#eccaae', top: {c: '#3b4a3f', len: knee}, bottom: {t: pants, c: '#2b2f38'}, shoes: '#222222', acc: ['scarf #c9b79c'], eyes: tare, persona: やさしいけど、うそがとにかく下手, rel: 彩花の彼氏。同じ大学の4年, voice: {base: m, fm: 0.6, r: 1.06}, pos: [0.38, -0.6]}
+beats:
+- {s: ayaka, t: …隠しごと、3つ？, yomi: かくしごと、みっつ？, red: true, pre: 0.1, e: surprise, ayaka: surprise backstep look:ritsu face:25, ritsu: smile phone prop:phone look:none face:-25, cam: close ayaka headroom, bgm: tense, sfx: [ping@0.05], fx: [{holo: ritsu, text: '隠しごと：3', color: '#ff8a5c', size: 60, keep: true, id: r, at: 0.05}, {caption: 恋人の隠しごとが、頭の上に数で見える, at: 0.5}], memo: 0秒目。彼の頭の上の数字と、0.5秒目にルール}
+- {s: ayaka, t: この世界、恋人の隠しごとは、頭の上に数で出ちゃうの, sub: 恋人の隠しごとは、頭の上に数で出る, yomi: このせかい、こいびとのかくしごとは、あたまのうえに、かずででちゃうの, e: fear, ayaka: fear idle look:cam, cam: close ayaka headroom}
+- {s: ayaka, t: 付き合って半年。デートの帰りの電車で、急に『3』, sub: 付き合って半年。デート帰りに、急に「3」, yomi: つきあってはんとし。デートのかえりのでんしゃで、きゅうに、さん, hl: ['3'], e: sad, ayaka: sad lookdown look:cam, cam: at 0 1.45 3.0 0 1.3 -0.6, sfx: [train]}
+- {s: ritsu, t: ん？どした、彩花。ぼーっとして, yomi: ん？どした、あやか。ぼーっとして, e: smile, ritsu: smile idle prop:none look:ayaka, cam: close ritsu headroom}
+- {s: ayaka, t: ね、律。…私に隠してること、ある？, sub: ね、律。…私に隠してること、ある？, yomi: ね、りつ。わたしに、かくしてること、ある？, e: normal, ayaka: normal talk look:ritsu, cam: close ayaka headroom, sfx: [heartbeat]}
+- {s: ritsu, t: え？…ないない。なんもない, yomi: え？ないない。なんもない, e: fear, ritsu: fear flail look:ayaka, cam: close ritsu headroom, sfx: [pop@1.4], fx: [{holo: ritsu, text: '隠しごと①：先週の土曜', color: '#ff8a5c', size: 56, at: 1.4, keep: true, id: r}], memo: 1つめの手がかり}
+- {s: ayaka, t: 先週の土曜って…『バイト』って言ってた日だよね？, sub: 先週の土曜って…「バイト」の日だよね？, yomi: せんしゅうの、どようって、バイトって、いってた、ひだよね？, e: confused, ayaka: confused tilt look:ritsu, cam: close ayaka headroom}
+- {s: ritsu, t: う、うん。バイト。…ずっとバイト, yomi: う、うん。バイト。ずっと、バイト, e: fear, ritsu: fear lookaway look:none, cam: close ritsu headroom, sfx: [stinger@1.6], fx: [{holo: ritsu, text: '①：土曜、女の人と2人で会ってた', color: '#ff5c7a', size: 50, at: 1.6, keep: true, id: r}]}
+- {s: ayaka, t: …女の人と、2人で？, yomi: おんなのひとと、ふたりで？, red: true, e: surprise, ayaka: surprise backstep look:ritsu, cam: zoom ayaka headroom, sfx: [heartbeat]}
+- {s: ayaka, t: 待って。…浮気、じゃないよね？, yomi: まって。うわき、じゃないよね？, hl: [浮気], e: fear, ayaka: fear idle look:cam, cam: close ayaka headroom}
+- {d: 0.8, ritsu: normal phone prop:phone look:none, cam: close ritsu headroom, sfx: [notify], fx: [{notify: {text: '鍵つきフォルダに写真を追加しました'}, at: 0.1}], memo: 彼のスマホに通知}
+- {s: ritsu, t: あ、やべ。…見ないで, yomi: あ、やべ。みないで, e: fear, ritsu: fear lookaway look:none, cam: close ritsu headroom, sfx: [pop@1.0], fx: [{holo: ritsu, text: '隠しごと②：スマホの鍵つきフォルダ', color: '#ff8a5c', size: 48, at: 1.0, keep: true, id: r}], memo: 2つめの手がかり}
+- {s: ayaka, t: なんで隠すの？今、すぐ画面ふせたよね, sub: なんで隠すの？今、画面ふせたよね, yomi: なんで、かくすの？いま、すぐ、がめん、ふせたよね, e: angry, ayaka: angry point look:ritsu, cam: close ayaka headroom}
+- {s: ritsu, t: …今は、まだ見せられない, yomi: いまは、まだ、みせられない, e: shy, ritsu: shy lookaway prop:none look:none, cam: close ritsu headroom, sfx: [pop@1.2], fx: [{holo: ritsu, text: '②：鍵つきフォルダの写真、200枚', color: '#ff5c7a', size: 50, at: 1.2, keep: true, id: r}]}
+- {s: ayaka, t: 写真、200枚…。だれの写真なの…？, sub: 写真200枚…。だれの…？, yomi: しゃしん、にひゃくまい。だれの、しゃしんなの？, hl: [200枚], e: sad, ayaka: sad lookdown look:cam, cam: close ayaka headroom, bgm: sad}
+- {d: 1.0, cam: at 0 1.45 3.0 0 1.3 -0.6 shake, ayaka: surprise idle, sfx: [train, thump@0.4], fx: [{flash: {}, at: 0.4, dur: 0.15}], memo: 電車がゆれる}
+- {s: ritsu, t: 次、星ヶ丘か。…俺の駅だ, yomi: つぎ、ほしがおかか。おれの、えきだ, e: normal, ritsu: normal idle look:none, cam: close ritsu headroom, bgm: tense, sfx: [beep@1.8], fx: [{holo: ritsu, text: '隠しごと③：■■■■■', color: '#ff8a5c', size: 56, at: 1.8, keep: true, id: r}], memo: 3つめはまだ見えない}
+- {s: ayaka, t: 3つめだけ、見えない…, yomi: みっつめだけ、みえない, e: fear, ayaka: fear idle look:cam, cam: close ayaka headroom, sfx: [heartbeat]}
+- {s: ritsu, t: …彩花。降りる前に、言わなきゃいけないことがある, sub: 降りる前に、話がある, yomi: あやか。おりるまえに、いわなきゃ、いけないことが、ある, hl: [言わなきゃいけない], e: normal, ritsu: normal idle look:ayaka, cam: slow ritsu headroom, sfx: [pop@2.6], fx: [{holo: ritsu, text: '隠しごと③：降りる■■、うそ', color: '#ff8a5c', size: 56, at: 2.6, keep: true, id: r}]}
+- {s: ayaka, t: …やだ。今、聞きたくない, yomi: やだ。いま、ききたくない, e: cry, ayaka: cry lookaway look:none, cam: close ayaka headroom, bgm: sad}
+- {s: ayaka, t: 土曜の女の人。200枚の写真。…それで、別れ話？, sub: 女の人。写真200枚。…別れ話？, yomi: どようのおんなのひと。にひゃくまいのしゃしん。それで、わかればなし？, e: cry, ayaka: cry wipe look:cam, cam: close ayaka headroom}
+- {s: ritsu, t: ちがう。…ずっと黙ってたけど、俺、本当は——, sub: ちがう。…俺、本当は——, yomi: ちがう。ずっと、だまってたけど、おれ、ほんとうは, e: sad, ritsu: sad idle look:ayaka, cam: close ritsu headroom, bgm: stop, sfx: [heartbeat]}
+- {d: 1.3, cam: zoom ritsu headroom, ritsu: normal idle look:ayaka, sfx: [glitch, stinger@0.3], fx: [{glitch: {i: 0.8}, dur: 0.4}, {holo: ritsu, text: '隠しごと③：降りる駅が、うそ', color: '#ff5c7a', size: 58, keep: true, id: r}], memo: 3つめが見える}
+- {s: ayaka, t: …降りる駅が、うそ？じゃあ毎週、どこに帰ってたの…？, sub: 降りる駅がうそ？じゃあ毎週、どこに…？, yomi: おりるえきが、うそ？じゃあ、まいしゅう、どこに、かえってたの？, red: true, e: cry, ayaka: cry backstep look:ritsu, cam: close ayaka headroom, sfx: [heartbeat]}
+- {d: 1.4, cam: close ayaka headroom shake, ayaka: cry idle look:ritsu, sfx: [stinger@0.1], fx: [{stop: holo}, {holo: {x: 540, y: 700}, text: '隠しごと③：降りる駅が、うそ', color: '#ff5c7a', size: 58, keep: true, id: e}, {card: つづく, color: '#e57373', y: 1300, at: 0.1, dur: 1.3}], memo: 彩花の顔で切る}
+tail: 0.1
