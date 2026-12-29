@@ -1,0 +1,43 @@
+id: '81'
+title: [もしも彼女の「帰りたい度」が, 頭の上に見えたら｜前編]
+genre: 恋愛コメディ × 非現実 × 切ない（付き合って1か月の初デート。彼女の頭の上の「帰りたい度」が、ジェットコースター・ココア・観覧車のたびに上がっていく。最後は100％で「もう、帰ろ」、理由は「湊くんが——」。男子目線。シリーズ「帰りたい度」第1話・つづく）
+mood: comedy
+set: amusement
+length: [72, 86]
+yomi: {湊: みなと, 紬: つむぎ}
+hook: 0秒目、夜の遊園地。笑顔の彼女の頭の上で「帰りたい度」が0→72％。0.5秒目にルールのテロップ
+chars:
+  minato: {name: 湊, sex: M, age: 20, h: 1.75, build: slim, hair: messy, hc: '#3a2a20', skin: '#eccaae', top: {c: '#2e4a7a', len: hip, hood: true}, bottom: {t: pants, c: '#3a3f4a'}, shoes: '#eeeeee', acc: [], eyes: big, persona: 一生けんめいで、がまんしがち。顔にすぐ出る, rel: 紬と付き合って1か月の大学2年, voice: {base: m, fm: 1.0, r: 1.08}, pos: [0.42, 0.4]}
+  tsumugi: {name: 紬, sex: F, age: 20, h: 1.56, build: petite, hair: bob, hc: '#2a1a14', skin: '#f7dccb', top: {c: '#f3ece0', len: knee, open: true, in: '#9c6b8e'}, bottom: {t: skirt, c: '#3d3a52'}, shoes: '#6d4c41', socks: '#3d3a52', acc: ['scarf #e9a6b8', 'earrings #ffd166'], eyes: tare, persona: やさしくて、言いたいことを飲みこんでしまう, rel: 湊の彼女。同じサークル, voice: {base: f, fm: 1.0, r: 1.1}, pos: [-0.42, 0.4]}
+beats:
+- {s: minato, t: …初デートで、帰りたい度72％！？, yomi: はつデートで、かえりたいど、ななじゅうにパーセント！？, red: true, pre: 0.1, e: surprise, minato: surprise backstep look:tsumugi face:-25, tsumugi: smile idle look:minato face:25, cam: close minato headroom, bgm: comedy, sfx: [boing_up@0.1], fx: [{holo: tsumugi, count: [0, 72], prefix: '帰りたい度 ', suffix: '％', cdur: 0.6, color: '#ff8a5c', size: 60, keep: true, id: t, at: 0.05}, {caption: 恋人の「帰りたい度」が見える世界, at: 0.5}], memo: 0秒目。彼女の頭の上の数字と、0.5秒目にルール}
+- {s: minato, t: この世界、恋人の『帰りたい度』が、頭の上に出ちゃうんだ, sub: 恋人の「帰りたい度」が、頭の上に出る, yomi: このせかい、こいびとの、かえりたいどが、あたまのうえに、でちゃうんだ, e: fear, minato: fear idle look:cam, cam: close minato headroom}
+- {s: minato, t: 付き合って1か月。初めての遊園地デート、まだ1時間, sub: 付き合って1か月。初デート、まだ1時間, yomi: つきあっていっかげつ。はじめての、ゆうえんちデート、まだいちじかん, e: sad, minato: sad lookdown look:cam, cam: slow minato headroom}
+- {s: tsumugi, t: 湊くん、次、なに乗る？, yomi: みなとくん、つぎ、なにのる？, e: smile, tsumugi: smile talk look:minato, cam: close tsumugi headroom}
+- {s: minato, t: 顔は笑ってる。…でも、72, sub: 顔は笑ってる。…でも「72」, yomi: かおは、わらってる。でも、ななじゅうに, hl: ['72'], e: confused, minato: confused tilt look:cam, cam: close minato headroom}
+- {s: minato, t: じゃ、じゃあ、ジェットコースターとか、どう！？, sub: ジェットコースターは！？, yomi: じゃ、じゃあ、ジェットコースターとか、どう！？, e: smile, minato: smile point look:tsumugi, cam: close minato headroom, sfx: [boing_down@1.8], fx: [{holo: tsumugi, count: [72, 85], prefix: '帰りたい度 ', suffix: '％', cdur: 0.6, color: '#ff8a5c', size: 60, keep: true, id: t, at: 1.8}], memo: 新しい手がかり1}
+- {s: tsumugi, t: …う、うん！いいね、乗ろ！, yomi: う、うん！いいね、のろ！, e: smile, tsumugi: smile idle look:minato, cam: close tsumugi headroom}
+- {s: minato, t: 上がった！？なんで！？, yomi: あがった！？なんで！？, red: true, e: surprise, minato: surprise flail look:cam, cam: zoom minato headroom, sfx: [bonk]}
+- {d: 1.2, cam: at 0 1.45 4.2 0 1.2 0.4 shake, minato: fear idle, tsumugi: fear idle, sfx: [whoosh, whoosh@0.5], fx: [{caption: ——ジェットコースターの10分後, dur: 1.2}], memo: 時間がとぶ}
+- {s: minato, t: た、楽しかったね…！, yomi: た、たのしかったね！, e: fear, minato: fear idle look:tsumugi, cam: close minato headroom, bgm: comedy}
+- {s: tsumugi, t: …うん。楽しかった, yomi: うん。たのしかった, e: smile, tsumugi: smile lookdown look:none, cam: close tsumugi headroom, sfx: [boing_down@1.2], fx: [{holo: tsumugi, count: [85, 88], prefix: '帰りたい度 ', suffix: '％', cdur: 0.6, color: '#ff8a5c', size: 60, keep: true, id: t, at: 1.2}]}
+- {s: minato, t: 88…。俺といるの、つまんないのかな, sub: 「88」…。つまんないのかな, yomi: はちじゅう、はち。おれといるの、つまんないのかな, e: sad, minato: sad lookdown look:cam, cam: close minato headroom, bgm: sad}
+- {s: minato, t: 寒いでしょ。あったかいココア、買ってきた, sub: 寒いでしょ。ココア買ってきた, yomi: さむいでしょ。あったかいココア、かってきた, e: smile, minato: smile offer prop:cup look:tsumugi, cam: close minato headroom, bgm: comedy, sfx: [boing_down@2.4], fx: [{holo: tsumugi, count: [88, 93], prefix: '帰りたい度 ', suffix: '％', cdur: 0.6, color: '#ff5c7a', size: 60, keep: true, id: t, at: 2.4}], memo: 新しい手がかり2}
+- {s: tsumugi, t: …湊くんの分は？, yomi: みなとくんの、ぶんは？, e: confused, tsumugi: confused tilt look:minato, cam: close tsumugi headroom}
+- {s: minato, t: 俺？俺は、ぜんぜん寒くない！, yomi: おれ？おれは、ぜんぜん、さむくない！, e: smile, minato: smile shrug prop:none look:tsumugi, cam: close minato headroom shake, sfx: [boing_down@1.6], fx: [{holo: tsumugi, count: [93, 95], prefix: '帰りたい度 ', suffix: '％', cdur: 0.6, color: '#ff5c7a', size: 60, keep: true, id: t, at: 1.6}]}
+- {s: minato, t: なんで！？ココアで95！？, yomi: なんで！？ココアで、きゅうじゅうご！？, red: true, e: surprise, minato: surprise facepalm look:cam, cam: zoom minato headroom, sfx: [bonk]}
+- {s: tsumugi, t: …ねえ、湊くん。ちょっと、言いにくいんだけど, sub: ねえ、湊くん。ちょっと言いにくいんだけど, yomi: ねえ、みなとくん。ちょっと、いいにくいんだけど, e: sad, tsumugi: sad lookdown look:none, cam: close tsumugi headroom, bgm: tense, sfx: [heartbeat]}
+- {s: minato, t: きた。…フラれるやつだ, yomi: きた。フラれるやつだ, hl: [フラれる], e: fear, minato: fear idle look:cam, cam: close minato headroom}
+- {s: tsumugi, t: …ごめん。やっぱり、なんでもない, yomi: ごめん。やっぱり、なんでもない, e: sad, tsumugi: sad lookaway look:none, cam: close tsumugi headroom, sfx: [boing_down@1.4], fx: [{holo: tsumugi, count: [95, 97], prefix: '帰りたい度 ', suffix: '％', cdur: 0.6, color: '#ff5c7a', size: 60, keep: true, id: t, at: 1.4}]}
+- {s: minato, t: か、観覧車！最後に観覧車、乗ろ！, yomi: か、かんらんしゃ！さいごに、かんらんしゃ、のろ！, e: fear, minato: fear point look:tsumugi, cam: close minato headroom, bgm: comedy}
+- {s: tsumugi, t: 観覧車は…今日は、いいや, yomi: かんらんしゃは、きょうは、いいや, e: shy, tsumugi: shy lookaway look:none, cam: close tsumugi headroom, sfx: [drop@1.2]}
+- {s: minato, t: 観覧車まで、断られた…, yomi: かんらんしゃまで、ことわられた, e: cry, minato: cry hunch look:cam, cam: close minato headroom, bgm: sad}
+- {s: minato, t: しかも紬ちゃん、さっきから、俺の手ばっかり見てる, sub: しかも、俺の手ばっかり見てる, yomi: しかも、つむぎちゃん、さっきから、おれのてばっかり、みてる, hl: [手], e: confused, minato: confused idle look:cam, cam: close minato headroom, fx: [{words: , who: tsumugi, text: '（じーっ）', size: 60, color: '#ffffff', dx: -160, dy: 40, dur: 2.5}], memo: 後編への手がかり}
+- {s: minato, t: 紬ちゃん。…俺といるの、楽しくない？, sub: 紬ちゃん。…楽しくない？, yomi: つむぎちゃん。おれといるの、たのしくない？, e: sad, minato: sad idle look:tsumugi, cam: close minato headroom}
+- {s: tsumugi, t: 楽しいよ。…楽しいけど, yomi: たのしいよ。たのしいけど, e: sad, tsumugi: sad lookdown look:none, cam: close tsumugi headroom, bgm: tense}
+- {d: 1.0, cam: zoom tsumugi headroom, tsumugi: sad idle look:minato, sfx: [beep, beep@0.3, glitch@0.6], fx: [{holo: tsumugi, count: [97, 100], prefix: '帰りたい度 ', suffix: '％', cdur: 0.6, color: '#ff1744', size: 64, keep: true, id: t}, {glitch: {i: 0.8}, at: 0.6, dur: 0.4}], memo: ついに100％}
+- {s: tsumugi, t: 湊くん。…もう、帰ろ, yomi: みなとくん。もう、かえろ, red: true, e: sad, tsumugi: sad idle look:minato, cam: close tsumugi headroom, bgm: stop, sfx: [drop@1.4]}
+- {d: 1.2, cam: close minato headroom, minato: blank idle look:tsumugi, sfx: [glitch, stinger@0.3], fx: [{glitch: {i: 0.7}, dur: 0.3}, {holo: {x: 540, y: 520}, text: '帰りたい理由：湊くんが——', color: '#ff5c7a', size: 56, keep: true, id: w}], memo: 理由が出かける}
+- {s: minato, t: …俺が、なに？, yomi: おれが、なに？, red: true, e: fear, minato: fear idle look:tsumugi, cam: close minato headroom, sfx: [heartbeat]}
+- {d: 1.4, cam: close minato headroom shake, minato: fear idle look:tsumugi, sfx: [stinger@0.1], fx: [{card: つづく, color: '#e57373', y: 1300, at: 0.1, dur: 1.3}], memo: 湊の顔で切る}
+tail: 0.1
