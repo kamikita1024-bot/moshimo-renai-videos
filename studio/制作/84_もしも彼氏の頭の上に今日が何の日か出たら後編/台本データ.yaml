@@ -1,0 +1,35 @@
+id: '84'
+title: [もしも彼氏の頭の上に「今日が, 何の日か」出たら｜後編]
+genre: カップル × 大逆転 × 笑い → 胸キュン（「なんでもない日」は、ふたりの記念日が明日だから。告白は23時58分、OKは0時3分。忘れたふりはサプライズのため、ベンチと髪型はほんと。0時3分に「2年目も彼女でいてください」。シリーズ「今日は何の日」第2話・完結）
+mood: tense
+set: riverbank
+length: [72, 86]
+yomi: {栞: しおり, 大和: やまと}
+hook: 「…10分たったら、ちゃんと話すから」の直後。0秒目に大和「やっぱ今言う。記念日、明日だから」表示が「今日：記念日の前の日」に変わる
+chars:
+  shiori: {name: 栞, sex: F, age: 21, h: 1.58, build: slim, hair: halfup, hc: '#3a2418', skin: '#f7dccb', top: {c: '#c9a27e', len: knee, open: true, in: '#f4efe6'}, bottom: {t: skirt, c: '#4a3b3b'}, shoes: '#3e2723', socks: '#3a3030', acc: ['scarf #e8a0a8', 'earrings #ffd166'], eyes: big, persona: 記念日を大事にしたい。気持ちがすぐ顔に出る, rel: 大和と付き合って1年の大学3年, voice: {base: f, fm: 0.8, r: 1.1}, pos: [-0.42, -0.8]}
+  yamato: {name: 大和, sex: M, age: 22, h: 1.77, build: normal, hair: short, hc: '#1b130e', skin: '#eccaae', top: {c: '#3c4a5c', len: hip, hood: true}, bottom: {t: pants, c: '#2a2e36'}, shoes: '#eeeeee', acc: ['scarf #8d6e63'], eyes: tare, persona: のんびりして見えて、じつは細かいことをぜんぶ覚えている。うそが下手, rel: 栞の彼氏。同じ大学の4年, voice: {base: m, fm: 0.2, r: 1.05}, pos: [0.42, -0.8]}
+beats:
+- {s: yamato, t: …やっぱ、今言う。俺たちの記念日、今日じゃなくて、明日だから, sub: …やっぱ今言う。記念日、明日だから, yomi: やっぱ、いまいう。おれたちの、きねんび、きょうじゃなくて、あしただから, red: true, pre: 0.1, e: normal, yamato: normal talk look:shiori face:-20, shiori: fear idle look:yamato face:25, cam: close yamato headroom, bgm: tense, sfx: [boing_up@1.2], fx: [{holo: yamato, text: '今日：ふつうの日（あと10分）', color: '#ff5c7a', size: 52, keep: true, id: t}, {holo: yamato, text: '今日：記念日の前の日', color: '#ffd166', size: 58, keep: true, id: t, at: 1.2}, {caption: 前回：恋人が思う「今日が何の日か」が見える, at: 0}], memo: 前編ラスト「10分たったら、ちゃんと話すから」の直後。0秒目でひっくり返す}
+- {s: shiori, t: …え？明日！？, yomi: え？あした！？, red: true, e: surprise, shiori: surprise backstep look:yamato, cam: zoom shiori headroom, bgm: comedy, sfx: [bonk]}
+- {s: shiori, t: 付き合って1年の記念日。彼の頭の上は、ずっと『ふつうの日』だった, sub: 記念日なのに、ずっと「ふつうの日」だった, yomi: つきあって、いちねんの、きねんび。かれの、あたまのうえは、ずっと、ふつうのひ、だった, e: sad, shiori: sad lookdown look:cam, cam: slow shiori headroom, fx: [{tint: sepia, dur: 8.4}, {caption: 前回, dur: 8.4}, {holo: yamato, text: '今日：ふつうの日', color: '#9be7ff', size: 58, keep: true, id: t}], memo: ふり返り（約4秒）}
+- {s: shiori, t: でも、告白されたの、1年前の今日だよ！？, sub: でも告白されたの、1年前の今日だよ！？, yomi: でも、こくはくされたの、いちねんまえの、きょうだよ！？, e: confused, shiori: confused point look:yamato, cam: close shiori headroom, fx: [{holo: yamato, text: '今日：記念日の前の日', color: '#ffd166', size: 58, keep: true, id: t}]}
+- {s: yamato, t: 告白したのは、23時58分。…栞が『いいよ』って言ったの、0時3分, sub: 告白は23時58分。…「いいよ」は0時3分, yomi: こくはくしたのは、にじゅうさんじ、ごじゅうはっぷん。しおりが、いいよって、いったの、れいじ、さんぷん, hl: [0時3分], e: smile, yamato: smile talk look:shiori, cam: close yamato headroom, sfx: [kira@3.2], fx: [{caption: '答え①：OKは、日付が変わってから', color: '#e65100', at: 3.2, keep: true, id: w}], memo: 小さな答え1}
+- {s: shiori, t: そんな細かいの、覚えてるの！？, yomi: そんな、こまかいの、おぼえてるの！？, red: true, e: surprise, shiori: surprise flail look:yamato, cam: close shiori headroom, sfx: [boing_up]}
+- {s: shiori, t: じゃあ、キーホルダーの『どこで買ったっけ』は？, sub: じゃあ、キーホルダーの「どこで買ったっけ」は？, yomi: じゃあ、キーホルダーの、どこで、かったっけは？, e: confused, shiori: confused tilt look:yamato, cam: close shiori headroom}
+- {s: yamato, t: 覚えてるって言ったら、サプライズ、バレるだろ, yomi: おぼえてるって、いったら、サプライズ、バレるだろ, e: smug, yamato: smug shrug look:shiori, cam: close yamato headroom, sfx: [kira@1.8], fx: [{caption: '答え②：忘れたのは、わざと', color: '#e65100', at: 1.8, keep: true, id: w}]}
+- {s: shiori, t: …ベンチが新しいのは？, yomi: ベンチが、あたらしいのは？, e: normal, shiori: normal idle look:yamato, cam: close shiori headroom}
+- {s: yamato, t: それは、ほんとに新しくなってた, yomi: それは、ほんとに、あたらしく、なってた, e: smile, yamato: smile point look:none, cam: close yamato headroom, sfx: [laugh@0.8, kira@1.4], fx: [{caption: '答え③：ベンチは、ほんとに新しい', color: '#e65100', at: 1.4, keep: true, id: w}]}
+- {s: shiori, t: …ずっと時計見てたのは？, yomi: ずっと、とけい、みてたのは？, e: sad, shiori: sad idle look:yamato, cam: close shiori headroom, bgm: warm}
+- {s: yamato, t: 0時3分ぴったりに、ちゃんと言いたかったから, sub: 0時3分ぴったりに、言いたかったから, yomi: れいじ、さんぷん、ぴったりに、ちゃんと、いいたかったから, e: shy, yamato: shy phone prop:phone look:none, cam: close yamato headroom, sfx: [kira@2.0], fx: [{caption: '答え④：時計は、0時3分を待ってた', color: '#e65100', at: 2.0, keep: true, id: w}]}
+- {s: shiori, t: 『なんでもない日』って言われて、泣きそうだったんだけど, sub: 「なんでもない日」って、泣きそうだったんだけど, yomi: なんでもないひって、いわれて、なきそうだったんだけど, e: sad, shiori: sad lookdown look:none, cam: close shiori headroom}
+- {s: yamato, t: ごめん。…でもこの世界、うそついたら、頭の上でバレるし, sub: ごめん。…うそついたら、頭の上でバレるし, yomi: ごめん。でも、このせかい、うそついたら、あたまのうえで、バレるし, e: confused, yamato: confused shrug prop:none look:shiori, cam: close yamato headroom}
+- {s: shiori, t: …正直すぎでしょ, yomi: しょうじき、すぎでしょ, e: smile, shiori: smile clap look:yamato, cam: close shiori headroom, sfx: [laugh]}
+- {d: 2.4, cam: at 0 1.4 3.05 0 1.15 -0.8, shiori: surprise idle look:yamato, yamato: normal idle look:shiori, sfx: [tick, tick@0.6, tick@1.2, tick@1.8], fx: [{stop: holo}, {stop: caption}, {holo: yamato, count: [10, 0], prefix: '記念日まで あと ', suffix: '秒', cdur: 2.2, color: '#ffd166', size: 56, keep: true, id: t}], memo: 0時3分のカウントダウン}
+- {s: yamato, t: 栞。1年間、ありがとう。…2年目も、俺の彼女でいてください, sub: 2年目も、俺の彼女でいてください, yomi: しおり。いちねんかん、ありがとう。にねんめも、おれの、かのじょで、いてください, hl: [2年目も], e: shy, yamato: shy offer prop:box look:shiori, cam: close yamato headroom, bgm: kyun, sfx: [chime, sparkle@0.2], fx: [{holo: yamato, text: '今日：付き合って1年の記念日', color: '#ff8fb1', size: 54, keep: true, id: t}, {particles: sparkle, dur: 3.0}], memo: 記念日になった瞬間}
+- {s: shiori, t: …はい, yomi: はい, e: smilecry, shiori: smilecry wipe look:yamato, cam: close shiori headroom, sfx: [kira@0.4]}
+- {s: shiori, t: …でも私、ずっと今日が記念日だと思ってたんだけど, sub: でも私、今日が記念日だと思ってた, yomi: でも、わたし、ずっと、きょうが、きねんびだと、おもってたんだけど, e: confused, shiori: confused tilt look:yamato, cam: close shiori headroom, bgm: comedy}
+- {s: yamato, t: じゃあ、記念日は2日あるってことで, sub: じゃあ、記念日は2日ってことで, yomi: じゃあ、きねんびは、ふつかあるってことで, e: smile, yamato: smile shrug prop:none look:shiori, cam: close yamato headroom, sfx: [pop]}
+- {s: shiori, t: …1年に2回も、お祝いできるね, sub: …1年に2回、お祝いできるね, yomi: いちねんに、にかいも、おいわい、できるね, e: shy, shiori: shy holdhand look:yamato, yamato: smile holdhandL look:shiori, pos: {shiori: [-0.3, -0.8], yamato: [0.3, -0.8]}, cam: at 0 1.4 3.05 0 1.15 -0.8, bgm: kyun, sfx: [kira@0.6], fx: [{stop: holo}, {holo: shiori, text: '今日：いちばん好きな日', color: '#ff8fb1', size: 50, keep: true, id: s, at: 0.6}, {particles: hearts, at: 0.6, dur: 3.0}]}
+- {d: 1.8, cam: at 0 1.4 3.05 0 1.15 -0.8, shiori: smile holdhand look:yamato, yamato: smile holdhandL look:shiori, sfx: [chime@0.2], memo: 手をつないだまま、キュンで終わる}
+tail: 0.3

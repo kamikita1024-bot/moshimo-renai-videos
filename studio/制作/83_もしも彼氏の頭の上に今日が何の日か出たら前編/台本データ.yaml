@@ -1,0 +1,38 @@
+id: '83'
+title: [もしも彼氏の頭の上に「今日が, 何の日か」出たら｜前編]
+genre: カップル × 非現実 × 恋愛コメディ → 切ない（付き合って1年の記念日の夜。彼の頭の上はずっと「今日：ふつうの日」。作戦1・2・3がぜんぶ空ぶり、最後は「今日は、なんでもない日だよ」と表示「あと10分」。シリーズ「今日は何の日」第1話・つづく）
+mood: comedy
+set: riverbank
+length: [72, 86]
+yomi: {栞: しおり, 大和: やまと}
+hook: 0秒目、記念日の夜の河川敷。彼の頭の上に「今日：ふつうの日」。0.5秒目にルールのテロップ
+chars:
+  shiori: {name: 栞, sex: F, age: 21, h: 1.58, build: slim, hair: halfup, hc: '#3a2418', skin: '#f7dccb', top: {c: '#c9a27e', len: knee, open: true, in: '#f4efe6'}, bottom: {t: skirt, c: '#4a3b3b'}, shoes: '#3e2723', socks: '#3a3030', acc: ['scarf #e8a0a8', 'earrings #ffd166'], eyes: big, persona: 記念日を大事にしたい。気持ちがすぐ顔に出る, rel: 大和と付き合って1年の大学3年, voice: {base: f, fm: 0.8, r: 1.1}, pos: [-0.42, -0.8]}
+  yamato: {name: 大和, sex: M, age: 22, h: 1.77, build: normal, hair: short, hc: '#1b130e', skin: '#eccaae', top: {c: '#3c4a5c', len: hip, hood: true}, bottom: {t: pants, c: '#2a2e36'}, shoes: '#eeeeee', acc: ['scarf #8d6e63'], eyes: tare, persona: のんびりして見えて、じつは細かいことをぜんぶ覚えている。うそが下手, rel: 栞の彼氏。同じ大学の4年, voice: {base: m, fm: 0.2, r: 1.05}, pos: [0.42, -0.8]}
+beats:
+- {s: shiori, t: 付き合って1年の記念日なのに、『ふつうの日』！？, sub: 記念日なのに「ふつうの日」！？, yomi: つきあって、いちねんの、きねんびなのに、ふつうのひ！？, red: true, pre: 0.1, e: surprise, shiori: surprise backstep look:yamato face:25, yamato: normal idle look:none face:-20, cam: close shiori headroom, bgm: comedy, sfx: [boing_up@0.1], fx: [{holo: yamato, text: '今日：ふつうの日', color: '#9be7ff', size: 58, keep: true, id: t, at: 0.05}, {caption: 恋人が思う「今日が何の日か」が見える世界, at: 0.5}], memo: 0秒目。彼の頭の上の表示と、0.5秒目にルール}
+- {s: shiori, t: この世界、恋人の頭の上に、『今日が何の日か』が出ちゃうの, sub: 恋人の頭の上に「今日が何の日か」が出る, yomi: このせかい、こいびとの、あたまのうえに、きょうが、なんのひかが、でちゃうの, e: fear, shiori: fear idle look:cam, cam: close shiori headroom}
+- {s: shiori, t: 1年前の今日、この河川敷で、告白されたのに, sub: 1年前の今日、ここで告白されたのに, yomi: いちねんまえの、きょう、このかせんじきで、こくはくされたのに, e: sad, shiori: sad lookdown look:cam, cam: slow shiori headroom}
+- {s: yamato, t: 栞、寒くない？もうすぐ、0時だよ, yomi: しおり、さむくない？もうすぐ、れいじだよ, e: normal, yamato: normal talk look:shiori, cam: close yamato headroom}
+- {s: shiori, t: 見て。おそろいのキーホルダー、つけてきたの, sub: 見て。おそろいのキーホルダー, yomi: みて。おそろいの、キーホルダー、つけてきたの, e: smile, shiori: smile phoneshow prop:phone look:yamato, cam: close shiori headroom, sfx: [whoosh], fx: [{caption: 作戦1：おそろいのキーホルダー, color: '#e91e63', dur: 3.0}]}
+- {s: yamato, t: お、いいじゃん。…それ、どこで買ったっけ？, yomi: お、いいじゃん。それ、どこで、かったっけ？, e: normal, yamato: normal tilt look:shiori, cam: close yamato headroom, sfx: [buzz@1.6], fx: [{holo: yamato, text: '今日：ふつうの日', color: '#9be7ff', size: 58, keep: true, id: t, at: 1.6}]}
+- {s: shiori, t: 1年前、ふたりで買ったやつ！, yomi: いちねんまえ、ふたりで、かったやつ！, red: true, e: angry, shiori: angry point prop:none look:yamato, cam: zoom shiori headroom, sfx: [bonk]}
+- {s: shiori, t: ねえ。1年前もさ、このベンチ、座ったよね？, sub: 1年前も、このベンチ座ったよね？, yomi: ねえ。いちねんまえもさ、このベンチ、すわったよね？, e: shy, shiori: shy idle look:yamato, cam: close shiori headroom, sfx: [whoosh], fx: [{caption: 作戦2：思い出のベンチ, color: '#e91e63', dur: 3.0}]}
+- {s: yamato, t: そうだっけ？…あ、このベンチ、新しくなってる, sub: そうだっけ？…あ、ベンチ新しくなってる, yomi: そうだっけ？あ、このベンチ、あたらしく、なってる, e: smile, yamato: smile point look:none, cam: close yamato headroom, sfx: [buzz@1.4], fx: [{holo: yamato, text: '今日：ふつうの日（ベンチが新しい）', color: '#9be7ff', size: 50, keep: true, id: t, at: 1.4}]}
+- {s: shiori, t: ベンチの情報、いらないから！, yomi: ベンチの、じょうほう、いらないから！, red: true, e: angry, shiori: angry facepalm look:cam, cam: zoom shiori headroom, sfx: [bonk]}
+- {s: shiori, t: これ、1年前の今日の写真。…覚えてる？, sub: 1年前の今日の写真。…覚えてる？, yomi: これ、いちねんまえの、きょうの、しゃしん。おぼえてる？, e: shy, shiori: shy phoneshow prop:phone look:yamato, cam: close shiori headroom, sfx: [whoosh], fx: [{caption: 作戦3：1年前の写真, color: '#e91e63', dur: 3.0}, {phone: {kind: screen, header: 写真, big: 1年前の今日, bigSize: 90, bigColor: '#d81b60', lines: [ふたりで撮った、はじめての1枚]}, at: 1.0, dur: 2.0}]}
+- {s: yamato, t: …うわ。俺の髪型、やば, yomi: うわ。おれの、かみがた、やば, e: smile, yamato: smile facepalm look:none, cam: close yamato headroom, sfx: [laugh, buzz@1.4], fx: [{holo: yamato, text: '今日：ふつうの日', color: '#9be7ff', size: 58, keep: true, id: t, at: 1.4}]}
+- {s: shiori, t: 作戦、ぜんぶ失敗。…楽しみにしてたの、私だけだったのかな, sub: 作戦、ぜんぶ失敗。…私だけだったのかな, yomi: さくせん、ぜんぶ、しっぱい。たのしみにしてたの、わたしだけ、だったのかな, e: sad, shiori: sad lookdown prop:none look:cam, cam: slow shiori headroom, bgm: sad}
+- {s: yamato, t: …あ、ごめん。ちょっと、時間見てた, yomi: あ、ごめん。ちょっと、じかん、みてた, e: normal, yamato: normal phone prop:phone look:none, cam: close yamato headroom}
+- {s: shiori, t: さっきから、ずっと時計ばっかり見てるよね, sub: さっきから、ずっと時計見てるよね, yomi: さっきから、ずっと、とけいばっかり、みてるよね, hl: [時計], e: sad, shiori: sad idle look:yamato, cam: close shiori headroom}
+- {d: 1.0, cam: close yamato headroom, yamato: normal phone look:none, sfx: [glitch@0.2, glitch@0.6], fx: [{glitch: {i: 0.7}, at: 0.2, dur: 0.6}, {holo: yamato, text: '今日：■■の日', color: '#ffd166', size: 58, keep: true, id: t, at: 0.2}, {holo: yamato, text: '今日：ふつうの日', color: '#9be7ff', size: 58, keep: true, id: t, at: 0.8}], memo: 一瞬だけ表示が変わる（後編への手がかり）}
+- {s: shiori, t: え？今、表示が、一瞬…, sub: え？今、表示が一瞬…, yomi: え？いま、ひょうじが、いっしゅん, e: surprise, shiori: surprise idle look:yamato, cam: close shiori headroom}
+- {s: shiori, t: …大和。今日、なんの日か、覚えてる？, sub: …大和。今日、なんの日か覚えてる？, yomi: やまと。きょう、なんのひか、おぼえてる？, e: sad, shiori: sad idle look:yamato, cam: close shiori headroom, bgm: tense, sfx: [heartbeat]}
+- {d: 0.8, cam: slow yamato headroom, yamato: normal lookaway look:none, sfx: [heartbeat], memo: ため}
+- {s: yamato, t: …今日は、なんでもない日、だよ, sub: …今日は、なんでもない日だよ, yomi: きょうは、なんでもない、ひ、だよ, red: true, e: normal, yamato: normal idle look:shiori, cam: close yamato headroom, bgm: stop, sfx: [drop@1.6]}
+- {s: shiori, t: …なんでもない日, yomi: なんでもない、ひ, e: cry, shiori: cry lookdown look:none, cam: close shiori headroom, bgm: sad}
+- {d: 1.0, cam: zoom yamato headroom, yamato: normal idle look:shiori, sfx: [beep, beep@0.3, glitch@0.6], fx: [{holo: yamato, text: '今日：ふつうの日（あと10分）', color: '#ff5c7a', size: 52, keep: true, id: t, at: 0.1}, {glitch: {i: 0.8}, at: 0.6, dur: 0.4}], memo: 表示が変わる}
+- {s: shiori, t: あと10分…？10分たったら、なにがあるの？, sub: あと10分…？なにがあるの？, yomi: あとじっぷん？じっぷん、たったら、なにがあるの？, red: true, e: fear, shiori: fear idle look:yamato, cam: close shiori headroom, bgm: tense, sfx: [heartbeat]}
+- {s: yamato, t: …10分たったら、ちゃんと話すから, sub: …10分たったら、ちゃんと話す, yomi: じっぷん、たったら、ちゃんと、はなすから, e: sad, yamato: sad lookdown look:none, cam: close yamato headroom}
+- {d: 1.4, cam: close shiori headroom shake, shiori: fear idle look:yamato, sfx: [stinger@0.1], fx: [{stop: holo}, {card: つづく, color: '#5c6bc0', y: 1300, at: 0.1, dur: 1.3}], memo: 栞の不安な顔で切る}
+tail: 0.1
