@@ -1,0 +1,35 @@
+id: '85'
+title: [もしも好きな人の「大事なもの, ランキング」が見えたら｜前編]
+genre: 学校・青春・片想い × 非現実 × 恋愛コメディ → 切ない（幼なじみの頭の上の「大事なものランキング」で私は圏外。からあげ・ゲーム・「一緒に帰れなくなる」の作戦1・2・3でも圏外のまま。最後は「芽衣は、ランキングには入らない」。シリーズ「大事なものランキング」第1話・つづく）
+mood: comedy
+set: street
+length: [72, 86]
+yomi: {芽衣: めい, 律: りつ}
+hook: 0秒目、放課後の帰り道。幼なじみの頭の上に「芽衣の順位：圏外」、上に「1位 部活｜2位 ゲーム｜3位 からあげ」
+chars:
+  mei: {name: 芽衣, sex: F, age: 17, h: 1.55, build: petite, hair: long, hc: '#2b1a12', skin: '#f7dccb', top: {c: '#2d3350', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#7a3b46'}, shoes: '#3e2723', socks: '#1f1f2e', acc: ['ribbon #c62835', 'scarf #f2d16b'], eyes: big, persona: 明るくて負けずぎらい。本音を言うのは苦手, rel: 律と小1からの幼なじみ。高校2年。ずっと片想い, voice: {base: f, fm: 1.4, r: 1.12}, pos: [-0.3, 0.2]}
+  ritsu: {name: 律, sex: M, age: 17, h: 1.76, build: slim, hair: messy, hc: '#1a1310', skin: '#eccaae', top: {c: '#2d3350', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#3a3f4f'}, shoes: '#eeeeee', acc: ['tie #7a3b46', 'scarf #4a6f8a'], eyes: tsuri, persona: サッカー部。ぶっきらぼうで、大事なことほど言えない, rel: 芽衣の幼なじみ。帰り道が同じ, voice: {base: m, fm: 1.0, r: 1.06}, pos: [0.3, 0.2]}
+beats:
+- {s: mei, t: …私、からあげに負けてる！？, red: true, pre: 0.1, e: surprise, mei: surprise backstep look:ritsu face:20, ritsu: normal idle look:none face:-20, cam: close mei headroom, bgm: comedy, sfx: [boing_up@0.1], fx: [{holo: ritsu, text: '芽衣の順位：圏外', color: '#ff5c7a', size: 58, keep: true, id: t, at: 0.05}, {caption: 1位 部活｜2位 ゲーム｜3位 からあげ, color: '#1565c0', keep: true, id: r, at: 0.05}], memo: 0秒目。頭の上の「圏外」と、ランキング}
+- {s: mei, t: この世界、好きな人の『大事なものランキング』が、頭の上に出ちゃうの, sub: 好きな人の「大事なものランキング」が見える, yomi: このせかい、すきなひとの、だいじなもの、ランキングが、あたまのうえに、でちゃうの, e: fear, mei: fear idle look:cam, cam: close mei headroom}
+- {s: mei, t: 律とは、小1からずっと幼なじみなのに、ランク外, sub: 幼なじみなのに、ランク外, yomi: りつとは、しょういちから、ずっと、おさななじみなのに、ランクがい, e: sad, mei: sad lookdown look:cam, cam: slow mei headroom}
+- {s: ritsu, t: 芽衣、さっきから、なにブツブツ言ってんの, sub: さっきから、なにブツブツ言ってんの, yomi: めい、さっきから、なに、ブツブツ、いってんの, e: confused, ritsu: confused talk look:mei, cam: close ritsu headroom}
+- {s: mei, t: 決めた。この帰り道が終わるまでに、ランクインする！, sub: 決めた。今日中に、ランクインする！, yomi: きめた。このかえりみちが、おわるまでに、ランクインする！, e: smug, mei: smug point look:cam, cam: zoom mei headroom, sfx: [boing_up]}
+- {s: mei, t: 作戦1。律、部活おつかれ。…はい、からあげ。買っといた, sub: 作戦1。部活おつかれ、からあげ買っといた, yomi: さくせん、いち。りつ、ぶかつ、おつかれ。はい、からあげ。かっといた, hl: [作戦1], e: smile, mei: smile offer prop:box look:ritsu, cam: close mei headroom, sfx: [whoosh]}
+- {s: ritsu, t: まじ！？芽衣、神じゃん！, yomi: まじ！？めい、かみじゃん！, e: smile, ritsu: smile cheer look:mei, cam: close ritsu headroom, sfx: [buzz@1.2], fx: [{caption: 1位 からあげ｜2位 部活｜3位 ゲーム, color: '#1565c0', keep: true, id: r, at: 1.2}]}
+- {s: mei, t: からあげが、1位に上がっただけ！, sub: からあげが1位に上がっただけ！, yomi: からあげが、いちいに、あがっただけ！, red: true, e: angry, mei: angry facepalm prop:none look:cam, cam: zoom mei headroom, sfx: [bonk]}
+- {s: mei, t: 作戦2。ねえ、今度の日曜、一緒にゲームしよ, sub: 作戦2。日曜、一緒にゲームしよ, yomi: さくせん、に。ねえ、こんどの、にちよう、いっしょに、ゲームしよ, hl: [作戦2], e: shy, mei: shy idle look:ritsu, cam: close mei headroom, sfx: [whoosh]}
+- {s: ritsu, t: いいけど。芽衣、めっちゃ弱いじゃん, yomi: いいけど。めい、めっちゃ、よわいじゃん, e: smug, ritsu: smug shrug look:mei, cam: close ritsu headroom, sfx: [buzz@1.4], fx: [{caption: 4位 芽衣の、ゲームの弱さ, color: '#1565c0', keep: true, id: r, at: 1.4}]}
+- {s: mei, t: 私じゃなくて、私の弱さがランクイン！？, sub: 私じゃなくて、弱さがランクイン！？, yomi: わたしじゃなくて、わたしの、よわさが、ランクイン！？, red: true, e: surprise, mei: surprise flail look:cam, cam: zoom mei headroom, sfx: [bonk]}
+- {s: mei, t: 作戦3。…これは、ほんとの話。4月から塾で、一緒に帰れなくなるんだ, sub: 作戦3。…4月から塾で、一緒に帰れなくなる, yomi: さくせん、さん。これは、ほんとの、はなし。しがつから、じゅくで、いっしょに、かえれなくなるんだ, hl: [作戦3], e: sad, mei: sad lookdown look:none, cam: close mei headroom, bgm: sad, sfx: [whoosh], fx: [{caption: 1位 からあげ｜2位 部活｜3位 ゲーム, color: '#1565c0', keep: true, id: r}]}
+- {d: 1.0, cam: close ritsu headroom, ritsu: surprise idle look:mei, sfx: [glitch@0.2, glitch@0.6], fx: [{glitch: {i: 0.7}, at: 0.2, dur: 0.6}, {holo: ritsu, text: '芽衣の順位：■■', color: '#ffd166', size: 58, keep: true, id: t, at: 0.2}, {holo: ritsu, text: '芽衣の順位：圏外', color: '#ff5c7a', size: 58, keep: true, id: t, at: 0.8}], memo: 一瞬だけ表示が変わる（後編への手がかり）}
+- {s: mei, t: え？今、なにか変わった…？, sub: え？今、変わった…？, yomi: え？いま、なにか、かわった？, e: surprise, mei: surprise idle look:ritsu, cam: close mei headroom}
+- {s: ritsu, t: …へー。そっか, yomi: へー。そっか, e: normal, ritsu: normal lookaway look:none, cam: close ritsu headroom}
+- {s: mei, t: 『へー』だけ。…やっぱり、圏外のまま, sub: 「へー」だけ。…やっぱり圏外のまま, yomi: へーだけ。やっぱり、けんがいの、まま, e: sad, mei: sad lookdown look:cam, cam: slow mei headroom}
+- {s: mei, t: ねえ、律。…私って、律の中で、何番目？, sub: ねえ律。…私って、何番目？, yomi: ねえ、りつ。わたしって、りつのなかで、なんばんめ？, e: sad, mei: sad idle look:ritsu, cam: close mei headroom, bgm: tense, sfx: [heartbeat]}
+- {d: 0.8, cam: slow ritsu headroom, ritsu: normal lookaway look:none, sfx: [heartbeat], memo: ため}
+- {s: ritsu, t: …芽衣は、ランキングには、入らない, sub: …芽衣は、ランキングには入らない, yomi: めいは、ランキングには、はいらない, red: true, e: normal, ritsu: normal idle look:mei, cam: close ritsu headroom, bgm: stop, sfx: [drop@1.8]}
+- {s: mei, t: …そっか。入ってすら、ないんだ, sub: そっか。…入ってもないんだ, yomi: そっか。はいってすら、ないんだ, e: cry, mei: cry lookdown look:none, cam: close mei headroom, bgm: sad}
+- {s: ritsu, t: ちがう。芽衣は——, yomi: ちがう。めいは, e: surprise, ritsu: surprise reach look:mei, cam: zoom ritsu headroom, bgm: tense, sfx: [beep, beep@0.3, glitch@0.6], fx: [{glitch: {i: 0.8}, at: 0.6, dur: 0.4}]}
+- {d: 1.4, cam: close mei headroom shake, mei: cry idle look:ritsu, sfx: [stinger@0.1], fx: [{stop: holo}, {stop: caption}, {card: つづく, color: '#1565c0', y: 1300, at: 0.1, dur: 1.3}], memo: 芽衣の泣き顔で切る}
+tail: 0.1

@@ -1,0 +1,39 @@
+id: '86'
+title: [もしも好きな人の「大事なもの, ランキング」が見えたら｜後編]
+genre: 学校・青春・片想い × 大逆転 × 恋愛コメディ → 両想い・胸キュン（ランキングに入らないのは「殿堂入り」だから。からあげ・部活・ゲーム・「弱さ」の順位は、ぜんぶ芽衣が理由。「一緒に帰れない」で頭が真っ白→同じ塾に行く。最後はおたがい殿堂入り。シリーズ「大事なものランキング」第2話・完結）
+mood: tense
+set: street
+length: [72, 86]
+yomi: {芽衣: めい, 律: りつ, 殿堂入り: でんどういり}
+hook: 「ちがう。芽衣は——」の直後。0秒目に律「芽衣は、殿堂入りだから」表示が「芽衣の順位：殿堂入り」に変わる
+chars:
+  mei: {name: 芽衣, sex: F, age: 17, h: 1.55, build: petite, hair: long, hc: '#2b1a12', skin: '#f7dccb', top: {c: '#2d3350', len: hip, open: true, in: '#ffffff'}, bottom: {t: skirt, c: '#7a3b46'}, shoes: '#3e2723', socks: '#1f1f2e', acc: ['ribbon #c62835', 'scarf #f2d16b'], eyes: big, persona: 明るくて負けずぎらい。本音を言うのは苦手, rel: 律と小1からの幼なじみ。高校2年。ずっと片想い, voice: {base: f, fm: 1.4, r: 1.12}, pos: [-0.3, 0.2]}
+  ritsu: {name: 律, sex: M, age: 17, h: 1.76, build: slim, hair: messy, hc: '#1a1310', skin: '#eccaae', top: {c: '#2d3350', len: hip, open: true, in: '#ffffff'}, bottom: {t: pants, c: '#3a3f4f'}, shoes: '#eeeeee', acc: ['tie #7a3b46', 'scarf #4a6f8a'], eyes: tsuri, persona: サッカー部。ぶっきらぼうで、大事なことほど言えない, rel: 芽衣の幼なじみ。帰り道が同じ, voice: {base: m, fm: 1.0, r: 1.06}, pos: [0.3, 0.2]}
+beats:
+- {s: ritsu, t: …芽衣は、殿堂入り。ランキングの外の、ずっと1位, sub: 芽衣は殿堂入り。ずっと別格の1位, yomi: めいは、でんどういり。ランキングの、そとの、ずっと、いちい, red: true, pre: 0.1, e: shy, ritsu: shy reach look:mei face:-20, mei: cry idle look:ritsu face:20, cam: close ritsu headroom, bgm: tense, sfx: [boing_up@1.0, kira@1.0], fx: [{holo: ritsu, text: '芽衣の順位：圏外', color: '#ff5c7a', size: 58, keep: true, id: t}, {holo: ritsu, text: '芽衣の順位：殿堂入り', color: '#ffd166', size: 58, keep: true, id: t, at: 1.0}, {caption: 前回：好きな人の「大事なものランキング」が見える, at: 0}], memo: 前編ラスト「ちがう。芽衣は——」の直後。0秒目でひっくり返す}
+- {s: mei, t: …でんどう、いり？, yomi: でんどう、いり？, red: true, e: surprise, mei: surprise backstep look:ritsu, cam: zoom mei headroom, bgm: comedy, sfx: [bonk]}
+- {s: mei, t: 幼なじみの頭の上の、大事なものランキング。私は、ずっと圏外だった, sub: 大事なものランキング。私はずっと圏外だった, yomi: おさななじみの、あたまのうえの、だいじなもの、ランキング。わたしは、ずっと、けんがいだった, e: sad, mei: sad lookdown look:cam, cam: slow mei headroom, fx: [{tint: sepia, dur: 7.0}, {caption: 前回, dur: 7.0}, {holo: ritsu, text: '芽衣の順位：圏外', color: '#ff5c7a', size: 58, keep: true, id: t}], memo: ふり返り}
+- {s: mei, t: でも、からあげに負けてたじゃん！, yomi: でも、からあげに、まけてたじゃん！, e: angry, mei: angry point look:ritsu, cam: close mei headroom, fx: [{holo: ritsu, text: '芽衣の順位：殿堂入り', color: '#ffd166', size: 58, keep: true, id: t}]}
+- {s: ritsu, t: からあげが好きなのは、小4の遠足で、芽衣が1個くれたからだし, sub: からあげは、小4の遠足で芽衣がくれたから, yomi: からあげが、すきなのは、しょうよんの、えんそくで、めいが、いっこ、くれたからだし, e: shy, ritsu: shy lookaway look:none, cam: close ritsu headroom, sfx: [kira@2.6], fx: [{caption: 答え①：からあげ＝芽衣がくれた味, color: '#e65100', keep: true, id: r, at: 2.6}], memo: 小さな答え1}
+- {s: mei, t: そんな理由！？, yomi: そんな、りゆう！？, red: true, e: surprise, mei: surprise flail look:ritsu, cam: close mei headroom, sfx: [boing_up]}
+- {s: mei, t: …じゃあ、部活は？, yomi: じゃあ、ぶかつは？, e: confused, mei: confused tilt look:ritsu, cam: close mei headroom}
+- {s: ritsu, t: 中1のとき、芽衣が『サッカーしてる律、かっこいい』って言ったから, sub: 芽衣が言った「かっこいい」, yomi: ちゅういちのとき、めいが、サッカーしてる、りつ、かっこいいって、いったから, e: shy, ritsu: shy idle look:mei, cam: close ritsu headroom, sfx: [kira@3.0], fx: [{caption: 答え②：部活＝芽衣の「かっこいい」, color: '#e65100', keep: true, id: r, at: 3.0}]}
+- {s: mei, t: …言ったっけ、そんなこと, yomi: いったっけ、そんなこと, e: shy, mei: shy lookaway look:none, cam: close mei headroom}
+- {s: ritsu, t: 言った。俺、それだけで5年続けてる, sub: 言った。それだけで5年続けてる, yomi: いった。おれ、それだけで、ごねん、つづけてる, e: smug, ritsu: smug arms look:mei, cam: close ritsu headroom}
+- {s: mei, t: ゲームは？, yomi: ゲームは？, e: normal, mei: normal idle look:ritsu, cam: close mei headroom}
+- {s: ritsu, t: 夜、芽衣と通話しながら、できるから, sub: 芽衣と、通話できるから, yomi: よる、めいと、つうわしながら、できるから, e: shy, ritsu: shy lookaway look:none, cam: close ritsu headroom, sfx: [kira@1.8], fx: [{caption: 答え③：ゲーム＝芽衣と通話できる, color: '#e65100', keep: true, id: r, at: 1.8}]}
+- {s: mei, t: じゃあ、私の『弱さ』が4位なのは！？, sub: じゃあ「弱さ」が4位なのは！？, yomi: じゃあ、わたしの、よわさが、よんいなのは！？, e: angry, mei: angry point look:ritsu, cam: close mei headroom}
+- {s: ritsu, t: 弱いのに、負けて笑ってる芽衣が、好きだから, sub: 笑ってる芽衣が、好きだから, yomi: よわいのに、まけて、わらってる、めいが、すきだから, hl: [好き], e: smile, ritsu: smile idle look:mei, cam: close ritsu headroom, bgm: kyun}
+- {s: mei, t: …今、好きって言った？, yomi: いま、すきって、いった？, red: true, e: surprise, mei: surprise idle look:ritsu, cam: zoom mei headroom, sfx: [heartbeat]}
+- {s: ritsu, t: …あ, yomi: あ, e: surprise, ritsu: surprise facepalm look:none, cam: zoom ritsu headroom, bgm: comedy, sfx: [bonk]}
+- {s: mei, t: …じゃあ、さっき表示が変わったのは？, sub: じゃあ、さっき表示が変わったのは？, yomi: じゃあ、さっき、ひょうじが、かわったのは？, e: confused, mei: confused tilt look:ritsu, cam: close mei headroom}
+- {s: ritsu, t: 一緒に帰れなくなるって聞いて、頭、真っ白になった, sub: 一緒に帰れないって聞いて、頭真っ白, yomi: いっしょに、かえれなくなるって、きいて、あたま、まっしろに、なった, e: sad, ritsu: sad lookdown look:none, cam: close ritsu headroom, sfx: [kira@2.8], fx: [{caption: 答え④：■■＝頭が真っ白, color: '#e65100', keep: true, id: r, at: 2.8}]}
+- {s: ritsu, t: だから、俺も同じ塾、行く, sub: だから俺も、同じ塾行く, yomi: だから、おれも、おなじじゅく、いく, e: smug, ritsu: smug point look:mei, cam: close ritsu headroom}
+- {s: mei, t: 決めるの、早っ！, yomi: きめるの、はやっ！, red: true, e: smile, mei: smile clap look:ritsu, cam: close mei headroom, sfx: [laugh]}
+- {s: mei, t: …ねえ。殿堂入りって、つまり…？, sub: …ねえ。殿堂入りって、つまり…？, yomi: ねえ。でんどういりって、つまり？, e: shy, mei: shy idle look:ritsu, cam: close mei headroom, bgm: kyun, fx: [{stop: caption}]}
+- {s: ritsu, t: …ずっと前から、芽衣が好きってこと, sub: …ずっと前から、芽衣が好き, yomi: ずっとまえから、めいが、すきって、こと, hl: [好き], e: shy, ritsu: shy holdhandL look:mei, mei: surprise holdhand look:ritsu, pos: {mei: [-0.24, 0.2], ritsu: [0.24, 0.2]}, cam: at 0 1.4 3.9 0 1.2 0.2, sfx: [kiss@1.2], fx: [{particles: hearts, at: 1.0, dur: 2.5}]}
+- {s: mei, t: …私も。律は、私の殿堂入り, yomi: わたしも。りつは、わたしの、でんどういり, e: shy, mei: shy holdhand look:ritsu, cam: close mei headroom, sfx: [kira@0.6], fx: [{stop: holo, who: ritsu}, {holo: mei, text: '律の順位：殿堂入り', color: '#ffd166', size: 54, keep: true, id: m, at: 0.6}]}
+- {s: ritsu, t: …からあげ、半分こする？, yomi: からあげ、はんぶんこ、する？, e: smile, ritsu: smile holdhandL look:mei, cam: close ritsu headroom}
+- {s: mei, t: …する, yomi: する, e: smile, mei: smile holdhand look:ritsu, cam: at 0 1.4 3.9 0 1.2 0.2, sfx: [kira@0.4], fx: [{particles: hearts, at: 0.3, dur: 2.5}]}
+- {d: 1.8, cam: at 0 1.4 3.9 0 1.2 0.2, mei: smile holdhand look:ritsu, ritsu: smile holdhandL look:mei, sfx: [chime@0.2], memo: 手をつないだまま、キュンで終わる}
+tail: 0.3
