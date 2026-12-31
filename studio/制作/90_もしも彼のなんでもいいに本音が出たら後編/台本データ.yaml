@@ -1,0 +1,38 @@
+id: '90'
+title: [もしも彼の「なんでもいい」に, 本音が出たら｜後編]
+genre: カップル × 大逆転（「真央じゃ——」の続きは「真央じゃなきゃ、やだ」。なんでもいい＝照れかくし、ラーメン＝初デートの店、スマホ＝「真央の好きなもの」メモ128個）× 笑い（「なんでもいい」禁止）→ 胸キュン（最後は真央の「なんでもいい」にも本音が出る）。シリーズ「なんでもいいの本音」第2話・完結
+mood: tense
+set: city
+length: [72, 86]
+yomi: {真央: まお, 拓真: たくま, 大盛り: おおもり, 煮卵: にたまご}
+hook: 「真央じゃ、だめ…？」の直後。0秒目に拓真「ちがう！真央じゃなきゃ、やだ」本音の表示が「真央じゃなきゃ、やだ」に
+chars:
+  mao: {name: 真央, sex: F, age: 22, h: 1.58, build: slim, hair: long, hc: '#4a2c1d', skin: '#f7dccb', top: {c: '#f3efe6', len: knee, open: true, in: '#8e5b4f'}, bottom: {t: skirt, c: '#3e3a4f'}, shoes: '#5d4037', socks: '#2b2b33', acc: ['scarf #c62835', 'earrings #f2d16b'], eyes: big, persona: 決めるのが好き。ツッコミが早い, rel: 拓真と付き合って1年の大学4年生, voice: {base: f, fm: 1.1, r: 1.12}, pos: [-0.45, 0.4]}
+  takuma: {name: 拓真, sex: M, age: 23, h: 1.77, build: normal, hair: mush, hc: '#2a1d15', skin: '#eccaae', top: {c: '#34495e', len: hip, open: true, in: '#d7ccc8'}, bottom: {t: pants, c: '#4e4a42'}, shoes: '#eeeeee', acc: [], eyes: tare, persona: のんびりで照れ屋。口ぐせは「なんでもいい」, rel: 真央の彼氏。社会人1年目, voice: {base: m, fm: 0.5, r: 1.05}, pos: [0.45, 0.4]}
+beats:
+- {s: takuma, t: ちがう！…真央じゃなきゃ、やだ, sub: ちがう！真央じゃなきゃ、やだ, yomi: ちがう！まおじゃなきゃ、やだ, red: true, pre: 0.1, e: shy, takuma: shy reach look:mao face:-20, mao: cry idle look:takuma face:20, cam: close takuma headroom, bgm: tense, sfx: [boing_up@0.9, kira@0.9], fx: [{holo: takuma, text: '本音：真央じゃ——', color: '#ff5c7a', size: 62, keep: true, id: h}, {holo: takuma, text: '本音：真央じゃなきゃ、やだ', color: '#ff8fb1', size: 60, keep: true, id: h, at: 0.9}, {caption: 前回：「なんでもいい」に本音が出る, at: 0}], memo: 前編ラスト「真央じゃ、だめ…？」の直後。0秒目でひっくり返す}
+- {s: mao, t: …じゃなきゃ、やだ？, yomi: じゃなきゃ、やだ？, red: true, e: surprise, mao: surprise idle look:takuma, cam: zoom mao headroom, sfx: [bonk]}
+- {s: mao, t: 彼の『なんでもいい』に、本音が出る。さっきは、途中で切れてた, sub: 「なんでもいい」の本音、途中で切れてた, yomi: かれの、なんでもいいに、ほんねがでる。さっきは、とちゅうで、きれてた, e: normal, mao: sad lookdown look:cam, cam: slow mao headroom, fx: [{tint: sepia, dur: 6.0}, {caption: 前回, dur: 6.0}, {holo: takuma, text: '本音：真央じゃ——', color: '#ff5c7a', size: 62, keep: true, id: h}], memo: ふり返り}
+- {s: mao, t: じゃあ、なんで『なんでもいい』なんて言うの！, sub: じゃあ、なんで「なんでもいい」なんて言うの！, yomi: じゃあ、なんで、なんでもいい、なんて、いうの！, e: angry, mao: angry point look:takuma, cam: close mao headroom, fx: [{holo: takuma, text: '本音：真央じゃなきゃ、やだ', color: '#ff8fb1', size: 60, keep: true, id: h}]}
+- {s: takuma, t: …照れると、それしか出てこないんだよ, sub: 照れると、それしか出てこないんだよ, yomi: てれると、それしか、でてこないんだよ, e: shy, takuma: shy lookaway look:none, cam: close takuma headroom, sfx: [kira@2.0], fx: [{caption: 答え①：なんでもいい＝照れかくし, color: '#e65100', keep: true, id: r, at: 2.0}], memo: 答え1}
+- {s: mao, t: 照れかくしで、私まで『なんでもいい』にしないで！, sub: 照れかくしで、私まで「なんでもいい」にしないで！, yomi: てれかくしで、わたしまで、なんでもいいに、しないで！, red: true, e: angry, mao: angry flail look:takuma, cam: zoom mao headroom, bgm: comedy, sfx: [bonk]}
+- {s: mao, t: …じゃあ、ラーメンは？, yomi: じゃあ、ラーメンは？, e: confused, mao: confused tilt look:takuma, cam: close mao headroom}
+- {s: takuma, t: あの店、初デートの店。真央、もう覚えてないと思って, sub: 初デートの店。もう覚えてないと思って, yomi: あのみせ、はつデートの、みせ。まお、もう、おぼえてないと、おもって, e: shy, takuma: shy idle look:mao, cam: close takuma headroom, sfx: [kira@1.8], fx: [{caption: 答え②：ラーメン＝初デートの店, color: '#e65100', keep: true, id: r, at: 1.8}]}
+- {s: mao, t: 覚えてるし！煮卵、半分くれたじゃん, sub: 覚えてるし！煮卵、半分くれたじゃん, yomi: おぼえてるし！にたまご、はんぶん、くれたじゃん, e: smile, mao: smile point look:takuma, cam: close mao headroom, bgm: kyun}
+- {s: mao, t: じゃあ、ずっとスマホで打ってたのは？, sub: ずっとスマホで打ってたのは？, yomi: じゃあ、ずっと、スマホで、うってたのは？, e: confused, mao: confused idle look:takuma, cam: close mao headroom}
+- {d: 2.6, cam: close takuma headroom, takuma: shy phoneshow prop:phone look:mao, sfx: [notify], fx: [{phone: {kind: screen, header: メモ, big: 真央の好きなもの, bigSize: 76, bigColor: '#d81b60', lines: ['ラーメンの煮卵', 'カラオケの3曲目', '赤いマフラー', '……ほか125個']}, dur: 2.6}, {caption: 答え③：スマホ＝真央の好きなものメモ, color: '#e65100', keep: true, id: r, at: 0.6}], memo: スマホ画面で見せる}
+- {s: mao, t: …ほか、125個！？, yomi: ほか、ひゃくにじゅうごこ！？, red: true, e: surprise, mao: surprise backstep look:takuma, cam: zoom mao headroom, bgm: comedy, sfx: [boing_up]}
+- {s: takuma, t: 真央が選んだもの、ぜんぶ覚えときたくて。…だから俺は、なんでもいいんだよ, sub: 真央が選んだもの、ぜんぶ覚えときたくて, yomi: まおが、えらんだもの、ぜんぶ、おぼえときたくて。だから、おれは、なんでもいいんだよ, e: smile, takuma: smile idle prop:none look:mao, cam: close takuma headroom, bgm: kyun}
+- {s: mao, t: …じゃあ、ちゃんと言って。『なんでもいい』禁止, sub: じゃあ、ちゃんと言って。「なんでもいい」禁止, yomi: じゃあ、ちゃんと、いって。なんでもいい、きんし, hl: [禁止], e: shy, mao: shy point look:takuma, cam: close mao headroom, fx: [{stop: caption}]}
+- {s: takuma, t: …な、なんで——, yomi: な、なんで, e: shy, takuma: shy facepalm look:none, cam: close takuma headroom, bgm: comedy}
+- {s: mao, t: 禁止！, yomi: きんし！, red: true, e: angry, mao: angry point look:takuma, cam: zoom mao headroom, sfx: [bonk]}
+- {d: 0.8, cam: slow takuma headroom, takuma: shy idle look:mao, bgm: kyun, sfx: [heartbeat], memo: ため}
+- {s: takuma, t: …真央がいい。4月からも、その先も、ずっと, sub: 真央がいい。4月からも、その先も、ずっと, yomi: まおが、いい。しがつからも、そのさきも、ずっと, hl: [真央がいい], e: smile, takuma: smile idle look:mao, cam: close takuma headroom, sfx: [kira@0.4], fx: [{holo: takuma, text: '本音：真央がいい', color: '#ff8fb1', size: 60, keep: true, id: h, at: 0.4}]}
+- {s: mao, t: …本音と、言ってること、同じだ, sub: 本音と、言ってること、同じだ, yomi: ほんねと、いってること、おなじだ, e: smilecry, mao: smilecry idle look:takuma, cam: close mao headroom}
+- {s: takuma, t: …で。真央は？俺で、いい？, sub: で、真央は？俺で、いい？, yomi: で。まおは？おれで、いい？, e: shy, takuma: shy idle look:mao, cam: close takuma headroom}
+- {s: mao, t: …な、なんでもいい, yomi: な、なんでもいい, e: shy, mao: shy lookaway look:none, cam: close mao headroom, sfx: [kira@0.6], fx: [{holo: mao, text: '本音：拓真がいい。ずっと', color: '#ff8fb1', size: 58, keep: true, id: m, at: 0.6}], memo: 真央にも本音が出る}
+- {s: takuma, t: 出てる出てる！真央の上にも出てる！, sub: 出てる！真央の上にも出てる！, yomi: でてる、でてる！まおの、うえにも、でてる！, red: true, e: smile, takuma: smile point look:mao, cam: close takuma headroom, bgm: comedy, sfx: [boing_up]}
+- {s: mao, t: 見ないで！, yomi: みないで！, e: shy, mao: shy facepalm look:none, cam: close mao headroom, sfx: [bonk]}
+- {s: takuma, t: …メモ、129個目。『真央の、なんでもいい』, sub: メモ129個目。「真央の、なんでもいい」, yomi: メモ、ひゃくにじゅうきゅうこめ。まおの、なんでもいい, e: smug, takuma: smug phone prop:phone look:none, cam: close takuma headroom, sfx: [click@0.3, click@0.5]}
+- {s: mao, t: …なんでもいい、じゃなくて。拓真がいい, sub: なんでもいい、じゃなくて。拓真がいい, yomi: なんでもいい、じゃなくて。たくまが、いい, hl: [拓真がいい], e: smile, mao: smile holdhand look:takuma, takuma: smile holdhand prop:none look:mao, pos: {mao: [-0.22, 0.4], takuma: [0.22, 0.4]}, cam: at 0 1.5 4.4 0 1.4 0.4, bgm: kyun, sfx: [chime], fx: [{particles: hearts, area: 2.2, hgt: 2.6, n: 12, keep: true}], memo: キュンのまま終える}
+tail: 1.0
