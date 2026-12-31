@@ -1,0 +1,34 @@
+id: '88'
+title: [もしもケンカを, 「なかったこと」にできたら｜後編]
+genre: カップル（同棲）× 感動（47回消したのは「瑞希が泣くのを見るのが嫌だった」から。プリン＝消したケンカの「ごめん」の数。消すのをやめて、はじめてちゃんとケンカして仲直りする）× ほっこり笑い。シリーズ「なかったことにしたケンカ」第2話・完結
+mood: tense
+set: apartment:variant=couple
+length: [72, 86]
+yomi: {瑞希: みずき, 航: わたる, 既読: きどく}
+hook: 「それって、私と、もう——」の直後。0秒目に航「ちがう！瑞希が泣くのを見るのが、嫌なんだよ」
+chars:
+  mizuki: {name: 瑞希, sex: F, age: 24, h: 1.6, build: slim, hair: bob, hc: '#3a2618', skin: '#f7dccb', top: {c: '#d98c9a', len: hip}, bottom: {t: longskirt, c: '#5d6d7e'}, shoes: '#ffffff', socks: '#ffffff', acc: ['ring #e0e0e0', 'earrings #f2d16b'], eyes: big, persona: 思ったことがすぐ顔に出る。さみしいと怒ってしまう, rel: 航と付き合って2年、同棲して半年の社会人, voice: {base: f, fm: 0.9, r: 1.1}, pos: [-0.45, 0.1]}
+  wataru: {name: 航, sex: M, age: 25, h: 1.77, build: normal, hair: center, hc: '#1c1510', skin: '#eccaae', top: {c: '#4f6d5a', len: hip, hood: true}, bottom: {t: pants, c: '#2f3640'}, shoes: '#eeeeee', acc: ['ring #e0e0e0'], eyes: tare, persona: やさしくて口下手。ケンカになると黙ってしまう, rel: 瑞希の彼氏。同棲中, voice: {base: m, fm: 0.4, r: 1.04}, pos: [0.45, 0.1]}
+beats:
+- {s: wataru, t: ちがう！瑞希が泣くのを見るのが、嫌なんだよ, yomi: ちがう！みずきが、なくのを、みるのが、いやなんだよ, red: true, pre: 0.1, e: sad, wataru: sad reach look:mizuki face:-25, mizuki: cry idle look:wataru face:25, cam: close wataru headroom, bgm: tense, sfx: [boing_up@0.2], fx: [{holo: wataru, text: 'なかったことにしたケンカ：47回', color: '#ff5c7a', size: 56, keep: true, id: q2}, {holo: mizuki, text: 'なかったことにしたケンカ：2回', color: '#7fd3ff', size: 50, keep: true, id: n}, {caption: 前回：ケンカを消せる世界, at: 0}], memo: 前編ラスト「それって、私と、もう——」の直後。0秒目でひっくり返す}
+- {s: mizuki, t: …泣くのが？, yomi: なくのが？, red: true, e: surprise, mizuki: surprise idle look:wataru, cam: zoom mizuki headroom, sfx: [bonk]}
+- {s: mizuki, t: 航は、私の知らないケンカを、47回も消してた, sub: 航は、私の知らないケンカを47回も消してた, yomi: わたるは、わたしの、しらない、ケンカを、よんじゅうななかいも、けしてた, e: sad, mizuki: sad lookdown look:cam, cam: slow mizuki headroom, fx: [{tint: sepia, dur: 7.5}, {caption: 前回, dur: 7.5}], memo: ふり返り}
+- {s: wataru, t: …瑞希、ケンカすると、いつも最後に泣くだろ。それ見るたびに、消してた, sub: 瑞希が泣くたびに、消してた, yomi: みずき、ケンカすると、いつも、さいごに、なくだろ。それ、みるたびに、けしてた, e: sad, wataru: sad lookdown look:none, cam: close wataru headroom, bgm: sad, sfx: [kira@3.4], fx: [{caption: 答え①：47回＝瑞希が泣いた回数, color: '#e65100', keep: true, id: r, at: 3.4}], memo: 答え1}
+- {s: mizuki, t: …じゃあ、あのプリンは？, sub: じゃあ、あのプリンは？, yomi: じゃあ、あのプリンは？, e: confused, mizuki: confused tilt look:wataru, cam: close mizuki headroom}
+- {s: wataru, t: 消しても、俺の中に『ごめん』だけ残るから。…毎回、買ってた, sub: 消しても「ごめん」だけ残るから、毎回買ってた, yomi: けしても、おれのなかに、ごめんだけ、のこるから。まいかい、かってた, e: shy, wataru: shy lookaway look:none, cam: close wataru headroom, sfx: [kira@3.2], fx: [{caption: 答え②：プリン＝消した「ごめん」の数, color: '#e65100', keep: true, id: r, at: 3.2}]}
+- {s: mizuki, t: だから冷蔵庫、ずっとプリンだらけだったの！？, sub: だから冷蔵庫、プリンだらけだったの！？, yomi: だから、れいぞうこ、ずっと、プリンだらけ、だったの！？, red: true, e: surprise, mizuki: surprise flail look:wataru, cam: zoom mizuki headroom, bgm: comedy, sfx: [boing_up]}
+- {s: wataru, t: …47個、食べてくれて、ありがとう, sub: 47個、食べてくれてありがとう, yomi: よんじゅうななこ、たべてくれて、ありがとう, e: smile, wataru: smile idle look:mizuki, cam: close wataru headroom, sfx: [bonk]}
+- {s: mizuki, t: 食べたけど！…でも、消したら、仲直りもできないじゃん, sub: 食べたけど！…でも、仲直りもできない, yomi: たべたけど！でも、けしたら、なかなおりも、できないじゃん, e: sad, mizuki: sad idle look:wataru, cam: close mizuki headroom, bgm: sad}
+- {s: wataru, t: …うん。だから最近、話すことも、なくなってた, sub: だから最近、話すこともなくなってた, yomi: うん。だから、さいきん、はなすことも、なくなってた, e: sad, wataru: sad lookdown look:none, cam: slow wataru headroom}
+- {d: 1.0, cam: close mizuki headroom, mizuki: sad idle look:wataru, wataru: sad idle look:mizuki, sfx: [beep@0.2, beep@0.4], fx: [{stop: caption}, {holo: mizuki, text: 'ケンカを、なかったことにする？', color: '#7fd3ff', size: 48, keep: true, id: n, at: 0.2}, {holo: wataru, text: 'ケンカを、なかったことにする？', color: '#7fd3ff', size: 48, keep: true, id: q2, at: 0.4}], memo: ふたりの上に、また問いかけ}
+- {s: mizuki, t: …しない。もう、なかったことにするの、やめよ, sub: しない。もう、なかったことにしない, yomi: しない。もう、なかったことに、するの、やめよ, red: true, e: normal, mizuki: normal idle look:wataru, cam: close mizuki headroom, bgm: warm, sfx: [crack@2.6], fx: [{stop: caption}, {stop: holo, at: 2.6}, {flash: {color: '#ffffff'}, at: 2.6}]}
+- {s: mizuki, t: 言うね。土曜の映画、楽しみにしてた。…さみしかった, sub: 土曜の映画、楽しみにしてた。さみしかった, yomi: いうね。どようの、えいが、たのしみに、してた。さみしかった, e: sad, mizuki: sad lookdown look:none, cam: close mizuki headroom}
+- {s: wataru, t: …ごめん。俺も言う。怒られると、嫌われたかもって、こわくなる, sub: ごめん。…怒られると、嫌われたかもって, yomi: ごめん。おれも、いう。おこられると、きらわれたかもって、こわくなる, e: fear, wataru: fear lookdown look:none, cam: slow wataru headroom}
+- {s: mizuki, t: 嫌いになるわけない。ずっと一緒にいたいから、ケンカするんだよ, sub: ずっと一緒にいたいから、ケンカするんだよ, yomi: きらいに、なるわけない。ずっと、いっしょに、いたいから、ケンカするんだよ, hl: [ずっと一緒], e: smilecry, mizuki: smilecry idle look:wataru, cam: close mizuki headroom, bgm: kyun}
+- {s: wataru, t: …瑞希, yomi: みずき, e: smilecry, wataru: smilecry hug look:mizuki, mizuki: smilecry hug look:wataru, pos: {mizuki: [-0.2, 0.1], wataru: [0.22, 0.1]}, cam: at 0 1.5 3.0 0 1.35 0.1, sfx: [kira@0.3], fx: [{particles: hearts, area: 2.2, hgt: 2.6, n: 12, at: 0.3, dur: 4.0}, {holo: mizuki, text: '仲直りしたケンカ：1回', color: '#ffd166', size: 54, keep: true, id: n, at: 0.6}]}
+- {s: wataru, t: 47回より、この1回のほうが、うれしい, sub: 47回より、この1回のほうがうれしい, yomi: よんじゅうななかいより、この、いっかいのほうが、うれしい, e: smile, wataru: smile hug look:mizuki, cam: close wataru headroom, sfx: [kira]}
+- {s: wataru, t: …あ。プリン、最後の1個だ, sub: あ。プリン、最後の1個だ, yomi: あ。プリン、さいごの、いっこだ, e: normal, wataru: normal offer prop:cup look:mizuki, cam: close wataru headroom, bgm: comedy}
+- {s: mizuki, t: それ、私の！, yomi: それ、わたしの！, red: true, e: angry, mizuki: angry point look:wataru, cam: close mizuki headroom, sfx: [beep@0.6], fx: [{holo: mizuki, text: 'ケンカを、なかったことにする？', color: '#7fd3ff', size: 48, keep: true, id: n, at: 0.6}]}
+- {s: wataru, t: じゃあ、半分こ。…これは、消さないでね, sub: じゃあ半分こ。…これは、消さないでね, yomi: じゃあ、はんぶんこ。これは、けさないでね, e: smile, wataru: smile offer look:mizuki, cam: close wataru headroom}
+- {s: mizuki, t: 消さない。このケンカは、ぜったい, sub: 消さない。このケンカは、ぜったい, yomi: けさない。この、ケンカは、ぜったい, e: smile, mizuki: smile idle look:cam, cam: slow mizuki headroom, bgm: kyun, sfx: [crack@0.4, kira@0.6], fx: [{holo: mizuki, text: '仲直りしたケンカ：2回', color: '#ffd166', size: 54, keep: true, id: n, at: 0.6}, {particles: hearts, area: 2.2, hgt: 2.6, n: 12, at: 0.6, keep: true}], memo: キュンのまま終える}
+tail: 1.2

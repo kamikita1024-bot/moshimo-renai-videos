@@ -1,0 +1,39 @@
+id: '87'
+title: [もしもケンカを, 「なかったこと」にできたら｜前編]
+genre: カップル（同棲）× AI・非現実 × 切ない（ケンカを「なかったこと」にできる世界。消すたびに彼はやさしくなるのに、会話も減っていく。彼の頭の上には「消したケンカ：47回」。最後は「瑞希とケンカするの、もう、嫌なんだよ」。シリーズ「なかったことにしたケンカ」第1話・つづく）
+mood: tense
+set: apartment:variant=couple
+length: [72, 86]
+yomi: {瑞希: みずき, 航: わたる, 既読: きどく}
+hook: 0秒目、ケンカの途中。瑞希の頭の上に「ケンカを、なかったことにする？」
+chars:
+  mizuki: {name: 瑞希, sex: F, age: 24, h: 1.6, build: slim, hair: bob, hc: '#3a2618', skin: '#f7dccb', top: {c: '#d98c9a', len: hip}, bottom: {t: longskirt, c: '#5d6d7e'}, shoes: '#ffffff', socks: '#ffffff', acc: ['ring #e0e0e0', 'earrings #f2d16b'], eyes: big, persona: 思ったことがすぐ顔に出る。さみしいと怒ってしまう, rel: 航と付き合って2年、同棲して半年の社会人, voice: {base: f, fm: 0.9, r: 1.1}, pos: [-0.45, 0.1]}
+  wataru: {name: 航, sex: M, age: 25, h: 1.77, build: normal, hair: center, hc: '#1c1510', skin: '#eccaae', top: {c: '#4f6d5a', len: hip, hood: true}, bottom: {t: pants, c: '#2f3640'}, shoes: '#eeeeee', acc: ['ring #e0e0e0'], eyes: tare, persona: やさしくて口下手。ケンカになると黙ってしまう, rel: 瑞希の彼氏。同棲中, voice: {base: m, fm: 0.4, r: 1.04}, pos: [0.45, 0.1]}
+beats:
+- {s: mizuki, t: …このケンカ、なかったことに、できるの？, sub: このケンカ、なかったことにできるの？, yomi: このケンカ、なかったことに、できるの？, red: true, pre: 0.1, e: surprise, mizuki: surprise backstep prop:phone look:cam face:25, wataru: angry arms look:mizuki face:-25, cam: close mizuki headroom, bgm: tense, sfx: [beep@0.05, boing_up@0.1], fx: [{holo: mizuki, text: 'ケンカを、なかったことにする？', color: '#7fd3ff', size: 48, keep: true, id: q, at: 0.05}, {caption: ケンカすると「なかったこと」にできる世界, at: 2.2}], memo: 0秒目。ケンカの途中に、頭の上の問いかけ}
+- {s: wataru, t: だから、既読つけたまま寝たのは、悪かったって, sub: 既読つけたまま寝たのは、悪かったって, yomi: だから、きどく、つけたまま、ねたのは、わるかったって, e: angry, wataru: angry talk look:mizuki, cam: close wataru headroom, fx: [{caption: ケンカすると「なかったこと」にできる世界}]}
+- {s: mizuki, t: 悪いと思ってないでしょ！…もういい。なかったことにする！, sub: 悪いと思ってないでしょ！…もういい！, yomi: わるいと、おもってないでしょ！もういい。なかったことにする！, e: angry, mizuki: angry point look:wataru, cam: close mizuki headroom, sfx: [click@2.4, magic@2.5], fx: [{flash: {color: '#ffffff'}, at: 2.5}, {glitch: {i: 0.8}, at: 2.5, dur: 0.6}, {stop: holo, at: 2.5}], memo: 1回目}
+- {d: 1.0, cam: close mizuki headroom, mizuki: normal idle prop:none look:wataru, wataru: smile idle prop:cup look:mizuki, bgm: comedy, sfx: [whoosh@0.05, door@0.4], fx: [{tint: bright, dur: 1.0}, {holo: mizuki, text: 'なかったことにしたケンカ：1回', color: '#7fd3ff', size: 50, keep: true, id: n, at: 0.3}], memo: 巻きもどったあと}
+- {s: wataru, t: ただいま。昨日、返事できなくてごめんね。…はい、プリン, sub: 昨日、返事できなくてごめんね。はい、プリン, yomi: ただいま。きのう、へんじ、できなくて、ごめんね。はい、プリン, e: smile, wataru: smile offer look:mizuki, cam: close wataru headroom}
+- {s: mizuki, t: …ケンカ、ほんとに消えてる。しかも、プリンついてる, sub: ケンカ、ほんとに消えてる…しかもプリン, yomi: ケンカ、ほんとに、きえてる。しかも、プリン、ついてる, e: surprise, mizuki: surprise idle look:cam, cam: close mizuki headroom, sfx: [kira]}
+- {s: wataru, t: あ、そうだ。土曜、会社の飲み会になった, sub: あ、土曜、会社の飲み会になった, yomi: あ、そうだ。どよう、かいしゃの、のみかいに、なった, e: normal, wataru: normal phone prop:phone look:none, cam: close wataru headroom, sfx: [notify]}
+- {s: mizuki, t: え、土曜は映画って約束——, sub: え、土曜は映画って約束——, yomi: え、どようは、えいがって、やくそく, e: surprise, mizuki: surprise idle look:wataru, cam: close mizuki headroom}
+- {s: wataru, t: 映画は、また今度でいいじゃん, sub: 映画は、また今度でいいじゃん, yomi: えいがは、またこんどで、いいじゃん, e: normal, wataru: normal shrug look:mizuki, cam: close wataru headroom}
+- {s: mizuki, t: いっつも『また今度』！…はい、なかったこと！, sub: いっつも「また今度」！…なかったこと！, yomi: いっつも、またこんど！はい、なかったこと！, red: true, e: angry, mizuki: angry point look:wataru, cam: zoom mizuki headroom, sfx: [click@2.0, magic@2.1], fx: [{flash: {color: '#ffffff'}, at: 2.1}, {glitch: {i: 0.8}, at: 2.1, dur: 0.6}, {holo: mizuki, text: 'なかったことにしたケンカ：2回', color: '#7fd3ff', size: 50, keep: true, id: n, at: 2.3}], memo: 2回目}
+- {s: wataru, t: 土曜の映画、楽しみだね, yomi: どようの、えいが、たのしみだね, e: smile, wataru: smile idle prop:cup look:mizuki, cam: close wataru headroom, bgm: comedy, fx: [{tint: bright, dur: 1.2}]}
+- {s: mizuki, t: ケンカしない彼氏、完成。…私、天才かも, sub: ケンカしない彼氏、完成。私、天才かも, yomi: ケンカしない、かれし、かんせい。わたし、てんさいかも, e: smug, mizuki: smug arms look:cam, cam: close mizuki headroom, sfx: [sparkle]}
+- {d: 1.0, cam: close mizuki headroom, mizuki: smile idle look:wataru, wataru: normal phone prop:phone look:none, bgm: stop, sfx: [tick, tick@0.5], memo: 静かな間。会話がない}
+- {s: wataru, t: …あのさ。最近、俺たち、あんまり話さなくなったよね, sub: 最近、あんまり話さなくなったよね, yomi: あのさ。さいきん、おれたち、あんまり、はなさなく、なったよね, e: sad, wataru: sad lookdown prop:none look:none, cam: slow wataru headroom, bgm: sad}
+- {s: mizuki, t: え…？ケンカ、してないのに？, sub: え…？ケンカしてないのに？, yomi: え？ケンカ、してないのに？, e: confused, mizuki: confused tilt look:wataru, cam: close mizuki headroom}
+- {s: mizuki, t: …そっか。ケンカを消したら、そのあとの仲直りも、消えちゃうんだ, sub: ケンカを消すと、仲直りも消える…, yomi: そっか。ケンカを、けしたら、そのあとの、なかなおりも、きえちゃうんだ, hl: [仲直り], e: sad, mizuki: sad lookdown look:cam, cam: slow mizuki headroom}
+- {s: mizuki, t: 航。言いたいことあるなら、ちゃんと言ってよ, sub: 言いたいことあるなら、言ってよ, yomi: わたる。いいたいこと、あるなら、ちゃんと、いってよ, e: angry, mizuki: angry point look:wataru, cam: close mizuki headroom, bgm: tense}
+- {s: wataru, t: 言ったら、またケンカになるだろ, sub: 言ったら、またケンカになるだろ, yomi: いったら、また、ケンカに、なるだろ, e: angry, wataru: angry arms look:mizuki, cam: close wataru headroom, sfx: [beep@1.4], fx: [{holo: wataru, text: 'ケンカを、なかったことにする？', color: '#7fd3ff', size: 48, keep: true, id: q2, at: 1.4}], memo: 航の頭の上にも出る}
+- {s: mizuki, t: 航の上にも…！？, yomi: わたるの、うえにも！？, e: surprise, mizuki: surprise backstep look:wataru, cam: close mizuki headroom, sfx: [heartbeat]}
+- {d: 1.2, cam: zoom wataru headroom, wataru: sad lookdown look:none, sfx: [glitch@0.2, stinger@0.4], fx: [{glitch: {i: 0.6}, at: 0.2, dur: 0.4}, {holo: wataru, text: 'なかったことにしたケンカ：47回', color: '#ff5c7a', size: 56, keep: true, id: q2, at: 0.4}], memo: 新しい事実}
+- {s: mizuki, t: …47回！？私、2回しか消してないのに, sub: 47回！？私、2回しか消してないのに, yomi: よんじゅうななかい！？わたし、にかいしか、けしてないのに, red: true, e: fear, mizuki: fear idle look:wataru, cam: zoom mizuki headroom shake}
+- {s: mizuki, t: なんで…そんなに、消したの？, sub: なんで…そんなに消したの？, yomi: なんで。そんなに、けしたの？, e: cry, mizuki: cry idle look:wataru, cam: close mizuki headroom, bgm: tense, sfx: [heartbeat]}
+- {d: 0.8, cam: slow wataru headroom, wataru: sad lookaway look:none, sfx: [heartbeat], memo: ため}
+- {s: wataru, t: …瑞希とケンカするの、もう、嫌なんだよ, sub: …瑞希とケンカするの、もう嫌なんだよ, yomi: みずきと、ケンカするの、もう、いやなんだよ, red: true, e: sad, wataru: sad idle look:mizuki, cam: close wataru headroom, bgm: stop, sfx: [drop@2.2]}
+- {s: mizuki, t: …それって、私と、もう——, sub: それって、私と、もう——, yomi: それって、わたしと、もう, e: cry, mizuki: cry wipe look:wataru, cam: close mizuki headroom, bgm: tense, sfx: [beep, beep@0.3]}
+- {d: 1.4, cam: close mizuki headroom shake, mizuki: cry idle look:wataru, sfx: [stinger@0.1], fx: [{stop: holo}, {stop: caption}, {card: つづく, color: '#1565c0', y: 1300, at: 0.1, dur: 1.3}], memo: 瑞希の泣き顔で切る}
+tail: 0.1
