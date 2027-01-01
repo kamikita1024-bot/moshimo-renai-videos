@@ -1,0 +1,37 @@
+id: '94'
+title: [もしも彼女を撮った写真に, 点数が出たら｜後編]
+genre: カップル × 恋愛コメディ × 大逆転（「もう撮らなくていい」＝どの写真にも航がいないから。0点＝航を見て笑った顔なのに航がいない、28点＝はしっこに航の影、45点＝ふたりの影が並んでた。ふたりのアルバムは半年で0枚）→ 胸キュン（はじめてのふたりの写真で60→99→100点）。シリーズ「写真の点数」第2話・完結
+mood: tense
+set: park
+length: [72, 86]
+yomi: {航: わたる, 連写: れんしゃ, 待ち受け: まちうけ}
+hook: 「もう、いらない…？」の直後。0秒目にあかり「ちがう！どの写真にも、航がいないんだもん」で表示が「ほしい写真：航とふたりの」に
+chars:
+  akari: {name: あかり, sex: F, age: 20, h: 1.57, build: petite, hair: bob, hc: '#5d3a24', skin: '#f6d6c2', top: {c: '#fffaf0', len: knee, open: true, in: '#a5d6a7'}, bottom: {t: longskirt, c: '#8d6e63'}, shoes: '#5d4037', acc: ['scarf #f48fb1'], eyes: big, persona: おっとりしていて、本音をすぐに言わない, rel: 航と付き合って半年の大学2年生, voice: {base: f, fm: 1.2, r: 1.1}, pos: [-0.45, 0.4]}
+  wataru: {name: 航, sex: M, age: 20, h: 1.76, build: slim, hair: center, hc: '#2b1d14', skin: '#eccaae', top: {c: '#8d6e63', len: hip, open: true, in: '#f5f5f5'}, bottom: {t: pants, c: '#37474f'}, shoes: '#eeeeee', acc: [], eyes: tare, persona: 一生けんめいで空回り。自分が写真に写るのは苦手, rel: あかりの彼氏。同じ大学の2年生, voice: {base: m, fm: 0.6, r: 1.05}, pos: [0.45, 0.4]}
+beats:
+- {s: akari, t: ちがう！…だって、どの写真にも、航がいないんだもん, sub: ちがう！どの写真にも、航がいないんだもん, yomi: ちがう！だって、どの、しゃしんにも、わたるが、いないんだもん, red: true, pre: 0.1, e: shy, akari: shy reach look:wataru face:20, wataru: cry idle prop:phone look:akari face:-20, cam: close akari headroom, bgm: tense, sfx: [boing_up@2.0, kira@2.0], fx: [{holo: akari, text: '写真の点数：もう、いらない', color: '#ff5c7a', size: 56, keep: true, id: h}, {holo: akari, text: 'ほしい写真：航とふたりの', color: '#ff8fb1', size: 58, keep: true, id: h, at: 2.0}, {caption: 前回：彼女を撮った写真に、点数が出る, at: 0}], memo: 前編ラスト「もう、いらない…？」の直後。0秒目でひっくり返す}
+- {s: wataru, t: …俺！？, yomi: おれ！？, red: true, e: surprise, wataru: surprise backstep look:akari, cam: zoom wataru headroom, sfx: [bonk]}
+- {s: wataru, t: 彼女を撮った写真に、点数が出る。下から28点、連写31点、夕日で45点, sub: 下から28点、連写31点、夕日で45点, yomi: かのじょを、とった、しゃしんに、てんすうが、でる。したから、にじゅうはってん、れんしゃ、さんじゅういってん、ゆうひで、よんじゅうごてん, e: normal, wataru: sad lookdown look:cam, cam: slow wataru headroom, fx: [{tint: sepia, dur: 6.5}, {caption: 前回, dur: 6.5}, {holo: akari, text: '写真の点数：45点', color: '#ffd166', size: 60, keep: true, id: h}], memo: ふり返り（約7秒）}
+- {s: akari, t: 0点のやつ。私、航のこと見て、笑ってたとこでしょ, sub: 0点のやつ、航を見て笑ってたとこでしょ, yomi: れいてんの、やつ。わたし、わたるのこと、みて、わらってた、とこでしょ, e: smile, akari: smile idle look:wataru, cam: close akari headroom, fx: [{holo: akari, text: '写真の点数：0点', color: '#ff5c7a', size: 60, keep: true, id: h}]}
+- {s: akari, t: 航が写ってないと、意味ないじゃん, yomi: わたるが、うつってないと、いみ、ないじゃん, e: shy, akari: shy lookaway look:none, cam: close akari headroom, bgm: kyun, sfx: [kira@0.6], fx: [{caption: 答え①：0点＝航が写ってない, color: '#e65100', keep: true, id: r, at: 0.6}]}
+- {s: wataru, t: じゃ、じゃあ28点は！？, yomi: じゃ、じゃあ、にじゅうはってんは！？, e: confused, wataru: confused flail look:akari, cam: close wataru headroom, bgm: comedy}
+- {s: akari, t: はしっこに、航の影が、ちょっと写ってた, sub: はしっこに、航の影が写ってた, yomi: はしっこに、わたるの、かげが、ちょっと、うつってた, e: smile, akari: smile point look:wataru, cam: close akari headroom, sfx: [kira@0.5], fx: [{holo: akari, text: '写真の点数：28点', color: '#ffd166', size: 60, keep: true, id: h}, {caption: 答え②：28点＝はしっこに航の影, color: '#e65100', keep: true, id: r, at: 0.5}]}
+- {s: wataru, t: 影だけで、16点も上がったの！？, sub: 影だけで16点も上がったの！？, yomi: かげだけで、じゅうろくてんも、あがったの！？, red: true, e: surprise, wataru: surprise backstep look:akari, cam: zoom wataru headroom, sfx: [boing_up]}
+- {s: wataru, t: …じゃあ、45点は？, yomi: じゃあ、よんじゅうごてんは？, e: confused, wataru: confused tilt look:akari, cam: close wataru headroom}
+- {s: akari, t: 夕日で、ふたりの影が、ならんでたから, sub: 夕日で、ふたりの影がならんでたから, yomi: ゆうひで、ふたりの、かげが、ならんでたから, e: shy, akari: shy idle look:wataru, cam: close akari headroom, bgm: kyun, sfx: [kira@0.5], fx: [{holo: akari, text: '写真の点数：45点', color: '#ffd166', size: 60, keep: true, id: h}, {caption: 答え③：45点＝ふたりの影がならんでた, color: '#e65100', keep: true, id: r, at: 0.5}]}
+- {d: 2.6, cam: close akari headroom, akari: shy phoneshow prop:phone look:wataru, sfx: [pop@0.3], fx: [{phone: {kind: photos, header: アルバム（200枚）, items: [{date: 7/20, label: 航, people: 1, c1: '#4fc3f7', c2: '#0288d1'}, {date: 9/14, label: 航, people: 1, c1: '#ffb74d', c2: '#e65100'}, {date: 11/3, label: 航, people: 1, c1: '#ff8a65', c2: '#f48fb1'}, {date: 12/24, label: 航, people: 1, c1: '#1a237e', c2: '#880e4f'}]}, dur: 2.6}], memo: あかりのアルバムも航ひとりの写真だけ}
+- {s: akari, t: 私のアルバムも、航ばっか。…ふたりの写真は、0枚, sub: 私のアルバムも航ばっか。ふたりの写真は0枚, yomi: わたしの、アルバムも、わたるばっか。ふたりの、しゃしんは、ぜろまい, e: sad, akari: sad lookdown prop:none look:none, cam: close akari headroom, sfx: [kira@2.6], fx: [{holo: akari, text: 'ふたりの写真：0枚', color: '#90caf9', size: 60, keep: true, id: h, at: 2.6}, {caption: 答え④：ふたりの写真＝半年で0枚, color: '#e65100', keep: true, id: r, at: 2.6}]}
+- {s: wataru, t: …俺、写真うつり悪いから。入ったら、点数下がると思って, sub: 俺、写真うつり悪いから。点数下がると思って, yomi: おれ、しゃしん、うつり、わるいから。はいったら、てんすう、さがると、おもって, e: shy, wataru: shy lookaway prop:none look:none, cam: close wataru headroom}
+- {s: akari, t: 下がんないよ。…撮ろ、ふたりで, sub: 下がんないよ。…撮ろ、ふたりで, yomi: さがんないよ。とろ、ふたりで, hl: [ふたりで], e: smile, akari: smile idle look:wataru, cam: close akari headroom, fx: [{stop: caption}]}
+- {d: 1.8, wataru: shy phone prop:phone look:cam, akari: smile idle look:cam, pos: {akari: [-0.2, 0.4], wataru: [0.2, 0.4]}, cam: at 0 1.5 4.0 0 1.35 0.4, sfx: [shutter@1.2, beep@1.4], fx: [{stop: holo}, {holo: akari, count: [0, 60], prefix: 'ふたりの写真：', suffix: '点', cdur: 0.6, at: 1.4, color: '#ffd166', size: 58, keep: true, id: h}], memo: はじめてのふたりの写真}
+- {s: akari, t: …60点。航、顔かたい, sub: 60点。航、顔かたい, yomi: ろくじってん。わたる、かお、かたい, e: smile, akari: smile tilt look:wataru, cam: at 0 1.5 4.0 0 1.35 0.4}
+- {s: wataru, t: き、緊張すんだよ！, yomi: き、きんちょう、すんだよ！, e: shy, wataru: shy flail look:akari, cam: close wataru headroom, bgm: comedy, sfx: [boing_up]}
+- {s: akari, t: じゃあ、これで, yomi: じゃあ、これで, e: shy, akari: shy touch look:wataru, cam: at 0 1.5 4.0 0 1.35 0.4, bgm: kyun, sfx: [heartbeat@0.6, shutter@1.0, beep@1.2], fx: [{holo: akari, count: [60, 99], prefix: 'ふたりの写真：', suffix: '点', cdur: 0.8, at: 1.2, color: '#ff8fb1', size: 58, keep: true, id: h}], memo: あかりが航の腕にくっつく}
+- {s: wataru, t: 99点！？あと1点は！？, yomi: きゅうじゅうきゅうてん！？あと、いってんは！？, red: true, e: surprise, wataru: surprise idle look:akari, cam: close wataru headroom, sfx: [boing_up]}
+- {s: akari, t: …航が、笑ってない, yomi: わたるが、わらってない, e: smile, akari: smile idle look:wataru, cam: close akari headroom}
+- {s: wataru, t: …ははっ、なにそれ, yomi: ははっ、なにそれ, e: smile, wataru: smile phone prop:phone look:cam, akari: smile idle look:cam, cam: at 0 1.5 4.0 0 1.35 0.4, sfx: [laugh@0.1, shutter@1.1, beep@1.3, chime@1.4], fx: [{holo: akari, count: [99, 100], prefix: 'ふたりの写真：', suffix: '点', cdur: 0.3, at: 1.3, color: '#ff4d88', size: 62, keep: true, id: h}, {particles: sparkle, area: 2.0, hgt: 2.4, n: 10, dur: 2.0, at: 1.3}]}
+- {s: akari, t: …ふたりの写真、1枚目, sub: ふたりの写真、1枚目, yomi: ふたりの、しゃしん、いちまいめ, e: smilecry, akari: smilecry idle look:wataru, cam: close akari headroom}
+- {s: wataru, t: …これ、待ち受けにしていい？, sub: これ、待ち受けにしていい？, yomi: これ、まちうけに、して、いい？, e: shy, wataru: shy idle prop:none look:akari, cam: close wataru headroom}
+- {s: akari, t: だめ。…2枚目、撮ってから, sub: だめ。…2枚目、撮ってから, yomi: だめ。にまいめ、とってから, hl: [2枚目], e: smile, akari: smile holdhand look:wataru, wataru: smile holdhand look:akari, cam: at 0 1.5 4.4 0 1.4 0.4, sfx: [chime], fx: [{particles: hearts, area: 2.2, hgt: 2.6, n: 12, keep: true}], memo: キュンのまま終える}
+tail: 1.0

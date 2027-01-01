@@ -1,0 +1,41 @@
+id: '93'
+title: [もしも彼女を撮った写真に, 点数が出たら｜前編]
+genre: カップル × 恋愛コメディ × 非現実 → 切ない（男子目線。彼女の「写真撮って」で撮った写真に点数が出る。作戦1・2・3＝下から28点・連写31点・夕日バック45点。彼のアルバムはあかりだけ328枚。最後に自然な笑顔を撮ったら0点、あかりの「もう、撮らなくていいよ」。シリーズ「写真の点数」第1話・つづく）
+mood: comedy
+set: park
+length: [72, 86]
+yomi: {航: わたる, 連写: れんしゃ, 逆光: ぎゃっこう}
+hook: 0秒目、夕方の公園。シャッター音と同時に彼女の頭の上に「写真の点数：12点」。彼が赤い字幕で「今の写真、12点！？」
+chars:
+  akari: {name: あかり, sex: F, age: 20, h: 1.57, build: petite, hair: bob, hc: '#5d3a24', skin: '#f6d6c2', top: {c: '#fffaf0', len: knee, open: true, in: '#a5d6a7'}, bottom: {t: longskirt, c: '#8d6e63'}, shoes: '#5d4037', acc: ['scarf #f48fb1'], eyes: big, persona: おっとりしていて、本音をすぐに言わない, rel: 航と付き合って半年の大学2年生, voice: {base: f, fm: 1.2, r: 1.1}, pos: [-0.45, 0.4]}
+  wataru: {name: 航, sex: M, age: 20, h: 1.76, build: slim, hair: center, hc: '#2b1d14', skin: '#eccaae', top: {c: '#8d6e63', len: hip, open: true, in: '#f5f5f5'}, bottom: {t: pants, c: '#37474f'}, shoes: '#eeeeee', acc: [], eyes: tare, persona: 一生けんめいで空回り。自分が写真に写るのは苦手, rel: あかりの彼氏。同じ大学の2年生, voice: {base: m, fm: 0.6, r: 1.05}, pos: [0.45, 0.4]}
+beats:
+- {s: wataru, t: …12点！？今の写真、12点！？, sub: 12点！？今の写真、12点！？, yomi: じゅうにてん！？いまの、しゃしん、じゅうにてん！？, red: true, pre: 0.1, e: surprise, wataru: surprise backstep prop:phone look:akari face:-20, akari: smile idle look:wataru face:20, cam: at 0 1.5 4.4 0 1.4 0.4, bgm: comedy, sfx: [shutter@0.0, buzz@0.2], fx: [{holo: akari, text: '写真の点数：12点', color: '#ffd166', size: 60, keep: true, id: h, at: 0.05}, {caption: 彼女を撮った写真に、点数が出る, at: 2.4}], memo: 0秒目。シャッター音と点数の表示と赤い字幕}
+- {s: wataru, t: 付き合って半年。あかりの『写真撮って』が、いちばんこわい, sub: あかりの「写真撮って」が、いちばんこわい, yomi: つきあって、はんとし。あかりの、しゃしん、とってが、いちばん、こわい, e: fear, wataru: fear talk look:cam, cam: close wataru headroom}
+- {s: akari, t: 見せて。…うん、ありがと, yomi: みせて。うん、ありがと, e: smile, akari: smile idle look:wataru, cam: close akari headroom, sfx: [buzz@1.2]}
+- {s: wataru, t: 作戦1。下から撮って、足長く！, sub: 作戦1。下から撮って、足長く！, yomi: さくせん、いち。したから、とって、あし、ながく！, e: smug, wataru: smug kneel prop:phone look:akari, cam: close wataru headroom, fx: [{caption: 作戦①：下から撮る, color: '#e65100', keep: true, id: s}]}
+- {d: 1.6, cam: close akari headroom, akari: smile idle look:wataru, sfx: [shutter@0.2, beep@0.6], fx: [{holo: akari, count: [12, 28], prefix: '写真の点数：', suffix: '点', cdur: 0.8, at: 0.6, color: '#ffd166', size: 60, keep: true, id: h}], memo: 12→28点}
+- {s: akari, t: …足は、長いね, yomi: あしは、ながいね, e: smile, akari: smile tilt look:wataru, cam: close akari headroom}
+- {s: wataru, t: 足『は』！？, sub: 足「は」！？, yomi: あし、は！？, red: true, e: surprise, wataru: surprise flail prop:phone look:akari, cam: zoom wataru headroom, sfx: [boing_up]}
+- {s: wataru, t: 作戦2。連写。100枚撮れば、1枚は当たる！, sub: 100枚撮れば、1枚は当たる！, yomi: さくせん、に。れんしゃ。ひゃくまい、とれば、いちまいは、あたる！, e: smug, wataru: smug phone prop:phone look:akari, cam: close wataru headroom, sfx: [shutter@2.6, shutter@2.8, shutter@3.0, shutter@3.2, shutter@3.4], fx: [{caption: 作戦②：連写, color: '#e65100', keep: true, id: s}]}
+- {s: akari, t: …ぜんぶ、同じ顔だね, yomi: ぜんぶ、おなじ、かおだね, e: normal, akari: normal idle look:wataru, cam: close akari headroom, sfx: [beep@0.3], fx: [{holo: akari, count: [28, 31], prefix: '写真の点数：', suffix: '点', cdur: 0.6, at: 0.3, color: '#ffd166', size: 60, keep: true, id: h}]}
+- {s: wataru, t: 31点。…100枚撮って、3点, sub: 31点。…100枚撮って、3点, yomi: さんじゅういってん。ひゃくまい、とって、さんてん, e: cry, wataru: cry lookdown look:cam, cam: close wataru headroom, sfx: [drop]}
+- {s: wataru, t: 作戦3。調べた。夕日をバックに、ちょい逆光！, sub: 作戦3。夕日をバックに、ちょい逆光！, yomi: さくせん、さん。しらべた。ゆうひを、バックに、ちょい、ぎゃっこう！, e: smug, wataru: smug point prop:phone look:akari, cam: close wataru headroom, fx: [{caption: 作戦③：夕日バック, color: '#e65100', keep: true, id: s}]}
+- {d: 1.6, cam: close akari headroom, akari: smile idle look:wataru, sfx: [shutter@0.2, beep@0.6], fx: [{holo: akari, count: [31, 45], prefix: '写真の点数：', suffix: '点', cdur: 0.8, at: 0.6, color: '#ffd166', size: 60, keep: true, id: h}], memo: 31→45点}
+- {s: akari, t: わあ、きれい。…夕日が, yomi: わあ、きれい。ゆうひが, e: smile, akari: smile tilt look:wataru, cam: close akari headroom}
+- {s: wataru, t: 夕日が！？, yomi: ゆうひが！？, red: true, e: surprise, wataru: surprise flail look:akari, cam: zoom wataru headroom, sfx: [boing_up]}
+- {s: wataru, t: 45点。…何が、足りないんだよ, sub: 45点。…何が、足りないんだよ, yomi: よんじゅうごてん。なにが、たりないんだよ, e: sad, wataru: sad arms look:cam, cam: close wataru headroom, fx: [{stop: caption}]}
+- {s: akari, t: ねえ、航のアルバム、見てもいい？, sub: ねえ、航のアルバム、見てもいい？, yomi: ねえ、わたるの、アルバム、みても、いい？, e: normal, akari: normal reach look:wataru, cam: close akari headroom}
+- {d: 2.6, cam: close wataru headroom, wataru: smug phoneshow prop:phone look:akari, sfx: [pop@0.3], fx: [{phone: {kind: photos, header: アルバム（328枚）, items: [{date: 7/20, label: あかり, people: 1, c1: '#4fc3f7', c2: '#0288d1'}, {date: 9/14, label: あかり, people: 1, c1: '#ffb74d', c2: '#e65100'}, {date: 11/3, label: あかり, people: 1, c1: '#ff8a65', c2: '#f48fb1'}, {date: 12/24, label: あかり, people: 1, c1: '#1a237e', c2: '#880e4f'}]}, dur: 2.6}], memo: 伏線（航のアルバムは、あかりひとりの写真だけ）}
+- {s: akari, t: …328枚。ぜんぶ、私ひとりだね, sub: 328枚。ぜんぶ、私ひとりだね, yomi: さんびゃく、にじゅう八まい。ぜんぶ、わたし、ひとりだね, e: sad, akari: sad lookdown look:none, cam: close akari headroom, bgm: sad}
+- {s: wataru, t: そりゃ、あかりを撮ってるからね, yomi: そりゃ、あかりを、とってるからね, e: smile, wataru: smile idle prop:none look:akari, cam: close wataru headroom}
+- {s: wataru, t: …なんか、へんな空気。最後のチャンス。自然な笑顔を撮る！, sub: へんな空気。最後は、自然な笑顔！, yomi: なんか、へんな、くうき。さいごの、チャンス。しぜんな、えがおを、とる！, e: fear, wataru: fear phone prop:phone look:cam, cam: close wataru headroom, bgm: comedy}
+- {s: wataru, t: あかり、見て。あそこの犬、寝ながら走ってる, sub: 見て、あそこの犬！寝ながら走ってる, yomi: あかり、みて。あそこの、いぬ、ねながら、はしってる, e: smile, wataru: smile point prop:phone look:akari, cam: close wataru headroom}
+- {d: 1.5, cam: close akari headroom, akari: smile cheer look:wataru, sfx: [laugh@0.1, shutter@0.8], memo: あかりが航を見て笑った瞬間を撮る}
+- {s: wataru, t: 撮れた！今の、いちばんかわいい！, sub: 撮れた！今の、いちばんかわいい！, yomi: とれた！いまの、いちばん、かわいい！, e: smile, wataru: smile cheer prop:phone look:akari, cam: close wataru headroom, bgm: stop, sfx: [beep@1.6, glitch@1.6], fx: [{glitch: {i: 0.8}, at: 1.6, dur: 0.5}, {holo: akari, text: '写真の点数：0点', color: '#ff5c7a', size: 66, keep: true, id: h, at: 1.6}]}
+- {s: wataru, t: …0点！？なんで！？, yomi: れいてん！？なんで！？, red: true, e: surprise, wataru: surprise backstep look:akari, cam: zoom wataru headroom shake, sfx: [thump]}
+- {d: 0.9, cam: slow akari headroom, akari: sad lookdown look:none, bgm: sad, sfx: [heartbeat], memo: ため}
+- {s: akari, t: ……もう、撮らなくていいよ, sub: ……もう、撮らなくていいよ, yomi: もう、とらなくて、いいよ, red: true, e: sad, akari: sad idle look:wataru, cam: close akari headroom, bgm: tense, sfx: [beep@1.4], fx: [{holo: akari, text: '写真の点数：もう、いらない', color: '#ff5c7a', size: 56, keep: true, id: h, at: 1.4}], memo: 2通りにとれる一言（もう撮らなくていい＝別れ？／航も写って）}
+- {s: wataru, t: …もう、いらない…？, yomi: もう、いらない？, e: cry, wataru: cry idle look:akari, cam: zoom wataru headroom shake, sfx: [thump]}
+- {d: 1.4, cam: close wataru headroom shake, wataru: cry idle look:akari, sfx: [stinger@0.1], fx: [{stop: caption}, {stop: holo}, {card: つづく, color: '#1565c0', y: 1300, at: 0.1, dur: 1.3}], memo: 航の泣き顔で切る}
+tail: 0.1

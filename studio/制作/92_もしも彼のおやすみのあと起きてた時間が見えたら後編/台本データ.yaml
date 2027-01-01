@@ -1,0 +1,37 @@
+id: '92'
+title: [もしも彼の「おやすみ」のあと, 起きてた時間が見えたら｜後編]
+genre: カップル × 大逆転（毎晩の通話の相手＝寝落ちした七海本人。3時間12分＝七海が寝たあとも切らずにいた時間、睡眠2時間＝「あのね、陸…」の続きを待っていた、「ぜったい怒る」＝七海のいびき）× 笑い → 胸キュン（「だいすき」の続きが言えて、今夜は七海が陸の寝るまで切らない）。シリーズ「おやすみのあと」第2話・完結
+mood: tense
+set: campus
+length: [72, 86]
+yomi: {七海: ななみ, 陸: りく, 通話: つうわ, 寝息: ねいき}
+hook: 「まさか、親友のユイ…！？」の直後。0秒目に陸「ちがう！七海、本人」で頭の上が「通話の相手：七海（寝てる）」に
+chars:
+  nanami: {name: 七海, sex: F, age: 20, h: 1.56, build: slim, hair: halfup, hc: '#3b2418', skin: '#f7dccb', top: {c: '#e8ddd0', len: knee, open: true, in: '#f48fb1'}, bottom: {t: skirt, c: '#5d4037'}, shoes: '#6d4c41', socks: '#2b2b33', acc: ['earrings #f2d16b'], eyes: big, persona: さみしがりで思いこみが強い。電話の途中ですぐ寝落ちする, rel: 陸と付き合って8か月の大学2年生, voice: {base: f, fm: 1.0, r: 1.12}, pos: [-0.45, 0.4]}
+  riku: {name: 陸, sex: M, age: 21, h: 1.75, build: normal, hair: messy, hc: '#1f1a17', skin: '#eccaae', top: {c: '#546e7a', len: hip, hood: true}, bottom: {t: pants, c: '#263238'}, shoes: '#eeeeee', acc: [], eyes: tare, persona: 正直でのんびり。かくしごとが下手, rel: 七海の彼氏。同じ大学の3年生, voice: {base: m, fm: 0.3, r: 1.02}, pos: [0.45, 0.4]}
+beats:
+- {s: riku, t: ちがう！ユイじゃない。…七海、本人, sub: ユイじゃない！七海、本人, yomi: ちがう！ユイじゃない。ななみ、ほんにん, red: true, pre: 0.1, e: surprise, riku: surprise reach look:nanami face:-20, nanami: cry idle look:riku face:20, cam: close riku headroom, bgm: tense, sfx: [boing_up@1.5, kira@1.5], fx: [{holo: riku, text: '通話の相手：七海がいちばんよく知ってる人', color: '#ff5c7a', size: 46, keep: true, id: h}, {holo: riku, text: '通話の相手：七海（寝てる）', color: '#ff8fb1', size: 58, keep: true, id: h, at: 1.5}, {caption: 前回：彼の「おやすみ」のあと、起きてた時間が見える, at: 0}], memo: 前編ラスト「まさか、親友のユイ…！？」の直後。0秒目でひっくり返す}
+- {s: nanami, t: …わ、私！？, yomi: わ、わたし！？, red: true, e: surprise, nanami: surprise backstep look:riku, cam: zoom nanami headroom, sfx: [bonk]}
+- {s: nanami, t: 彼の『おやすみ』のあと、起きてた時間が見える。ゆうべは、3時間12分, sub: ゆうべは「おやすみ」のあと、3時間12分, yomi: かれの、おやすみの、あと、おきてた、じかんが、みえる。ゆうべは、さんじかん、じゅうにふん, e: normal, nanami: sad lookdown look:cam, cam: slow nanami headroom, fx: [{tint: sepia, dur: 5.6}, {caption: 前回, dur: 5.6}, {holo: riku, text: 'おやすみ後：3時間12分', color: '#ffd166', size: 60, keep: true, id: h}], memo: ふり返り（約6秒）}
+- {s: nanami, t: …でも私、0時に切ったよ！？, sub: でも私、0時に切ったよ！？, yomi: でも、わたし、れいじに、きったよ！？, e: confused, nanami: confused flail look:riku, cam: close nanami headroom, fx: [{holo: riku, text: '通話の相手：七海（寝てる）', color: '#ff8fb1', size: 58, keep: true, id: h}]}
+- {d: 2.6, cam: close riku headroom, riku: normal phoneshow prop:phone look:nanami, sfx: [notify], fx: [{phone: {kind: screen, header: 通話履歴, big: 七海　3:12:05, bigSize: 80, bigColor: '#2e7d32', lines: ['ゆうべ　0:00 〜 3:12', 'おととい　0:05 〜 2:48', '……8か月、毎晩']}, dur: 2.6}, {caption: 答え①：3時間12分＝七海が寝たあとの通話, color: '#e65100', keep: true, id: r, at: 0.6}], memo: スマホの通話履歴で見せる}
+- {s: riku, t: 七海、おやすみって言ったあと、10秒で寝てるよ, sub: 七海、「おやすみ」のあと10秒で寝てるよ, yomi: ななみ、おやすみって、いったあと、じゅうびょうで、ねてるよ, e: smug, riku: smug idle prop:none look:nanami, cam: close riku headroom, bgm: comedy}
+- {s: nanami, t: 10秒！？, yomi: じゅうびょう！？, red: true, e: surprise, nanami: surprise backstep look:riku, cam: zoom nanami headroom, sfx: [boing_up]}
+- {s: nanami, t: じゃあ、よくしゃべって、すぐ寝ちゃう子って…, sub: 「すぐ寝ちゃう子」って…, yomi: じゃあ、よく、しゃべって、すぐ、ねちゃうこって, e: shy, nanami: shy idle look:riku, cam: close nanami headroom}
+- {s: riku, t: 七海。毎晩。付き合ってから、ずっと, sub: 七海。毎晩。付き合ってから、ずっと, yomi: ななみ。まいばん。つきあってから、ずっと, e: smile, riku: smile idle look:nanami, cam: close riku headroom, sfx: [kira@0.5], fx: [{caption: 答え②：毎晩の女の子＝七海, color: '#e65100', keep: true, id: r, at: 0.5}]}
+- {s: nanami, t: なんで切らないの！2時間しか寝てないじゃん！, sub: なんで切らないの！2時間しか寝てないじゃん, yomi: なんで、きらないの！にじかんしか、ねてないじゃん！, e: angry, nanami: angry point look:riku, cam: close nanami headroom, fx: [{holo: riku, text: '今日の睡眠：2時間', color: '#90caf9', size: 60, keep: true, id: h}]}
+- {s: riku, t: …七海、寝る前いつも、『あのね、陸…』って言いかけて寝るから, sub: 「あのね陸…」で寝るから, yomi: ななみ、ねるまえ、いつも、あのね、りくって、いいかけて、ねるから, e: shy, riku: shy lookaway look:none, cam: close riku headroom, bgm: kyun}
+- {s: riku, t: …続き、待ってた, yomi: つづき、まってた, e: shy, riku: shy idle look:nanami, cam: slow riku headroom, sfx: [kira@0.4], fx: [{caption: 答え③：切れない理由＝「あのね」の続き, color: '#e65100', keep: true, id: r, at: 0.4}, {holo: riku, text: '待ってるもの：「あのね」の続き', color: '#ff8fb1', size: 52, keep: true, id: h, at: 0.4}]}
+- {s: nanami, t: …え。私、そんなこと言ってる？, sub: え。私、そんなこと言ってる？, yomi: え。わたし、そんなこと、いってる？, e: shy, nanami: shy facepalm look:none, cam: close nanami headroom, sfx: [heartbeat]}
+- {s: riku, t: 毎晩。…で、そのあと、ちょっと, sub: 毎晩。…で、そのあと、ちょっと, yomi: まいばん。で、そのあと、ちょっと, e: smug, riku: smug lookaway look:none, cam: close riku headroom, bgm: comedy}
+- {s: riku, t: …いびき, yomi: いびき, red: true, pre: 0.5, e: smile, riku: smile shrug look:nanami, cam: zoom riku headroom, sfx: [beep@0.4], fx: [{holo: riku, text: '七海のいびき：かわいい', color: '#ffd166', size: 60, keep: true, id: h, at: 0.4}, {caption: 答え④：「ぜったい怒る」＝いびき, color: '#e65100', keep: true, id: r, at: 0.4}]}
+- {s: nanami, t: かいてない！…それは、ぜったい怒る！, sub: かいてない！それは、ぜったい怒る！, yomi: かいてない！それは、ぜったい、おこる！, red: true, e: angry, nanami: angry flail look:riku, cam: zoom nanami headroom, sfx: [bonk]}
+- {s: nanami, t: …寝ちゃった私の電話、3時間も聞いてて、楽しいの？, sub: 寝ちゃった私の電話、3時間も楽しいの？, yomi: ねちゃった、わたしの、でんわ、さんじかんも、きいてて、たのしいの？, e: shy, nanami: shy lookdown look:none, cam: close nanami headroom, bgm: kyun, fx: [{stop: caption}]}
+- {s: riku, t: 楽しいよ。七海の寝息聞いてると、なんか安心する, sub: 楽しいよ。七海の寝息、なんか安心する, yomi: たのしいよ。ななみの、ねいき、きいてると、なんか、あんしんする, e: smile, riku: smile idle look:nanami, cam: slow riku headroom, sfx: [kira@0.5], fx: [{holo: riku, text: '七海への好き：100％', color: '#ff8fb1', size: 60, keep: true, id: h, at: 0.5}]}
+- {s: nanami, t: 『あのね』の続き。…ほんとは、分かってる, sub: 「あのね」の続き。…ほんとは、分かってる, yomi: あのねの、つづき。ほんとは、わかってる, e: shy, nanami: shy idle look:riku, cam: close nanami headroom}
+- {d: 0.8, cam: slow nanami headroom, nanami: shy lookdown look:none, sfx: [heartbeat], memo: ため}
+- {s: nanami, t: …陸、だいすき。毎晩、それが言いたかったの, sub: 陸、だいすき。毎晩、それが言いたかったの, yomi: りく、だいすき。まいばん、それが、いいたかったの, hl: [だいすき], e: smile, nanami: smile idle look:riku, cam: close nanami headroom, sfx: [chime]}
+- {s: riku, t: …8か月待って、やっと聞けた, sub: 8か月待って、やっと聞けた, yomi: はちかげつ、まって、やっと、きけた, e: smilecry, riku: smilecry idle look:nanami, cam: close riku headroom, sfx: [kira@0.5], fx: [{holo: riku, text: '待ってた続き：聞けた', color: '#ff8fb1', size: 60, keep: true, id: h, at: 0.5}]}
+- {s: nanami, t: 今夜は、私が先に起きてる。陸が寝るまで、切らない, sub: 今夜は、陸が寝るまで、私が切らない, yomi: こんやは、わたしが、さきに、おきてる。りくが、ねるまで、きらない, e: smile, nanami: smile holdhand look:riku, riku: smile holdhand look:nanami, pos: {nanami: [-0.22, 0.4], riku: [0.22, 0.4]}, cam: at 0 1.5 4.4 0 1.4 0.4, sfx: [kira@0.6], fx: [{stop: holo, who: riku}, {holo: nanami, text: '今夜のおやすみ後：陸が寝るまで', color: '#ff8fb1', size: 48, keep: true, id: m, at: 0.6}]}
+- {s: riku, t: …それ、ドキドキして、寝れないやつ, sub: それ、ドキドキして寝れないやつ, yomi: それ、ドキドキして、ねれないやつ, e: shy, riku: shy lookaway look:none, cam: at 0 1.5 4.4 0 1.4 0.4, sfx: [heartbeat], fx: [{particles: hearts, area: 2.2, hgt: 2.6, n: 12, keep: true}], memo: キュンのまま終える}
+tail: 1.0

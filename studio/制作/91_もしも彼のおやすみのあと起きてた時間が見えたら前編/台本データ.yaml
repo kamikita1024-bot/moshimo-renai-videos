@@ -1,0 +1,41 @@
+id: '91'
+title: [もしも彼の「おやすみ」のあと, 起きてた時間が見えたら｜前編]
+genre: カップル × 電話・LINE × 浮気の疑い × ミステリー（毎晩の寝る前の電話。彼の頭の上に「おやすみ後：3時間12分」。作戦1・2・3で聞くと、通話の相手は「女の子」「毎晩・8か月」「睡眠2時間」「好き100％」。最後は「言ったら七海、ぜったい怒る」「七海がいちばんよく知ってる人」で、親友のユイ…！？。シリーズ「おやすみのあと」第1話・つづく）
+mood: tense
+set: campus
+length: [72, 86]
+yomi: {七海: ななみ, 陸: りく, 通話: つうわ}
+hook: 0秒目、昼の大学。彼の頭の上に「おやすみ後：3時間12分」。彼女が赤い字幕で「おやすみのあと、3時間12分も起きてたの！？」
+chars:
+  nanami: {name: 七海, sex: F, age: 20, h: 1.56, build: slim, hair: halfup, hc: '#3b2418', skin: '#f7dccb', top: {c: '#e8ddd0', len: knee, open: true, in: '#f48fb1'}, bottom: {t: skirt, c: '#5d4037'}, shoes: '#6d4c41', socks: '#2b2b33', acc: ['earrings #f2d16b'], eyes: big, persona: さみしがりで思いこみが強い。電話の途中ですぐ寝落ちする, rel: 陸と付き合って8か月の大学2年生, voice: {base: f, fm: 1.0, r: 1.12}, pos: [-0.45, 0.4]}
+  riku: {name: 陸, sex: M, age: 21, h: 1.75, build: normal, hair: messy, hc: '#1f1a17', skin: '#eccaae', top: {c: '#546e7a', len: hip, hood: true}, bottom: {t: pants, c: '#263238'}, shoes: '#eeeeee', acc: [], eyes: tare, persona: 正直でのんびり。かくしごとが下手, rel: 七海の彼氏。同じ大学の3年生, voice: {base: m, fm: 0.3, r: 1.02}, pos: [0.45, 0.4]}
+beats:
+- {s: nanami, t: …『おやすみ』のあと、3時間12分も起きてたの！？, sub: 「おやすみ」のあと、3時間12分も起きてたの！？, yomi: おやすみの、あと、さんじかん、じゅうにふんも、おきてたの！？, red: true, pre: 0.1, e: surprise, nanami: surprise backstep look:riku face:20, riku: normal idle look:nanami face:-20, cam: at 0 1.5 4.4 0 1.4 0.4, bgm: tense, sfx: [boing_up@0.1], fx: [{holo: riku, text: 'おやすみ後：3時間12分', color: '#ffd166', size: 60, keep: true, id: h, at: 0.05}, {caption: 彼の「おやすみ」のあと、起きてた時間が見える, at: 2.4}], memo: 0秒目。数字の表示と赤い字幕で1秒で分かる}
+- {s: nanami, t: 毎晩、寝る前に電話してて。ゆうべも0時に、おやすみって言ったのに, sub: 0時に、おやすみしたのに, yomi: まいばん、ねるまえに、でんわしてて。ゆうべも、れいじに、おやすみって、いったのに, e: confused, nanami: confused talk look:cam, cam: close nanami headroom}
+- {s: riku, t: ん？ゆうべ？すぐ寝たよ, yomi: ん？ゆうべ？すぐ、ねたよ, e: normal, riku: normal idle look:nanami, cam: close riku headroom, sfx: [buzz@1.0]}
+- {s: nanami, t: すぐ寝た人の数字じゃないんだけど！, yomi: すぐ、ねたひとの、すうじじゃ、ないんだけど！, red: true, e: angry, nanami: angry point look:riku, cam: zoom nanami headroom, sfx: [bonk]}
+- {s: nanami, t: …作戦1。さりげなく聞く, sub: 作戦1。さりげなく聞く, yomi: さくせん、いち。さりげなく、きく, e: smug, nanami: smug idle look:cam, cam: close nanami headroom, fx: [{caption: 作戦①：さりげなく聞く, color: '#e65100', keep: true, id: s}]}
+- {s: nanami, t: ゆうべ、ゲームでもしてた？, yomi: ゆうべ、ゲームでも、してた？, e: smile, nanami: smile tilt look:riku, cam: close nanami headroom}
+- {s: riku, t: してないって。…ずっと、電話してた, sub: してないって。ずっと、電話してた, yomi: してないって。ずっと、でんわ、してた, e: normal, riku: normal shrug look:nanami, cam: close riku headroom, sfx: [beep@1.6], fx: [{holo: riku, text: 'おやすみ後：通話 3時間12分', color: '#ffd166', size: 58, keep: true, id: h, at: 1.6}]}
+- {s: nanami, t: 電話！？私とは、0時に切ったのに！？, yomi: でんわ！？わたしとは、れいじに、きったのに！？, red: true, e: surprise, nanami: surprise flail look:riku, cam: zoom nanami headroom, sfx: [boing_up]}
+- {s: nanami, t: 私、電話の途中ですぐ寝落ちしちゃうから。…さみしかったの？, sub: 私、電話の途中ですぐ寝落ちしちゃうから…, yomi: わたし、でんわの、とちゅうで、すぐ、ねおち、しちゃうから。さみしかったの？, e: sad, nanami: sad lookdown look:cam, cam: slow nanami headroom, bgm: sad, memo: 伏線（七海はすぐ寝落ちする）}
+- {s: nanami, t: 作戦2。相手をしぼる。…その電話、男友だち？, sub: その電話、男友だち？, yomi: さくせん、に。あいてを、しぼる。その、でんわ、おとこともだち？, e: confused, nanami: confused idle look:riku, cam: close nanami headroom, bgm: tense, fx: [{caption: 作戦②：相手をしぼる, color: '#e65100', keep: true, id: s}]}
+- {s: riku, t: …ちがう。女の子, yomi: ちがう。おんなのこ, e: normal, riku: normal idle look:nanami, cam: close riku headroom, sfx: [beep@0.9], fx: [{holo: riku, text: '通話の相手：女の子', color: '#ff5c7a', size: 60, keep: true, id: h, at: 0.9}]}
+- {s: nanami, t: 女の子！？, yomi: おんなのこ！？, red: true, e: surprise, nanami: surprise backstep look:riku, cam: zoom nanami headroom shake, sfx: [thump]}
+- {s: nanami, t: ど、どんな子…？, yomi: ど、どんなこ？, e: fear, nanami: fear idle look:riku, cam: close nanami headroom}
+- {s: riku, t: …よくしゃべる子。でも、すぐ寝ちゃう, sub: よくしゃべる子。でも、すぐ寝ちゃう, yomi: よく、しゃべるこ。でも、すぐ、ねちゃう, e: smile, riku: smile lookaway look:none, cam: close riku headroom, sfx: [beep@2.0], fx: [{holo: riku, text: '通話の相手：毎晩（8か月）', color: '#ff5c7a', size: 56, keep: true, id: h, at: 2.0}], memo: 伏線（すぐ寝ちゃう＝七海）}
+- {s: nanami, t: 毎晩！？8か月って…付き合ってから、ずっと！？, sub: 毎晩！？8か月って、付き合ってからずっと！？, yomi: まいばん！？八かげつって、つきあってから、ずっと！？, red: true, e: angry, nanami: angry flail look:riku, cam: zoom nanami headroom, sfx: [bonk]}
+- {d: 1.3, cam: close riku headroom, riku: confused tilt look:none, sfx: [pop@0.2, beep@0.6], fx: [{holo: riku, text: '今日の睡眠：2時間', color: '#90caf9', size: 60, keep: true, id: h, at: 0.6}], memo: あくび（睡眠が2時間）}
+- {s: nanami, t: 2時間しか寝てないの…？その子のために？, sub: 2時間しか寝てないの？その子のために？, yomi: にじかんしか、ねてないの？そのこの、ために？, e: sad, nanami: sad idle look:riku, cam: close nanami headroom, bgm: sad}
+- {s: riku, t: …その子の声、聞いてると、切れなくてさ, sub: 声聞いてると、切れなくて, yomi: そのこの、こえ、きいてると、きれなくてさ, e: smile, riku: smile idle look:none, cam: slow riku headroom}
+- {s: nanami, t: …私の電話は、0時で終わるのに, sub: …私の電話は、0時で終わるのに, yomi: わたしの、でんわは、れいじで、おわるのに, e: cry, nanami: cry lookdown look:none, cam: close nanami headroom}
+- {s: nanami, t: 作戦3。まっすぐ聞く。…その子のこと、好きなの？, sub: その子のこと、好きなの？, yomi: さくせん、さん。まっすぐ、きく。そのこのこと、すきなの？, e: angry, nanami: angry point look:riku, cam: close nanami headroom, bgm: tense, fx: [{caption: 作戦③：まっすぐ聞く, color: '#e65100', keep: true, id: s}]}
+- {s: riku, t: …好きだよ。めちゃくちゃ, yomi: すきだよ。めちゃくちゃ, e: smile, riku: smile idle look:nanami, cam: close riku headroom, sfx: [beep@1.2], fx: [{holo: riku, count: [60, 100], prefix: '通話の相手への好き：', suffix: '％', cdur: 0.9, at: 1.2, color: '#ff5c7a', size: 54, keep: true, id: h}]}
+- {s: nanami, t: …そんな、はっきり…, yomi: そんな、はっきり, e: cry, nanami: cry backstep look:riku, cam: zoom nanami headroom, sfx: [drop]}
+- {s: nanami, t: …その子、だれ？名前、教えて, sub: その子、だれ？名前、教えて, yomi: そのこ、だれ？なまえ、おしえて, e: angry, nanami: angry idle look:riku, cam: close nanami headroom, fx: [{stop: caption}]}
+- {d: 0.9, cam: slow riku headroom, riku: shy lookaway look:none, bgm: stop, sfx: [heartbeat], memo: ため}
+- {s: riku, t: …言ったら、七海、ぜったい怒る, sub: …言ったら、七海、ぜったい怒る, yomi: いったら、ななみ、ぜったい、おこる, red: true, e: shy, riku: shy lookaway look:none, cam: close riku headroom, bgm: tense, sfx: [beep@1.5, glitch@1.5], fx: [{glitch: {i: 0.7}, at: 1.5, dur: 0.5}, {holo: riku, text: '通話の相手：七海がいちばんよく知ってる人', color: '#ff5c7a', size: 46, keep: true, id: h, at: 1.5}], memo: 2通りにとれる一言（怒る＝浮気？／じつは、いびき）}
+- {s: nanami, t: 私が、いちばんよく知ってる人…, sub: 私がいちばん知ってる人…, yomi: わたしが、いちばん、よくしってる、ひと, e: fear, nanami: fear idle look:riku, cam: slow nanami headroom, sfx: [heartbeat]}
+- {s: nanami, t: …まさか、親友のユイ…！？, sub: …まさか、親友のユイ…！？, yomi: まさか、しんゆうの、ユイ！？, red: true, e: cry, nanami: cry flail look:riku, cam: zoom nanami headroom shake, sfx: [thump]}
+- {d: 1.4, cam: close nanami headroom shake, nanami: cry idle look:riku, sfx: [stinger@0.1], fx: [{stop: caption}, {stop: holo}, {card: つづく, color: '#1565c0', y: 1300, at: 0.1, dur: 1.3}], memo: 七海の泣き顔で切る}
+tail: 0.1
