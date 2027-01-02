@@ -1,0 +1,34 @@
+id: '98'
+title: [もしも彼の「あとで」が, 本当は何時間後か見えたら｜後編]
+genre: カップル × 大逆転（「終わりにしたい」＝「あとで」を終わりにする。表示が「あとで＝もう言わない」に。ずっと一緒だと思って、ぜんぶ「あとで」にしてた）→ 伏線回収（6時間後＝美月が寝たあとに皿洗い、3日後＝続編のチケット2枚、1年後＝旅行の貯金）→ 笑い（美月も「あとで」で6時間後）。シリーズ「本当のあとで」第2話・完結
+mood: tense
+set: bedroom:time=day
+length: [72, 86]
+yomi: {美月: みつき, 悠真: ゆうま, 皿洗い: さらあらい, 続編: ぞくへん}
+hook: 「終わりって——」の直後。0秒目に悠真「『あとで』って言うの、今日で終わり」、表示が「あとで＝もう言わない」に変わる
+chars:
+  miu: {name: 美月, sex: F, age: 22, h: 1.58, build: slim, hair: bob, hc: '#3b2519', skin: '#f7dccb', top: {c: '#b3d9f2', len: hip, hood: true}, bottom: {t: pants, c: '#f1ebe0'}, shoes: '#ffffff', socks: '#ffffff', acc: ['earrings #ffffff'], eyes: big, persona: しっかり者で、待つのが苦手。つっこみが早い, rel: 悠真と付き合って1年半。社会人1年目, voice: {base: f, fm: 0.9, r: 1.12}, pos: [-0.42, -0.1]}
+  yuuma: {name: 悠真, sex: M, age: 23, h: 1.76, build: normal, hair: messy, hc: '#1f1812', skin: '#eccaae', top: {c: '#5d6d4e', len: hip, hood: true}, bottom: {t: pants, c: '#2f3640'}, shoes: '#eeeeee', acc: [], eyes: tare, persona: のんびりでマイペース。口ぐせは「あとで」, rel: 美月の彼氏。社会人1年目, voice: {base: m, fm: 0.6, r: 1.05}, pos: [0.42, -0.1]}
+beats:
+- {s: yuuma, t: 『あとで』って言うの、今日で終わり。…今、ちゃんと言う, sub: 「あとで」って言うの、今日で終わり。今、ちゃんと言う, yomi: あとでって、いうの、きょうで、おわり。いま、ちゃんと、いう, red: true, pre: 0.1, e: shy, miu: cry idle look:yuuma face:20, yuuma: shy idle prop:none look:miu face:-20, cam: at -0.5 1.58 2.4 0.42 1.45 -0.1, bgm: stop, sfx: [glitch@2.0, kira@2.1], fx: [{holo: yuuma, text: 'あとで＝もう来ない', color: '#ff5252', size: 64, keep: true, id: a}, {glitch: {i: 0.7}, at: 2.0, dur: 0.4}, {holo: yuuma, text: 'あとで＝もう言わない', color: '#ff8fb1', size: 64, keep: true, id: a, at: 2.1}, {caption: 前回：「あとで」の本当の時間が見える, at: 0}], memo: 前編ラスト「終わりって——」の直後。0〜2秒目でひっくり返す}
+- {s: miu, t: …もう、言わない！？, yomi: もう、いわない！？, red: true, e: surprise, miu: surprise backstep look:yuuma, cam: at 0.05 1.48 1.55 -0.42 1.38 -0.1, bgm: comedy, sfx: [boing_up]}
+- {s: miu, t: 皿洗いは6時間後。映画の感想は3日後。旅行は1年後, sub: 皿洗い6時間後、感想3日後、旅行1年後, yomi: さらあらいは、ろくじかんご。えいがのかんそうは、みっかご。りょこうは、いちねんご, e: sad, miu: sad idle look:cam, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1, bgm: sad, fx: [{tint: sepia, dur: 13.1}, {caption: 前回, dur: 13.1}, {holo: yuuma, text: 'あとで＝1年後', color: '#4fc3f7', size: 62, keep: true, id: a}], memo: ふり返り}
+- {s: miu, t: 私たちのこと考えてる？って聞いたら、『もう来ない』, sub: 「考えてる？」…「あとで＝もう来ない」, yomi: わたしたちのこと、かんがえてる？ってきいたら、もう、こない, e: cry, miu: cry idle look:cam, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1, sfx: [stinger@2.0], fx: [{holo: yuuma, text: 'あとで＝もう来ない', color: '#ff5252', size: 64, keep: true, id: a, at: 2.0}]}
+- {s: yuuma, t: 考えてるよ。…考えてるから、ぜんぶ『あとで』にしてた, sub: 考えてるよ。考えてるから、ぜんぶ「あとで」にしてた, yomi: かんがえてるよ。かんがえてるから、ぜんぶ、あとでに、してた, e: shy, yuuma: shy idle look:miu, cam: at -0.5 1.58 2.4 0.42 1.45 -0.1, bgm: stop, fx: [{holo: yuuma, text: 'あとで＝もう言わない', color: '#ff8fb1', size: 64, keep: true, id: a}], memo: 今に戻る}
+- {s: yuuma, t: 美月とは、ずっと一緒だと思ってたから。いつでもできるって、甘えてた, sub: ずっと一緒だと思ってたから。いつでもできるって甘えてた, yomi: みつきとは、ずっと、いっしょだと、おもってたから。いつでも、できるって、あまえてた, hl: [ずっと一緒], e: shy, yuuma: shy lookdown look:none face:-10, cam: at -0.05 1.6 1.6 0.42 1.5 -0.1, bgm: kyun, sfx: [kira@0.6]}
+- {s: miu, t: …じゃあ、皿洗いの6時間後は？, yomi: じゃあ、さらあらいの、ろくじかんごは？, e: confused, miu: confused talk look:yuuma, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1, bgm: comedy, fx: [{caption: 答え①：皿洗い6時間後, color: '#e65100', keep: true, id: r}]}
+- {s: yuuma, t: 美月が寝たあと。…音で、起こしたくなくて, sub: 美月が寝たあと。音で起こしたくなくて, yomi: みつきが、ねたあと。おとで、おこしたく、なくて, e: shy, yuuma: shy idle look:miu, cam: at -0.5 1.58 2.4 0.42 1.45 -0.1, sfx: [kira@0.4], fx: [{caption: 答え①：6時間後＝寝たあとに皿洗い, color: '#e65100', keep: true, id: r, at: 0.4}]}
+- {s: miu, t: …だから朝、いつもきれいだったんだ, yomi: だから、あさ、いつも、きれい、だったんだ, e: shy, miu: shy lookdown look:none, cam: at 0.05 1.48 1.55 -0.42 1.38 -0.1, sfx: [heartbeat]}
+- {s: miu, t: 映画の感想の、3日後は？, yomi: えいがの、かんそうの、みっかごは？, e: confused, miu: confused talk look:yuuma, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1, fx: [{caption: 答え②：映画の感想3日後, color: '#e65100', keep: true, id: r}]}
+- {d: 2.4, cam: at -0.5 1.58 2.4 0.42 1.45 -0.1, yuuma: smile phoneshow prop:phone look:miu, sfx: [pop@0.3], fx: [{phone: {kind: screen, header: チケット, headbg: '#1565c0', big: 続編 2枚, bigColor: '#1565c0', lines: ['1月5日（3日後）', '美月と']}, dur: 2.4}], memo: 続編のチケット}
+- {s: yuuma, t: 続編、一緒に見てから、まとめて言おうと思って, sub: 続編を一緒に見てから、まとめて言おうと思って, yomi: ぞくへん、いっしょに、みてから、まとめて、いおうと、おもって, e: smile, yuuma: smile idle prop:none look:miu, cam: at -0.5 1.58 2.4 0.42 1.45 -0.1, fx: [{caption: 答え②：3日後＝続編チケット, color: '#e65100', keep: true, id: r}]}
+- {s: miu, t: …旅行の1年後は？, yomi: りょこうの、いちねんごは？, e: confused, miu: confused talk look:yuuma, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1, fx: [{caption: 答え③：旅行1年後, color: '#e65100', keep: true, id: r}]}
+- {s: yuuma, t: 貯金。…ちゃんといい宿、取りたくて。あと1年で、たまる, sub: 貯金。いい宿取りたくて。あと1年でたまる, yomi: ちょきん。ちゃんと、いい、やど、とりたくて。あと、いちねんで、たまる, e: shy, yuuma: shy idle look:miu, cam: at -0.5 1.58 2.4 0.42 1.45 -0.1, sfx: [coin@0.5, kira@0.6], fx: [{caption: 答え③：1年後＝旅行の貯金, color: '#e65100', keep: true, id: r, at: 0.6}]}
+- {s: miu, t: …そういうの、先に言ってよ, yomi: そういうの、さきに、いってよ, e: smilecry, miu: smilecry idle look:yuuma, cam: at 0.05 1.48 1.55 -0.42 1.38 -0.1, fx: [{stop: caption}]}
+- {s: yuuma, t: …言うのも、あとでにしてた, yomi: いうのも、あとでに、してた, e: shy, yuuma: shy tilt look:miu, cam: at -0.5 1.58 2.4 0.42 1.45 -0.1}
+- {s: miu, t: それが、いちばんだめ！, yomi: それが、いちばん、だめ！, red: true, e: angry, miu: angry point look:yuuma, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1, sfx: [bonk, laugh@0.9]}
+- {s: yuuma, t: だから、今日から、ぜんぶ今やる。…まず、皿洗い, sub: ぜんぶ今やる。まず、皿洗い, yomi: だから、きょうから、ぜんぶ、いま、やる。まず、さらあらい, e: smile, yuuma: smile idle look:miu, cam: at -0.5 1.58 2.4 0.42 1.45 -0.1, sfx: [beep@2.0], fx: [{holo: yuuma, text: 'あとで＝0秒', color: '#80deea', size: 64, keep: true, id: a, at: 2.0}]}
+- {d: 1.4, cam: at 0.5 1.5 2.4 -0.42 1.32 -0.1, miu: smile idle look:yuuma, yuuma: smile idle face:120 look:none, pos: {yuuma: [1.7, 1.0]}, bgm: kyun, sfx: [steps@0.2], fx: [{stop: holo, at: 0.9}], memo: ほんとに今、皿洗いに行く}
+- {s: miu, t: …あ。私もマグ割ったの、まだ言ってない。…あとで言お, sub: 私もマグ割ったの、言ってない。…あとで言お, yomi: あ。わたしも、マグ、わったの、まだ、いってない。あとで、いお, e: shy, miu: shy facepalm look:cam, cam: at 0.05 1.48 1.55 -0.42 1.38 -0.1, bgm: comedy, sfx: [boing_up@3.0], fx: [{holo: miu, text: 'あとで＝6時間後', color: '#80deea', size: 62, keep: true, id: b, at: 3.0}]}
+- {s: miu, t: …私もだった, yomi: わたしも、だった, e: smile, miu: smile shrug look:cam, cam: at 0.05 1.48 1.55 -0.42 1.38 -0.1, sfx: [laugh@0.3, chime@0.5], fx: [{particles: hearts, area: 2.0, hgt: 2.4, n: 10, keep: true, at: 0.5}], memo: 笑いで終える（似たものどうし）}
+tail: 0.6

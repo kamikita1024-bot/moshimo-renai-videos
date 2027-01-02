@@ -1,0 +1,35 @@
+id: '96'
+title: [もしも彼の「めんどくさい」が, 頭の上に％で出たら｜後編]
+genre: カップル × 大逆転（「我慢やめる」＝別れじゃなく本音。表示が「めんどう見たい度：100％」に。めんどくさいと思うのは花音にだけ）→ 伏線回収（どっちでもいい＝両方たのんだ、写真5枚とも保存、返信の1時間＝鍵屋で合鍵、黙ると心配）→ 笑い・胸キュン。シリーズ「めんどくさい度」第2話・完結
+mood: tense
+set: cafe:time=day
+length: [72, 86]
+yomi: {花音: かのん, 蓮: れん, 合鍵: あいかぎ, 鍵屋: かぎや}
+hook: 「それって——」の直後。0秒目に蓮「別れ話じゃない」、表示が「めんどくさい度」から「めんどう見たい度：100％」に変わる
+chars:
+  kanon: {name: 花音, sex: F, age: 21, h: 1.57, build: petite, hair: long, hc: '#5a3a28', skin: '#f7dccb', top: {c: '#f8e1c8', len: hip}, bottom: {t: skirt, c: '#6d4c41'}, shoes: '#8d6e63', socks: '#f7dccb', acc: ['earrings #ffd54f', 'ribbon #e57373'], eyes: big, persona: 不安になると確かめたくなる。すぐ顔に出る, rel: 蓮と付き合って2年の大学3年生, voice: {base: f, fm: 1.1, r: 1.12}, pos: [-0.7, -0.3, 0]}
+  ren: {name: 蓮, sex: M, age: 22, h: 1.77, build: slim, hair: center, hc: '#2a1e16', skin: '#ecc9ae', top: {c: '#34495e', len: hip, open: true, in: '#f0ebe3'}, bottom: {t: pants, c: '#4e4e4e'}, shoes: '#ffffff', acc: [], eyes: tare, persona: 口数が少なくて、大事なことほど言わない, rel: 花音の彼氏。同じ大学の4年生, voice: {base: m, fm: 0.5, r: 1.05}, pos: [0.7, -0.3, 0]}
+beats:
+- {s: ren, t: 別れ話じゃない。…めんどくさいとこ、ぜんぶ、俺に見せて, sub: 別れ話じゃない。めんどくさいとこ、ぜんぶ俺に見せて, yomi: わかればなしじゃない。めんどくさいとこ、ぜんぶ、おれに、みせて, red: true, pre: 0.1, e: shy, kanon: cry sit face:90 look:ren, ren: shy sit face:-90 look:kanon, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, bgm: stop, sfx: [glitch@1.6, kira@1.7], fx: [{holo: ren, text: 'めんどくさい度：100％', color: '#ff5252', size: 62, keep: true, id: m}, {glitch: {i: 0.7}, at: 1.6, dur: 0.4}, {holo: ren, text: 'めんどう見たい度：100％', color: '#ff8fb1', size: 62, keep: true, id: m, at: 1.7}, {caption: 前回：彼の本音が、頭の上に％で出る, at: 0}], memo: 前編ラスト「それって——」の直後。0〜2秒目でひっくり返す}
+- {s: kanon, t: …めんどう、見たい度！？, yomi: めんどう、みたいど！？, red: true, e: surprise, kanon: surprise sit look:cam, cam: at 0.55 1.32 0.32 -0.7 1.14 -0.3, bgm: comedy, sfx: [boing_up]}
+- {s: kanon, t: 彼の頭の上に、めんどくさい度。ケーキで70、写真で78, sub: ケーキで70％、写真で78％, yomi: かれの、あたまのうえに、めんどくさいど。ケーキで、ななじゅう、しゃしんで、ななじゅうはち, e: sad, kanon: sad sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.07 -0.3, bgm: sad, fx: [{tint: sepia, dur: 12.6}, {caption: 前回, dur: 12.6}, {holo: ren, text: 'めんどくさい度：78％', color: '#ffb74d', size: 58, keep: true, id: m}], memo: ふり返り（約10秒）}
+- {s: kanon, t: 私って、めんどくさい？って聞いたら…『うん』, sub: 「私って、めんどくさい？」…「うん」, yomi: わたしって、めんどくさい？って、きいたら、うん, e: cry, kanon: cry sit look:cam, cam: at 0.9 1.35 0.55 -0.7 1.07 -0.3, bgm: stop, sfx: [stinger@1.8], fx: [{holo: ren, text: 'めんどくさい度：100％', color: '#ff5252', size: 62, keep: true, id: m, at: 1.8}]}
+- {s: ren, t: めんどくさいのは、ほんと。…でも、ほっとけない, yomi: めんどくさいのは、ほんと。でも、ほっとけない, e: shy, ren: shy sit look:kanon, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, bgm: kyun, fx: [{holo: ren, text: 'めんどう見たい度：100％', color: '#ff8fb1', size: 62, keep: true, id: m}], memo: 今に戻る}
+- {s: ren, t: めんどくさいって思うの、花音にだけ。どうでもいい人には、思わない, sub: めんどくさいって思うの、花音にだけ, yomi: めんどくさいって、おもうの、かのんに、だけ。どうでもいい、ひとには、おもわない, hl: [花音にだけ], e: shy, ren: shy sit look:none face:-55, cam: at -0.45 1.35 0.25 0.7 1.15 -0.3, sfx: [kira@0.6]}
+- {s: kanon, t: …じゃあ、ケーキの『どっちでもいい』は？, sub: じゃあ、ケーキの「どっちでもいい」は？, yomi: じゃあ、ケーキの、どっちでもいいは？, e: confused, kanon: confused sittalk look:ren, cam: at 0.9 1.35 0.55 -0.7 1.07 -0.3, bgm: comedy, fx: [{caption: 答え①：どっちでもいい, color: '#e65100', keep: true, id: r}]}
+- {s: ren, t: どっちも食べたいって顔してたから。…もう、両方たのんだ, sub: どっちも食べたい顔してたから。もう両方たのんだ, yomi: どっちも、たべたいって、かお、してたから。もう、りょうほう、たのんだ, e: smile, ren: smile sittalk look:kanon, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, sfx: [pop@1.8], fx: [{caption: 答え①：どっちでもいい＝両方たのんだ, color: '#e65100', keep: true, id: r}]}
+- {s: kanon, t: …写真の5回は？, yomi: しゃしんの、ごかいは？, e: confused, kanon: confused sittalk look:ren, cam: at 0.9 1.35 0.55 -0.7 1.07 -0.3, fx: [{caption: 答え②：写真5回, color: '#e65100', keep: true, id: r}]}
+- {d: 2.4, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, ren: smile sitphone prop:phone look:kanon, sfx: [pop@0.3], fx: [{phone: {kind: photos, header: お気に入り（5枚）, items: [{date: 1回目, label: 花音, people: 1, c1: '#ffcc80', c2: '#f48fb1'}, {date: 2回目, label: 花音, people: 1, c1: '#ffe0b2', c2: '#ef9a9a'}, {date: 3回目, label: 花音, people: 1, c1: '#ffcc80', c2: '#ce93d8'}, {date: 4回目, label: 花音, people: 1, c1: '#ffe0b2', c2: '#f48fb1'}]}, dur: 2.4}], memo: 5枚ともお気に入り}
+- {s: ren, t: 5枚とも、保存した。盛れてないってやつが、いちばん好き, sub: 5枚とも保存した。盛れてないやつが、いちばん好き, yomi: ごまいとも、ほぞんした。もれてないってやつが、いちばん、すき, e: shy, ren: shy sit prop:none look:kanon, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, fx: [{caption: 答え②：写真5回＝5枚とも保存, color: '#e65100', keep: true, id: r}]}
+- {s: kanon, t: じゃあ、昨日の、残りの1時間は？, yomi: じゃあ、きのうの、のこりの、いちじかんは？, e: normal, kanon: normal sittalk face:90 look:ren, cam: at 0.9 1.35 0.55 -0.7 1.07 -0.3, bgm: tense, fx: [{caption: 答え③：返信の1時間, color: '#e65100', keep: true, id: r}]}
+- {s: ren, t: …鍵屋が、10時までだったから, yomi: かぎやが、じゅうじまで、だったから, e: shy, ren: shy sittalk prop:box look:kanon, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, sfx: [pop@1.2]}
+- {s: kanon, t: …これ、合鍵？, yomi: これ、あいかぎ？, red: true, e: surprise, kanon: surprise sit look:ren, cam: at 0.55 1.32 0.32 -0.7 1.14 -0.3, bgm: kyun, sfx: [kira], fx: [{caption: 答え③：返信の1時間＝合鍵を作ってた, color: '#e65100', keep: true, id: r}]}
+- {s: ren, t: 返信おそいって思ったら、うちに来て直接言って, yomi: へんしん、おそいって、おもったら、うちに、きて、ちょくせつ、いって, e: shy, ren: shy sit look:kanon, cam: at -0.45 1.35 0.25 0.7 1.15 -0.3}
+- {s: kanon, t: …それ、ずるい, yomi: それ、ずるい, e: smilecry, kanon: smilecry sit prop:box look:ren, ren: smile sit prop:none look:kanon, cam: at 0.55 1.32 0.32 -0.7 1.14 -0.3, fx: [{stop: caption}]}
+- {s: kanon, t: …でも、黙ってても上がったのは、なんで？, sub: でも、黙ってても上がったのは？, yomi: でも、だまってても、あがったのは、なんで？, e: confused, kanon: confused sittalk look:ren, cam: at 0.9 1.35 0.55 -0.7 1.07 -0.3, bgm: comedy}
+- {s: ren, t: 黙ってる花音のほうが、心配で、めんどくさい, sub: 黙ってる花音のほうが、心配でめんどくさい, yomi: だまってる、かのんのほうが、しんぱいで、めんどくさい, e: smile, ren: smile sittalk look:kanon, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3}
+- {s: kanon, t: 結局、めんどくさいんじゃん！, yomi: けっきょく、めんどくさいんじゃん！, red: true, e: angry, kanon: angry sit look:ren, cam: at 0.9 1.35 0.55 -0.7 1.07 -0.3, sfx: [bonk, laugh@0.9]}
+- {s: ren, t: うん。…だから、これからも、めんどくさい花音でいて, sub: うん。これからも、めんどくさい花音でいて, yomi: うん。だから、これからも、めんどくさい、かのんで、いて, hl: [めんどくさい花音], e: smile, ren: smile sit look:kanon, cam: at -0.45 1.35 0.25 0.7 1.15 -0.3, bgm: kyun}
+- {s: kanon, t: …じゃあ、さっそく。ケーキ、あーんして, sub: じゃあ、さっそく。ケーキ、あーんして, yomi: じゃあ、さっそく。ケーキ、あーんして, e: shy, kanon: shy sittalk prop:none look:ren, cam: at 0.9 1.35 0.55 -0.7 1.07 -0.3, sfx: [kira]}
+- {s: ren, t: …はいはい。両方ね, yomi: はいはい。りょうほうね, e: smile, ren: smile sittalk look:kanon, cam: at -0.9 1.4 0.55 0.7 1.1 -0.3, sfx: [beep@1.0, chime@1.1], fx: [{holo: ren, count: [100, 120], prefix: 'めんどう見たい度：', suffix: '％', cdur: 0.7, at: 1.0, color: '#ff4d88', size: 62, keep: true, id: m}, {particles: hearts, area: 2.2, hgt: 2.4, n: 12, keep: true, at: 1.0}], memo: キュンのまま終える}
+tail: 0.6
